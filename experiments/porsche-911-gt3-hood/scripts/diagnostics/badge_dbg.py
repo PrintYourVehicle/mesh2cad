@@ -1,0 +1,5 @@
+import pickle,numpy as np,sys; sys.path.insert(0,'work')
+RC=pickle.load(open('work/raw_curves.pkl','rb')); d=pickle.load(open('work/model_half.pkl','rb'))
+np.set_printoptions(suppress=True,precision=2,linewidth=150)
+B=RC['Bb']; S=d['S']; print(np.c_[B[:,[0,2,1]], B[:,1]-S.ev(B[:,0],B[:,2]), B[:,1]-d['Fb'].ev(B[:,0],B[:,2])])
+T=RC['Tb']; print(np.c_[T[:,[0,2,1]], T[:,1]-S.ev(T[:,0],T[:,2])])

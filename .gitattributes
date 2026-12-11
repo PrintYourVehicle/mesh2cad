@@ -1,0 +1,6 @@
+*.stp linguist-generated -diff
+*.step linguist-generated -diff
+*.igs linguist-generated -diff
+*.stl binary
+*.obj linguist-generated -diff
+*.sc binary

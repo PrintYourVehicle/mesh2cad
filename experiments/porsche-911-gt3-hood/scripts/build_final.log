@@ -1,0 +1,16 @@
+character line c(z): X=156.7@z300  146.4@z600  131.5@z950  (52 crease edges)
+S vertex residual: rms 0.131 max 0.829 (n=283)
+ripple metric (RMS high-pass curvature, 1/m, outside char band): 0.432
+S fit nx=77 nz=103  rms 0.047 max 0.829 p99.9 0.323
+  worst S: [[135.9, 868.4, 0.8], [136.0, 823.3, -0.7], [135.7, 869.8, 0.6], [134.7, 861.7, -0.6], [150.7, 318.3, -0.6], [135.4, 852.1, -0.6]]
+F fit rms 0.038 max 0.631   closing-curve |F-S| max 0.009  O_rear |F-O| max 2.848
+badge depth -6.13 mm
+badge crease vertices on Fb: max 0.320
+badge floor pts 187 rms 0.169 max 0.320
+opening rear lip: crease offset from edge median 0.77 max 4.15 mm
+edge roll: crease offset from boundary median 1.19  p5 0.26  p95 2.39 mm (nan stations 5)
+knee stations reset to chord midpoint: 558 (+212 after smoothing)
+knee slices hit 1339
+vent wall knee: stations 1373, knee offset from chord max 2.16 mean 0.98 mm
+outline corners at [[150.9, 308.4], [162.9, 305.9], [704.7, 0.0]]
+saved
