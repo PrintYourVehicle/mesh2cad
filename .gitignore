@@ -3,3 +3,4 @@ __pycache__/
 *.pkl
 *.blend1
 .venv/
+.scratch/

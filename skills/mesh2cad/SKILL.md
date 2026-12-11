@@ -5,6 +5,13 @@ description: Reverse-engineer a vehicle game mesh (hood, fender, door, bumper, r
 
 # mesh2cad: vehicle game mesh → NURBS CAD → printable solid
 
+> **Status: experimental, and its worked example failed review.** The hood example looks right from a distance but has wobbly
+> trimmed edges and pinches at the vents, and SolidCraft's geometry check fails it. When you use this skill: (1) say up front that the
+> result is experimental; (2) run SolidCraft's own body check and zoom in on every opening, lip and corner before calling anything
+> done; (3) never report success from your own checker's numbers alone; (4) don't trace patch edges along mesh crease polylines.
+> Make them deliberate smooth curves instead; (5) if the part is already a closed, thick mesh (e.g. a wing), consider printing the
+> cleaned mesh instead.
+
 Worked example (read it once): `experiments/porsche-911-gt3-hood/` in this repo. That run turned a 3,200-triangle hood into 16 exact
 B-spline faces, at RMS 0.19 mm against the mesh vertices, and into a closed 3 mm solid. The scripts there are the full, part-specific
 pipeline. The scripts in `scripts/` here are the reusable parts.
