@@ -1,0 +1,80 @@
+{
+ "front_clam": {
+  "quads": 24922,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 10293.8,
+  "expected_cm3": 10375.8,
+  "wall_p1": 2.74,
+  "wall_median": 3.0,
+  "still_folded_faces": 1,
+  "relax_iterations": 299,
+  "thinner_than_3mm_pct": 0.02,
+  "thinnest_mm": 0.04
+ },
+ "cabin": {
+  "quads": 6322,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 3912.4,
+  "expected_cm3": 4034.3,
+  "wall_p1": 0.57,
+  "wall_median": 3.0,
+  "still_folded_faces": 46,
+  "relax_iterations": 299,
+  "thinner_than_3mm_pct": 2.47,
+  "thinnest_mm": 0.04
+ },
+ "rear_clam": {
+  "quads": 6304,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 7234.8,
+  "expected_cm3": 7314.6,
+  "wall_p1": 1.24,
+  "wall_median": 3.0,
+  "still_folded_faces": 15,
+  "relax_iterations": 299,
+  "thinner_than_3mm_pct": 1.59,
+  "thinnest_mm": 0.03
+ },
+ "tail_panel": {
+  "quads": 5588,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1806.9,
+  "expected_cm3": 1824.6,
+  "wall_p1": 2.41,
+  "wall_median": 3.0,
+  "still_folded_faces": 112,
+  "relax_iterations": 299,
+  "thinner_than_3mm_pct": 0.0,
+  "thinnest_mm": 3.0
+ },
+ "door_L": {
+  "quads": 2966,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1754.7,
+  "expected_cm3": 1802.1,
+  "wall_p1": 0.36,
+  "wall_median": 3.0,
+  "still_folded_faces": 13,
+  "relax_iterations": 299,
+  "thinner_than_3mm_pct": 8.03,
+  "thinnest_mm": 0.02
+ },
+ "sill_covers": {
+  "quads": 12576,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1727.5,
+  "expected_cm3": 1758.5,
+  "wall_p1": 2.51,
+  "wall_median": 3.0,
+  "still_folded_faces": 24,
+  "relax_iterations": 299,
+  "thinner_than_3mm_pct": 0.02,
+  "thinnest_mm": 2.15
+ }
+}

@@ -4,3 +4,4 @@
 *.stl binary
 *.obj linguist-generated -diff
 *.sc binary
+*.blend binary

@@ -12,7 +12,7 @@ description: Reverse-engineer a vehicle game mesh (hood, fender, door, bumper, r
 > Make them deliberate smooth curves instead; (5) if the part is already a closed, thick mesh (e.g. a wing), consider printing the
 > cleaned mesh instead.
 
-Worked example (read it once): `experiments/porsche-911-gt3-hood/` in this repo. That run turned a 3,200-triangle hood into 16 exact
+Worked example (read it once): `experiments/01-porsche-911-gt3-hood-bspline-fit/` in this repo. That run turned a 3,200-triangle hood into 16 exact
 B-spline faces, at RMS 0.19 mm against the mesh vertices, and into a closed 3 mm solid. The scripts there are the full, part-specific
 pipeline. The scripts in `scripts/` here are the reusable parts.
 

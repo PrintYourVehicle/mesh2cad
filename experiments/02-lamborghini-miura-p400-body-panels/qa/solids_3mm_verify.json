@@ -1,0 +1,134 @@
+{
+ "door_L": {
+  "triangles": 652346,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1736.8,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 186,
+  "back_depth_median": 2.97,
+  "back_depth_p99": 3.0,
+  "back_depth_max": 3.25
+ },
+ "door_R": {
+  "triangles": 651362,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1736.1,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 76,
+  "back_depth_median": 2.97,
+  "back_depth_p99": 3.0,
+  "back_depth_max": 3.24
+ },
+ "sill_L": {
+  "triangles": 471510,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1701.9,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 0,
+  "back_depth_median": 2.97,
+  "back_depth_p99": 3.06,
+  "back_depth_max": 3.41
+ },
+ "sill_R": {
+  "triangles": 472138,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1702.0,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 2,
+  "back_depth_median": 2.97,
+  "back_depth_p99": 3.05,
+  "back_depth_max": 3.47
+ },
+ "fc_frontL": {
+  "triangles": 738546,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 2772.0,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 6,
+  "back_depth_median": 2.97,
+  "back_depth_p99": 3.03,
+  "back_depth_max": 3.44
+ },
+ "fc_frontR": {
+  "triangles": 739298,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 2772.5,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 116,
+  "back_depth_median": 2.97,
+  "back_depth_p99": 3.03,
+  "back_depth_max": 3.44
+ },
+ "fc_rearL": {
+  "triangles": 580514,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 2285.7,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 0,
+  "back_depth_median": 2.95,
+  "back_depth_p99": 3.0,
+  "back_depth_max": 3.11
+ },
+ "fc_rearR": {
+  "triangles": 580120,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 2285.6,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 6,
+  "back_depth_median": 2.95,
+  "back_depth_p99": 3.0,
+  "back_depth_max": 3.09
+ },
+ "cab_L": {
+  "triangles": 603990,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1882.2,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 3394,
+  "back_depth_median": 2.96,
+  "back_depth_p99": 3.01,
+  "back_depth_max": 4.37
+ },
+ "cab_R": {
+  "triangles": 603990,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1882.2,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 3394,
+  "back_depth_median": 2.96,
+  "back_depth_p99": 3.01,
+  "back_depth_max": 4.29
+ },
+ "rear_clam": {
+  "triangles": 830126,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 7001.1,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 2338,
+  "back_depth_median": 2.93,
+  "back_depth_p99": 3.05,
+  "back_depth_max": 3.65
+ },
+ "tail_panel": {
+  "triangles": 640902,
+  "watertight": true,
+  "winding_ok": true,
+  "volume_cm3": 1791.5,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 46,
+  "back_depth_median": 2.97,
+  "back_depth_p99": 2.99,
+  "back_depth_max": 3.39
+ }
+}

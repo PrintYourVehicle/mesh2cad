@@ -1,0 +1,144 @@
+{
+ "Miura_P400_body_panels_quads.blend": {
+  "Cabin (roof, pillars, window frames)": {
+   "faces": 2832,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 10,
+   "self_intersecting_pct": 0.35
+  },
+  "Door left": {
+   "faces": 1382,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 9,
+   "self_intersecting_pct": 0.65
+  },
+  "Door right": {
+   "faces": 1382,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 6,
+   "self_intersecting_pct": 0.43
+  },
+  "Front clam (bonnet + front wings)": {
+   "faces": 11986,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 4,
+   "self_intersecting_pct": 0.03
+  },
+  "Rear clam (engine cover + rear wings)": {
+   "faces": 2816,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 6,
+   "self_intersecting_pct": 0.21
+  },
+  "Sill cover left": {
+   "faces": 6034,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 0,
+   "self_intersecting_pct": 0.0
+  },
+  "Sill cover right": {
+   "faces": 6034,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 0,
+   "self_intersecting_pct": 0.0
+  },
+  "Tail panel": {
+   "faces": 2696,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": false,
+   "self_intersecting_quads": 0,
+   "self_intersecting_pct": 0.0
+  },
+  "_size_mm": [
+   1779.9,
+   4360.0,
+   962.9
+  ]
+ },
+ "Miura_P400_body_panels_3mm.blend": {
+  "Cabin (roof, pillars, window frames)": {
+   "faces": 6322,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 275,
+   "self_intersecting_pct": 4.35
+  },
+  "Door left": {
+   "faces": 2966,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 148,
+   "self_intersecting_pct": 4.99
+  },
+  "Door right": {
+   "faces": 2966,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 144,
+   "self_intersecting_pct": 4.86
+  },
+  "Front clam (bonnet + front wings)": {
+   "faces": 24922,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 24,
+   "self_intersecting_pct": 0.1
+  },
+  "Rear clam (engine cover + rear wings)": {
+   "faces": 6304,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 161,
+   "self_intersecting_pct": 2.55
+  },
+  "Sill cover left": {
+   "faces": 12576,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 44,
+   "self_intersecting_pct": 0.35
+  },
+  "Sill cover right": {
+   "faces": 12576,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 43,
+   "self_intersecting_pct": 0.34
+  },
+  "Tail panel": {
+   "faces": 5588,
+   "all_quads": true,
+   "nonmanifold_edges": 0,
+   "watertight": true,
+   "self_intersecting_quads": 5,
+   "self_intersecting_pct": 0.09
+  },
+  "_size_mm": [
+   1779.9,
+   4360.0,
+   962.9
+  ]
+ }
+}

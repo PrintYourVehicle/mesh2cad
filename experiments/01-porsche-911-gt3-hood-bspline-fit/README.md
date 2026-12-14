@@ -1,5 +1,7 @@
 # Experiment 1: Porsche 911 GT3 hood (game mesh → NURBS → 3 mm printable solid)
 
+> The wider write-up (what went wrong, the agent skill, the roadmap) is in [OVERVIEW.md](OVERVIEW.md).
+
 > [!WARNING]
 > **Result: failed.** The output looks right from a distance and stays close to the mesh, but it is **not clean or valid CAD**.
 > An independent CAD review found inconsistent, wobbly edges and pinches around the vents, and SolidCraft's own geometry check fails

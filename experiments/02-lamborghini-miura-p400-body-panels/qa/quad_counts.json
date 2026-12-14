@@ -1,0 +1,34 @@
+{
+ "Front clam (bonnet + front wings)": {
+  "vertices": 12451,
+  "quads": 11978
+ },
+ "Cabin (roof, pillars, window frames)": {
+  "vertices": 3161,
+  "quads": 2818
+ },
+ "Rear clam (engine cover + rear wings)": {
+  "vertices": 3144,
+  "quads": 2802
+ },
+ "Tail panel": {
+  "vertices": 2795,
+  "quads": 2696
+ },
+ "Door left": {
+  "vertices": 1482,
+  "quads": 1382
+ },
+ "Door right": {
+  "vertices": 1482,
+  "quads": 1382
+ },
+ "Sill cover left": {
+  "vertices": 6288,
+  "quads": 6034
+ },
+ "Sill cover right": {
+  "vertices": 6288,
+  "quads": 6034
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "front_clam": {
+  "triangles": 10575,
+  "size_mm": [
+   1780.1,
+   1730.3,
+   623.6
+  ]
+ },
+ "cabin": {
+  "triangles": 8501,
+  "size_mm": [
+   1743.3,
+   1571.9,
+   787.0
+  ]
+ },
+ "rear_clam": {
+  "triangles": 7336,
+  "size_mm": [
+   1759.4,
+   1389.8,
+   872.1
+  ]
+ },
+ "tail_panel": {
+  "triangles": 424,
+  "size_mm": [
+   1087.5,
+   510.7,
+   154.3
+  ]
+ },
+ "door_left": {
+  "triangles": 1232,
+  "size_mm": [
+   297.2,
+   1293.9,
+   711.5
+  ]
+ },
+ "sill_covers": {
+  "triangles": 1972,
+  "size_mm": [
+   1725.0,
+   1788.2,
+   185.7
+  ]
+ },
+ "door_right": {
+  "triangles": 1232,
+  "size_mm": [
+   297.2,
+   1293.9,
+   711.5
+  ]
+ }
+}
