@@ -17,13 +17,17 @@ from scipy.spatial import cKDTree
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cc, ccpoly
 
-def limit_operator(nv, F, crease, corners, level):
+def _cs(c):
+    s = c.get('crease_s'); return None if s is None else [np.inf if x >= 10 else float(x) for x in s]
+
+def limit_operator(nv, F, crease, corners, level, csharp=None):
     class _All:                                      # every boundary vertex is smooth ("smooth all" boundary rule)
         def __contains__(self, v): return True
     cc.FORCE_SMOOTH_BND = _All(); cc.FORCE_CORNERS = set(corners)
-    S0, Q1, C1, r1 = ccpoly.step(nv, F, crease, vcorner=corners)
-    M, Qk, Ck, root, grid = cc.build(S0.shape[0], Q1, C1, level - 1)
+    S0, Q1, C1, r1 = ccpoly.step(nv, F, crease, vcorner=corners, csharp=csharp)
+    M, Qk, Ck, root, grid = cc.build(S0.shape[0], Q1, C1, level - 1, csharp=ccpoly.OUT[0], corig=ccpoly.OUT[1])
     T = (cc.limit_matrix(M.shape[0], Qk, Ck) @ M @ S0).tocsr()
+    limit_operator.origin = cc.OUT_O                 # which cage crease each level-K crease edge comes from
     return T, Qk, Ck, np.array(r1)[root]
 
 def densify(polys, step=1.0):
@@ -34,18 +38,45 @@ def densify(polys, step=1.0):
             out.append(np.linspace(a, b, max(2, int(np.linalg.norm(b - a) / step) + 1)))
     return np.vstack(out)
 
-def fit(c, target, lines=None, mirror_x=None, iters=12, level=4, lam=0.02, line_w=1.5, verbose=True):
+def hold_rows(P0, F, crease, target, nv):
+    """Rows that keep the LAYOUT while fitting: a point on a crease or boundary line may not slide ALONG its line; the
+    end of a crease line and a concave corner of an opening are held along the surface in both directions; other points
+    are held lightly along the surface. Movement along the surface normal stays free. Without this, fitting slides points
+    along their lines and squeezes cells to slivers (exp 05: 5 deg quads; thickening: the inner skin folded)."""
+    from collections import defaultdict
+    ec = defaultdict(int)
+    for q in F:
+        for t in range(len(q)): ec[tuple(sorted((q[t], q[(t + 1) % len(q)])))] += 1
+    nb = defaultdict(list)
+    for e in [tuple(sorted(e)) for e in crease] + [e for e, k in ec.items() if k == 1]:
+        nb[e[0]].append(e[1]); nb[e[1]].append(e[0])
+    nrm = target.face_normals[trimesh.proximity.closest_point(target, P0)[2]]
+    fcount = np.bincount(np.array([v for q in F for v in q]), minlength=nv)
+    R_, C_, V_, W_ = [], [], [], []; r = 0
+    for v in range(nv):
+        ns = sorted(set(nb[v]))
+        t1 = np.cross(nrm[v], [0, 0, 1.0]); t1 = t1 / np.linalg.norm(t1) if np.linalg.norm(t1) > 1e-6 else np.array([1.0, 0, 0])
+        surf = [t1, np.cross(nrm[v], t1)]
+        if ns and (len(ns) == 1 or (fcount[v] == 3 and len(ns) == 2)): dirs, w = surf, 1.0
+        elif ns:
+            d = P0[ns[0]] - P0[ns[-1]]; dirs, w = [d / np.linalg.norm(d)], 1.0
+        else: dirs, w = surf, 0.3
+        for d in dirs:
+            R_ += [r] * 3; C_ += [3 * v, 3 * v + 1, 3 * v + 2]; V_ += list(d * w); r += 1
+    A = sp.csr_matrix((V_, (R_, C_)), shape=(r, 3 * nv)); return A, A @ P0.ravel()
+
+def fit(c, target, lines=None, mirror_x=None, iters=12, level=4, lam=0.02, line_w=1.5, verbose=True, hold=3.0):
     P = np.array(c['P'], float); F = c['F']; crease = c.get('crease', []); corners = c.get('corners', []); nv = len(P)
-    T, Qk, Ck, face_of = limit_operator(nv, F, crease, corners, level)
+    T, Qk, Ck, face_of = limit_operator(nv, F, crease, corners, level, _cs(c))
     Tri = np.vstack([Qk[:, [0, 1, 2]], Qk[:, [0, 2, 3]]])
     from collections import Counter
     ek = Counter(tuple(sorted(e)) for q in Qk for e in zip(q, np.roll(q, -1)))
     lbnd = np.array(sorted(set(v for e, n in ek.items() if n == 1 for v in e)))
     tags = {}
     if lines and 'crease_tag' in c and len(c['crease_tag']) == len(crease) and len(crease):
-        per = len(Ck) // len(crease)
-        for i, tg in enumerate(c['crease_tag']):
-            if tg in lines: tags.setdefault(tg, set()).update(np.asarray(Ck[i * per:(i + 1) * per]).ravel().tolist())
+        for j, o in enumerate(limit_operator.origin):
+            tg = c['crease_tag'][o]
+            if tg in lines: tags.setdefault(tg, set()).update(np.asarray(Ck[j]).ravel().tolist())
     tag_ids = {k: np.array(sorted(v)) for k, v in tags.items()}
     tag_tree = {k: cKDTree(densify(lines[k])) for k in tag_ids}
     ms, mf = trimesh.sample.sample_surface_even(target, 40000, seed=1); mn = target.face_normals[mf]
@@ -70,6 +101,7 @@ def fit(c, target, lines=None, mirror_x=None, iters=12, level=4, lam=0.02, line_
     point = lambda R, X, w: (k3(R) * w, (X * w).ravel())
     pins = np.array(c.get('pins', corners), int); pin_xyz = np.array(c.get('pin_xyz', P[pins].tolist())) if len(pins) else None
     p = P.ravel().copy()
+    if hold > 0: Ah, bh = hold_rows(P.copy(), F, crease, target, nv)
     for it in range(iters):
         X = (T3 @ p).reshape(-1, 3); st = trimesh.Trimesh(X, Tri, process=False)
         sel = np.arange(0, len(X), 2)
@@ -86,6 +118,7 @@ def fit(c, target, lines=None, mirror_x=None, iters=12, level=4, lam=0.02, line_
             dl, lj = tag_tree[tg].query(X[ids]); ok = dl < 6.0
             if ok.any(): blocks.append(point(T[ids[ok]], tag_tree[tg].data[lj[ok]], line_w))
         if len(pins): blocks.append(point(T[pins], pin_xyz, 20.0))
+        if hold > 0: blocks.append((Ah * hold, bh * hold))
         lm = lam * 0.5 ** (it / 4); blocks.append((L3 * np.sqrt(lm * len(sel) / nv), np.zeros(3 * nv)))
         A = sp.vstack([b[0] for b in blocks]).tocsr(); b = np.concatenate([b[1] for b in blocks])
         p = spsolve((A.T @ A).tocsc(), A.T @ b)
@@ -105,9 +138,10 @@ if __name__ == '__main__':
     ap.add_argument('cage'); ap.add_argument('target'); ap.add_argument('out')
     ap.add_argument('--lines'); ap.add_argument('--mirror-x', type=float); ap.add_argument('--iters', type=int, default=12)
     ap.add_argument('--level', type=int, default=4); ap.add_argument('--fairness', type=float, default=0.02)
+    ap.add_argument('--hold', type=float, default=3.0, help='keep the layout: weight against sliding along lines (0 = off)')
     a = ap.parse_args()
     c = json.load(open(a.cage)); tgt = trimesh.load(a.target, process=False, force='mesh')
     lines = json.load(open(a.lines)) if a.lines else None
-    out, X, Tri, st = fit(c, tgt, lines, a.mirror_x, a.iters, a.level, a.fairness)
+    out, X, Tri, st = fit(c, tgt, lines, a.mirror_x, a.iters, a.level, a.fairness, hold=a.hold)
     json.dump(out, open(a.out, 'w')); np.savez(os.path.splitext(a.out)[0] + '_limit.npz', X=X, Tri=Tri)
     print(json.dumps(st))

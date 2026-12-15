@@ -3,7 +3,11 @@
 import numpy as np
 from scipy.sparse import csr_matrix
 from collections import defaultdict
-def step(nv, F, crease, vcorner=()):
+OUT = None   # (sharpness, origin) of the returned crease children
+def step(nv, F, crease, vcorner=(), csharp=None):
+    # csharp: sharpness per crease edge (None = infinitely sharp). Uniform rule: an edge with sharpness s is sharp for
+    # s levels, its children get s-1; children at 0 are smooth (dropped).
+    global OUT
     E = {}; elist = []
     for f in F:
         for i in range(len(f)):
@@ -56,7 +60,10 @@ def step(nv, F, crease, vcorner=()):
         n = len(f); em = [nv + E[tuple(sorted((f[i], f[(i + 1) % n])))] for i in range(n)]
         for i in range(n):
             Q.append([f[i], em[i], fp0 + fi, em[i - 1]]); root.append(fi)
-    newC = []
-    for a, b in crease:
-        e = E[tuple(sorted((a, b)))]; newC += [[a, nv + e], [nv + e, b]]
+    newC = []; newS = []; newO = []
+    cs = [np.inf] * len(crease) if csharp is None else list(csharp)
+    for i, (a, b) in enumerate(crease):
+        e = E[tuple(sorted((a, b)))]
+        if cs[i] - 1 >= 1: newC += [[a, nv + e], [nv + e, b]]; newS += [cs[i] - 1] * 2; newO += [i, i]
+    OUT = (np.array(newS, float), np.array(newO, int))
     return S, np.array(Q), np.array(newC, int).reshape(-1, 2), np.array(root)

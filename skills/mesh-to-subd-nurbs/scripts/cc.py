@@ -43,7 +43,8 @@ def classify(n, Q, crease):
     return E, fe, sharp, typ, nb_sharp, nb_all
 
 
-def subdivide(V_n, Q, crease, root=None, grid=None):
+OUT_S = None; OUT_O = None
+def subdivide(V_n, Q, crease, root=None, grid=None, csharp=None, corig=None):
     n = V_n
     E, fe, sharp, typ, nb_sharp, nb_all = classify(n, Q, crease)
     nf, ne = len(Q), len(E)
@@ -100,10 +101,14 @@ def subdivide(V_n, Q, crease, root=None, grid=None):
             nroot[4 * f + i] = root[f] if root is not None else f
             ngrid[4 * f + i] = [Pc[i], (Pc[i] + Pc[(i + 1) % 4]) / 2, cen, (Pc[i] + Pc[i - 1]) / 2]
     # crease children
-    newC = []
-    for a, b in (crease if len(crease) else []):
+    newC = []; newS = []; newO = []
+    cs = np.full(len(crease), np.inf) if csharp is None else csharp
+    co = np.arange(len(crease)) if corig is None else corig
+    for i, (a, b) in enumerate(crease if len(crease) else []):
         e = eidx[(a, b)]
-        newC += [[a, n + e], [n + e, b]]
+        if cs[i] - 1 >= 1: newC += [[a, n + e], [n + e, b]]; newS += [cs[i] - 1] * 2; newO += [co[i], co[i]]
+    global OUT_S, OUT_O
+    OUT_S, OUT_O = np.array(newS, float), np.array(newO, int)
     return S, newQ, np.array(newC, int).reshape(-1, 2), nroot, ngrid
 
 
@@ -131,12 +136,17 @@ def limit_matrix(n, Q, crease):
     return L
 
 
-def build(nv, Q, crease, levels):
+def build(nv, Q, crease, levels, csharp=None, corig=None):
     """compose `levels` subdivision steps; returns M (final verts x cage verts), final faces/creases, root & grid."""
     M = identity(nv, format='csr')
     root = np.arange(len(Q)); grid = np.tile(np.array([[0., 0.], [1., 0.], [1., 1.], [0., 1.]]), (len(Q), 1, 1))
     n = nv
+    global OUT_S, OUT_O
+    cs = np.full(len(crease), np.inf) if csharp is None else np.asarray(csharp, float)
+    co = np.arange(len(crease)) if corig is None else np.asarray(corig, int)
     for _ in range(levels):
-        S, Q, crease, root, grid = subdivide(n, Q, crease, root, grid)
+        S, Q, crease, root, grid = subdivide(n, Q, crease, root, grid, cs, co)
+        cs, co = OUT_S, OUT_O
         M = (S @ M).tocsr(); n = S.shape[0]
+    OUT_S, OUT_O = cs, co
     return M, Q, crease, root, grid

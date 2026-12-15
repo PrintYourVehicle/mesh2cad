@@ -10,9 +10,9 @@ didn't.
 If you just want usable files, go to **[`assets/`](assets/)**. The parts there are already extracted, cleaned and scaled to the real
 car, ready to download.
 
-| Miura P400 body panels (experiment 02) | GT3 hood as 126 designer patches (experiment 04) |
+| Miura P400 body panels (experiment 02) | GT3 hood as a clean 164-patch grid (experiment 05) |
 |---|---|
-| ![](experiments/02-lamborghini-miura-p400-body-panels/images/01_quad_panels_coloured.png) | ![](experiments/04-porsche-911-gt3-hood-designer-cage/images/02_patch_layout.png) |
+| ![](experiments/02-lamborghini-miura-p400-body-panels/images/01_quad_panels_coloured.png) | ![](experiments/05-porsche-911-gt3-hood-clean-grid/images/01_cage_and_nurbs.png) |
 
 ## Experiments
 
@@ -21,7 +21,8 @@ car, ready to download.
 | 01 | [Porsche 911 GT3 hood: fitted B-spline patches](experiments/01-porsche-911-gt3-hood-bspline-fit/) | Patches traced along the mesh's creases, fitted by least squares in Python, assembled in SolidCraft; an agent skill for Claude | ❌ **Failed.** Close to the mesh, but wobbly edges and pinches at the vents; fails SolidCraft's geometry check |
 | 02 | [Lamborghini Miura P400: every outer body panel](experiments/02-lamborghini-miura-p400-body-panels/) | Whole car: extract, scale to the real length, quad-remesh one half and mirror, then thicken to 3 mm with a signed distance field | 🟡 **Partly working.** True-scale, symmetric quad panels and closed 3 mm print solids; not CAD; automatic quad layout; a few small defects |
 | 03 | [Porsche 911 GT3 hood: quad cage → SubD → NURBS](experiments/03-porsche-911-gt3-hood-subd-to-nurbs/) | Recover the model's own quads by removing the triangle diagonals, then SubD, then one B-spline face per quad; feature-curve extraction | 🟡 **Worked, superseded by 04.** Smooth, sewn NURBS surface within 1.2 mm of the mesh; but 1,217 small patches with edges ending at random |
-| 04 | [Porsche 911 GT3 hood: designer cage, 126 patches](experiments/04-porsche-911-gt3-hood-designer-cage/) | A low-count quad grid drawn along the design lines, fitted to the mesh as a SubD; then the *cage* is thickened into a closed SubD solid | 🟢 **Cleanest so far.** 126 NURBS patches running edge to edge, p99 1.2 mm; first usable 3 mm CAD solid (valid, survives Booleans) |
+| 04 | [Porsche 911 GT3 hood: designer cage, 126 patches](experiments/04-porsche-911-gt3-hood-designer-cage/) | A low-count quad grid drawn along the design lines, fitted to the mesh as a SubD; then the *cage* is thickened into a closed SubD solid | 🟡 **Worked, superseded by 05.** 126 NURBS patches, p99 1.2 mm; first usable 3 mm CAD solid; but 8 poles on creases (a pinched vent corner) and wrongly assigned wall creases |
+| 05 | [Porsche 911 GT3 hood: clean grid, flip-flop step](experiments/05-porsche-911-gt3-hood-clean-grid/) | A plain quad grid with no poles; vents cut out of the grid; the step that reverses direction along the hood modelled as one line pair; every crease target checked by height | 🟢 **Cleanest so far.** 164 patches, 0 poles, smooth vent corners, p99 0.81 mm; 3 mm CAD solid with 0 self-intersections. The README lists what went wrong in 04 |
 
 ## What we know so far
 
@@ -30,10 +31,16 @@ car, ready to download.
 - **Fewer, bigger patches, laid along the design lines.** Recovering the game model's own quads (03) beats tracing patches (01) or automatic
   remeshing (02), but it keeps the model's poles and half-finished lines. A small grid drawn from the design (126 quads, lines running edge to
   edge, doubled lines at creases) and fitted as a SubD gives a far cleaner surface at the same accuracy (04). Low res, dense only where needed.
+- **No poles on creases; cut openings out of the grid.** An inset ring around an opening puts a pole on the crease at every corner, and
+  that is what pinched the vent corner in 04. A plain grid with the opening's cells removed has none (05).
+- **Read character lines with sections.** The GT3 hood's rib and its scoop wall are the same step, reversing direction along the hood (the
+  "flip-flop"). Model it as one line pair, crease it only where the step exists, and let the crease fade out (05).
+- **Check what each crease is pulled to.** Two of 04's wall creases were pulled to the bottom of the wall instead of the top.
 - **Quad cage → SubD → NURBS works**, as long as the cage has few quads, creases on the real character lines, and no triangles
   (SolidCraft's Forms import needs an all-quad cage).
 - **Fit the cage to the limit surface, don't push points onto the mesh:** pushing cage points onto the mesh made ripples and folds (03);
-  a least-squares SubD fit with fairness, symmetry and pinned corners stays smooth (04).
+  a least-squares SubD fit with fairness, symmetry and pinned corners stays smooth (04). Hold the layout while fitting: points may move toward
+  the surface but not slide along their lines (05).
 - **For a CAD solid, thicken the cage, not the surface:** a closed cage with sharp rims becomes a valid NURBS solid (04). Offsetting the
   NURBS sheet in OpenCASCADE crashed or self-intersected.
 - **For printing, thicken with a signed distance field.** The outer surface stays exactly as designed, and material that would poke through is
@@ -41,7 +48,7 @@ car, ready to download.
 - **Always check with the target tool's own reader or checker**, and look at the result close up, before calling anything done. Our own
   numbers have fooled us before (01).
 
-Open problems: drawing the designer grid automatically (in 04 it is laid out by hand per part), sharper accuracy at tight corners,
+Open problems: drawing the grid automatically (in 04 and 05 it is laid out per part), ending doubled lines cleanly where they're no longer needed,
 the same method on a whole car, and splitting large panels into printable pieces with alignment keys.
 
 ## Repository layout
@@ -56,7 +63,8 @@ mesh2cad/
 │   ├── 01-porsche-911-gt3-hood-bspline-fit/      + the mesh2cad agent skill (skill/)
 │   ├── 02-lamborghini-miura-p400-body-panels/
 │   ├── 03-porsche-911-gt3-hood-subd-to-nurbs/
-│   └── 04-porsche-911-gt3-hood-designer-cage/
+│   ├── 04-porsche-911-gt3-hood-designer-cage/
+│   └── 05-porsche-911-gt3-hood-clean-grid/
 ├── skills/              agent skills (for Claude) distilled from the experiments
 │   ├── mesh-to-subd-nurbs/       mesh → quad cage → SubD → NURBS / STEP solid, SolidCraft-ready
 │   └── print-ready-thickening/   open surface → 3D-printable solid (SDF), cleanup, splitting, checks

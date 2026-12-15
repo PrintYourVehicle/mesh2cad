@@ -1,0 +1,119 @@
+{
+ "cage": {
+  "points": 200,
+  "quads": 164,
+  "creases": 50,
+  "semi_sharp_creases": 4,
+  "semi_sharp_sharpness": 2,
+  "corner_vertices": 2,
+  "interior_poles": 0,
+  "poles_on_creases": 0,
+  "concave_opening_corners": 8,
+  "fitted_quad_corner_angle_deg": {
+   "min": 16,
+   "p5": 46
+  },
+  "fitted_quads_with_angle_under_40deg": 18,
+  "exp04_for_comparison": {
+   "quads": 126,
+   "interior_poles": 8,
+   "poles_on_creases": 8,
+   "min_angle": 16,
+   "p5": 36,
+   "quads_under_40deg": 28
+  }
+ },
+ "fit_to_game_mesh_mm": {
+  "surface_to_mesh": {
+   "p50": 0.096,
+   "p99": 0.805,
+   "max": 1.887
+  },
+  "mesh_to_surface": {
+   "p99": 0.658,
+   "max": 1.892
+  },
+  "exp04": {
+   "surface_to_mesh": {
+    "p50": 0.14,
+    "p99": 1.21,
+    "max": 2.47
+   },
+   "mesh_to_surface": {
+    "p99": 0.74,
+    "max": 2.27
+   }
+  },
+  "largest_errors": "vent outer front corner (opening rounder than the mesh by up to 1.9 mm: the corner point is held so the cage stays clean)"
+ },
+ "step_zone_max_deviation_mm": {
+  "exp05": {
+   "z1500": 0.74,
+   "z1600": 1.06,
+   "z1660": 0.86,
+   "z1700": 0.61,
+   "z1740": 0.39,
+   "z1780": 0.42
+  },
+  "exp04": {
+   "z1500": 0.5,
+   "z1600": 0.61,
+   "z1660": 0.43,
+   "z1700": 0.35,
+   "z1740": 0.12,
+   "z1780": 0.23
+  },
+  "note": "exp05 is smoother in the flip zone (no false ridge along the step line) but up to ~0.45 mm further from the faceted game mesh there"
+ },
+ "blender_vs_our_evaluator_mm": {
+  "quality_3_max": 0.939,
+  "quality_6_max": 0.071,
+  "p99": 0.0,
+  "note": "differences only at the 8 concave vent corners and 4 crease ends, where Blender approximates the limit at low quality"
+ },
+ "solidcraft_reader_blendcheck": {
+  "sheet_cage": "accepted: 164 quads, 50 edge creases, 2 vertex creases",
+  "closed_3mm_cage": "accepted: 402 quads, 248 edge creases, 4 vertex creases"
+ },
+ "nurbs_sheet": {
+  "faces": 164,
+  "sew_tolerance_mm": 0.01,
+  "free_edges": 74,
+  "cage_open_edges": 74,
+  "valid": true,
+  "interpolation_max_mm": 0.0675
+ },
+ "cad_solid_3mm": {
+  "faces": 402,
+  "valid_after_step_readback": true,
+  "volume_cm3": 3835.2,
+  "bop_self_intersections": 0,
+  "exp04_bop_self_intersections": 9,
+  "boolean_half_split": "valid, 1917.6 of 3835.2 cm3",
+  "wall_thickness_mm": {
+   "p1": 2.42,
+   "p5": 2.68,
+   "p50": 2.95,
+   "p95": 3.06,
+   "share_under_2_5mm_pct": 1.55,
+   "thinnest": "1.04 at the rib's rear end; 1.7 at the rear outer corners"
+  },
+  "exp04_wall_thickness_mm": {
+   "p1": 2.5,
+   "p5": 2.75,
+   "p50": 2.95,
+   "share_under_2_5mm_pct": 1.01,
+   "thinnest": "0.79 at the inner scoop wall, 1.0 at the rib"
+  }
+ },
+ "print_stl_3mm": {
+  "triangles": 766898,
+  "watertight": true,
+  "volume_cm3": 3874.5,
+  "design_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 6,
+  "back_depth_median": 2.96,
+  "back_depth_max": 3.27,
+  "exp04_intersecting_triangle_pairs": 8
+ }
+}

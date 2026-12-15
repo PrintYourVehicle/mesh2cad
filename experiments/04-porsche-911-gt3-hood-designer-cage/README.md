@@ -7,6 +7,11 @@
 > Boolean split. OpenCASCADE's checker still flags 9 faces where the rib meets the rear edge; everywhere else the wall is clean.
 > The printable STL is clean too.
 
+> [!WARNING]
+> **Superseded by [experiment 05](../05-porsche-911-gt3-hood-clean-grid/).** A reviewer found a pinched vent corner here. Experiment 05
+> lists six layout mistakes in this experiment: poles on the lip crease, squeezed lines, crease targets on the wrong edges, a rib target that
+> was too high, a false ridge in the flat zone, and points sliding during the fit.
+
 ![](images/01_cage_and_nurbs.png)
 
 ## Why this experiment

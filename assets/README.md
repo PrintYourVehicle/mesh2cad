@@ -14,24 +14,26 @@ wrong with it. Read the "known issues" below before you rely on a file.
 
 Units mm, true size (1,409 × 346 × 1,448 mm). Axes: **X across the car, Y up, Z along the car**.
 
-**Use the v4 files** (from [experiment 04](../experiments/04-porsche-911-gt3-hood-designer-cage/)): 126 big patches laid along the
-hood's design lines, plus a real 3 mm CAD solid. The older v3 files (1,217 small patches) are kept for comparison.
+**Use the v5 files** (from [experiment 05](../experiments/05-porsche-911-gt3-hood-clean-grid/)): a plain grid of 164 quads with no
+poles, smooth vent corners, and a 3 mm CAD solid with no self-intersections. The v4 (126 patches) and v3 (1,217 patches) files are
+kept for comparison.
 
 | File | What it is | Open with |
 |---|---|---|
-| `gt3_hood_v4_subd_cage.blend` | ⭐ **SubD cage v4**: 126 quads in a designer grid, creases on the rib, scoop walls and vent lips | Blender; SolidCraft: Surface › Forms › Import Blender Forms |
-| `gt3_hood_v4_subd_cage.json` | the same cage as plain data: points, quads, creased edges, corner vertices | your own code |
-| `gt3_hood_v4_nurbs_surface.step` | ⭐ **NURBS surface v4**: 126 B-spline faces sewn into one sheet; p99 1.2 mm from the game mesh | any CAD |
-| `gt3_hood_v4_3mm_subd_cage.blend` | ⭐ **closed 3 mm SubD solid** as a cage (322 quads, sharp rims): edit it as a Form | Blender; SolidCraft Forms |
-| `gt3_hood_v4_3mm_solid.step` | ⭐ **3 mm CAD solid**: 322 B-spline faces, valid, survives Booleans (9 faces flagged where the rib meets the rear edge) | any CAD |
+| `gt3_hood_v5_subd_cage.blend` | ⭐ **SubD cage v5**: 164 quads, no poles, creases on the rib, scoop walls and vent lips (4 of them semi-sharp where the rib fades out) | Blender; SolidCraft: Surface › Forms › Import Blender Forms |
+| `gt3_hood_v5_subd_cage.json` | the same cage as plain data: points, quads, creased edges with sharpness, corner vertices | your own code |
+| `gt3_hood_v5_nurbs_surface.step` | ⭐ **NURBS surface v5**: 164 B-spline faces sewn into one sheet; 99% within 0.81 mm of the game mesh | any CAD |
+| `gt3_hood_v5_3mm_subd_cage.blend` | ⭐ **closed 3 mm SubD solid** as a cage (402 quads, sharp rims): edit it as a Form | Blender; SolidCraft Forms |
+| `gt3_hood_v5_3mm_solid.step` | ⭐ **3 mm CAD solid**: 402 B-spline faces, valid, 0 self-intersecting faces, survives Booleans | any CAD |
+| `gt3_hood_v4_*` | v4: 126-quad cage, NURBS surface, closed 3 mm cage, 3 mm solid (9 faces flagged by the self-intersection check) | as above |
 | `gt3_hood_game_mesh.obj` | the hood as it came out of the game: 3,200 triangles | anything |
 | `gt3_hood_clean.obj` | same mesh with the fake edge thickness removed: 2,558 triangles, one open sheet | anything |
 | `gt3_hood_subd_cage.blend` / `.json` | v3 SubD cage: 1,217 quads from the game model's own topology | Blender; SolidCraft Forms |
 | `gt3_hood_nurbs_surface.step` | v3 NURBS surface: 1,217 small B-spline faces | any CAD |
 | `gt3_hood_feature_curves.step` | character lines (outline, vent openings, lip edges, ribs) as B-spline curves | CAD tools that show wires (SolidCraft doesn't) |
 
-Known issues (v4): the badge recess is filled smooth; up to 2.5 mm off at the inner rear corners of the vents; a slight twist where the
-rib crease ends. See [experiment 04](../experiments/04-porsche-911-gt3-hood-designer-cage/).
+Known issues (v5): the badge recess is filled smooth; the vents' outer front corners are up to 1.9 mm rounder than the mesh; the
+CAD solid is thinner at the rib's rear end (down to 1.04 mm). See [experiment 05](../experiments/05-porsche-911-gt3-hood-clean-grid/).
 
 ## Lamborghini Miura P400: outer body → [`lamborghini-miura-p400/`](lamborghini-miura-p400/)
 
@@ -57,9 +59,10 @@ windscreen cowl stubs are missing; the front vent rims and badge are softened in
 
 The 3 mm printable solids are too large for the repository (40–155 MB each). They are published as **release downloads** instead:
 - `Miura_P400_body_panels_3mm_solids.blend`: all panels as closed 3 mm solids (front clam in 4 print sections, cabin in 2 halves)
+- `GT3_hood_v5_3mm_print.stl`: closed 3 mm print solid of the v5 hood (37 MB)
 - `GT3_hood_v4_3mm_print.stl`: closed 3 mm print solid of the v4 hood (37 MB)
 - `GT3_hood_3mm_print.stl`: closed 3 mm print solid of the v3 hood
-- `GT3_hood_3mm_solid.step`: v3 3 mm CAD solid (inner surface self-intersects at the vent lips and rib steps; use the v4 solid instead)
+- `GT3_hood_3mm_solid.step`: v3 3 mm CAD solid (inner surface self-intersects at the vent lips and rib steps; use the v5 solid instead)
 - `GT3_hood_curves_tubes_and_surface.step`: the hood's character lines as thin tubes, with the surface (opens in SolidCraft)
 
 ## Adding a part

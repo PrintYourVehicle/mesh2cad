@@ -26,7 +26,7 @@ if a.back:
     ci = dict(c); ci['P'] = inner.tolist(); ci.pop('crease_tag', None)
     if a.no_inner_creases: ci['crease'] = []
     if 'pin_xyz' in c: ci['pin_xyz'] = trimesh.proximity.closest_point(back, np.array(c['pin_xyz']))[0].tolist()
-    ci, _, _, st = F_.fit(ci, back, None, a.mirror_x, iters=10, level=4, verbose=False)
+    ci, _, _, st = F_.fit(ci, back, None, a.mirror_x, iters=int(os.environ.get('TITERS', '10')), level=4, verbose=False, hold=float(os.environ.get('THOLD', '3')))
     print('inner skin fitted to back side:', json.dumps(st)); inner = np.array(ci['P'])
 ec = collections.Counter(key(q[t], q[(t + 1) % 4]) for q in F for t in range(4))
 used = set((q[t], q[(t + 1) % 4]) for q in F for t in range(4))
@@ -37,8 +37,11 @@ for x, y in bnd:
     Fall.append([y, x, x + nv, y + nv])
 cr = [list(e) for e in c.get('crease', [])]
 if not a.no_inner_creases: cr += [[x + nv, y + nv] for x, y in c.get('crease', [])]
+cs0 = list(c.get('crease_s', [10.0] * len(c.get('crease', []))))
+cs = cs0 + ([] if a.no_inner_creases else cs0)
 cr += [list(e) for e in bnd] + [[x + nv, y + nv] for x, y in bnd]
-out = dict(P=np.vstack([P, inner]).tolist(), F=Fall, crease=cr, corners=list(c.get('corners', [])) + [v + nv for v in c.get('corners', [])])
+cs += [10.0] * (2 * len(bnd))                                     # rims: fully sharp
+out = dict(P=np.vstack([P, inner]).tolist(), F=Fall, crease=cr, crease_s=cs, name=c.get('name', 'SubD cage') + ' 3mm solid', corners=list(c.get('corners', [])) + [v + nv for v in c.get('corners', [])])
 json.dump(out, open(a.out, 'w'))
 und = collections.Counter(key(q[t], q[(t + 1) % 4]) for q in Fall for t in range(4))
 print(f'closed cage: {len(out["P"])} points, {len(Fall)} quads, open edges {sum(1 for n in und.values() if n == 1)}, non-manifold {sum(1 for n in und.values() if n > 2)}')

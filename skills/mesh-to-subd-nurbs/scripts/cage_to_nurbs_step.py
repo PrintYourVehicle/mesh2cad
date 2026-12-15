@@ -27,8 +27,9 @@ class _All:
 def limit_grids(c, level):
     P = np.array(c['P'], float); F = c['F']; crease = c.get('crease', []); corners = c.get('corners', [])
     cc.FORCE_SMOOTH_BND = _All(); cc.FORCE_CORNERS = set(corners)
-    S0, Q1, C1, _ = ccpoly.step(len(P), F, crease, vcorner=corners)
-    M, Qk, Ck, root, grid = cc.build(S0.shape[0], Q1, C1, level - 1)
+    cs = c.get('crease_s'); cs = None if cs is None else [np.inf if x >= 10 else float(x) for x in cs]
+    S0, Q1, C1, _ = ccpoly.step(len(P), F, crease, vcorner=corners, csharp=cs)
+    M, Qk, Ck, root, grid = cc.build(S0.shape[0], Q1, C1, level - 1, csharp=ccpoly.OUT[0], corig=ccpoly.OUT[1])
     X = cc.limit_matrix(M.shape[0], Qk, Ck) @ (M @ (S0 @ P))
     n1 = 2 ** (level - 1); NS = n1 + 1
     G = -np.ones((len(Q1), NS, NS), int)
