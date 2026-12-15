@@ -1,0 +1,99 @@
+{
+ "cage": {
+  "quads": 126,
+  "points": 160,
+  "creased_edges": 34,
+  "corner_vertices": 2,
+  "interior_valence": {
+   "4": "all but 8",
+   "5": "8 (the vent-ring corners)"
+  },
+  "solidcraft_blend_reader": "accepted: 1 Form, 126 quads, 34 edge creases, 2 vertex creases",
+  "blender_subdivision_vs_our_evaluator_mm": {
+   "p99": 0.0003,
+   "max": 0.04
+  }
+ },
+ "surface_vs_game_mesh_mm": {
+  "surface_to_mesh": {
+   "p50": 0.14,
+   "p99": 1.21,
+   "max": 2.47
+  },
+  "mesh_to_surface": {
+   "p99": 0.74,
+   "max": 2.27
+  }
+ },
+ "nurbs_sheet": {
+  "faces": 126,
+  "sewing_tolerance_mm": 0.01,
+  "free_edges": 70,
+  "expected_free_edges_outline_plus_vents": 70,
+  "valid": true,
+  "interpolation_vs_exact_subd_mm": {
+   "p99": 0.0016,
+   "max": 0.07
+  },
+  "step_size_mb": 5.2
+ },
+ "cad_solid_3mm_bspline": {
+  "faces": 322,
+  "valid_after_step_readback": true,
+  "volume_cm3": 3847.9,
+  "bop_self_intersecting_faces": 111,
+  "where": "inner skin at the rib ridges and around the vents",
+  "wall_thickness_mm": {
+   "min": 2.2,
+   "below_2_9_mm_pct": 13.6
+  }
+ },
+ "cad_solid_3mm_occ_simple_offset": {
+  "faces": 322,
+  "valid_after_step_readback": false,
+  "volume_cm3": 3955.0,
+  "bop_self_intersecting_faces": 72
+ },
+ "occ_thick_by_join": "fails (BRepAlgo_Image::FirstImageFrom), as in experiment 03",
+ "print_stl_3mm_sdf": {
+  "triangles": 746794,
+  "watertight": true,
+  "volume_cm3": 3873.1,
+  "outer_vertices_exact_pct": 100.0,
+  "intersecting_triangle_pairs": 8,
+  "back_depth_median_mm": 2.96,
+  "back_depth_max_mm": 3.39,
+  "voxel_mm": 0.71
+ },
+ "tried_and_dropped": {
+  "strip_collapse_of_recovered_cage": "stalled at 516 quads, layout still full of poles",
+  "adaptive_loop_insertion": "126 -> 304 quads lowered p99 only from 1.40 to 1.27 mm and max from 2.55 to 1.86 mm; not worth the extra loops"
+ },
+ "experiment_03_for_comparison": {
+  "quads": 1217,
+  "surface_to_mesh_mm": {
+   "p50": 0.06,
+   "p99": 0.44,
+   "max": 1.2
+  },
+  "print_stl_intersecting_pairs": 694
+ },
+ "cad_solid_3mm_subd_thickened_cage": {
+  "cage_quads": 322,
+  "nurbs_faces": 322,
+  "sewn_free_edges": 0,
+  "valid": true,
+  "valid_after_step_readback": true,
+  "volume_cm3": 3860.7,
+  "wall_mm": {
+   "p1": 2.12,
+   "p5": 2.62,
+   "p50": 2.93,
+   "p95": 3.43,
+   "max": 4.87
+  },
+  "bop_self_intersecting_faces": 9,
+  "where": "rib meeting the rear outline",
+  "boolean_split_in_half": "valid, 1931.3 cm3 half"
+ }
+}

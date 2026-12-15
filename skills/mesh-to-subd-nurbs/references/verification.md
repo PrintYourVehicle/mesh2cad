@@ -1,0 +1,16 @@
+# Verification checklist (do all of it before calling a surface done)
+
+1. **Two-way deviation** (`scripts/deviation.py`): surface→mesh and mesh→surface. Large mesh→surface means a part of the mesh isn't
+   covered: a corner slid away, or a lip or wall is missing.
+2. **Deviation map** in the main projection: the error should be uniform. Hot spots point at a missing line or the wrong line type.
+3. **Sections across every feature** (mesh in black, surface in red): steps, ridges, lips, edge roll. A feature that fits "on average" but
+   is smoothed away shows up only here.
+4. **Zebra / close-up renders against the mesh:** continuous stripes on smooth areas, a clean break exactly on creases, no swirls where
+   creases end.
+5. **Folds:** flipped normals vs the target (%), and self-intersecting triangle pairs (BVH).
+6. **Symmetry:** the mirror map holds to below 1e-6 mm.
+7. **Exports:**
+   - STEP: read it back, count faces and free edges (the free edges should be exactly the open cage edges), and check validity;
+   - `.blend`: run blendcheck, and also evaluate Blender's own subdivision and compare it with your evaluator (expect < 0.1 mm);
+   - the interpolation error of the B-spline faces against the exact limit (skipped grid points).
+8. **Look at what the user will see,** in the format they will open it in (shading, scale, units).

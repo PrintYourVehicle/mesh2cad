@@ -14,6 +14,6 @@ GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
 
 If you are a rights holder and want an asset removed, please open an issue.
 
-**Third-party code:** `experiments/03-porsche-911-gt3-hood-subd-to-nurbs/tools/blendcheck/` contains a copy of SolidCraft's Blender
+**Third-party code:** `experiments/03-porsche-911-gt3-hood-subd-to-nurbs/tools/blendcheck/` and `skills/mesh-to-subd-nurbs/tools/blendcheck/` contain a copy of SolidCraft's Blender
 reader (© 2026 SolidCraft contributors, MIT license). `experiments/02-lamborghini-miura-p400-body-panels/scripts/thicken/thicken_core.py`
-is a reference implementation shared by a community member, with small additions.
+(also copied to `skills/print-ready-thickening/scripts/`) is a reference implementation shared by a community member, with small additions.

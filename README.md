@@ -10,9 +10,9 @@ didn't.
 If you just want usable files, go to **[`assets/`](assets/)**. The parts there are already extracted, cleaned and scaled to the real
 car, ready to download.
 
-| Miura P400 body panels (experiment 02) | GT3 hood as NURBS patches (experiment 03) |
+| Miura P400 body panels (experiment 02) | GT3 hood as 126 designer patches (experiment 04) |
 |---|---|
-| ![](experiments/02-lamborghini-miura-p400-body-panels/images/01_quad_panels_coloured.png) | ![](experiments/03-porsche-911-gt3-hood-subd-to-nurbs/images/03_nurbs_patches.png) |
+| ![](experiments/02-lamborghini-miura-p400-body-panels/images/01_quad_panels_coloured.png) | ![](experiments/04-porsche-911-gt3-hood-designer-cage/images/02_patch_layout.png) |
 
 ## Experiments
 
@@ -20,25 +20,29 @@ car, ready to download.
 |---|---|---|---|
 | 01 | [Porsche 911 GT3 hood: fitted B-spline patches](experiments/01-porsche-911-gt3-hood-bspline-fit/) | Patches traced along the mesh's creases, fitted by least squares in Python, assembled in SolidCraft; an agent skill for Claude | ❌ **Failed.** Close to the mesh, but wobbly edges and pinches at the vents; fails SolidCraft's geometry check |
 | 02 | [Lamborghini Miura P400: every outer body panel](experiments/02-lamborghini-miura-p400-body-panels/) | Whole car: extract, scale to the real length, quad-remesh one half and mirror, then thicken to 3 mm with a signed distance field | 🟡 **Partly working.** True-scale, symmetric quad panels and closed 3 mm print solids; not CAD; automatic quad layout; a few small defects |
-| 03 | [Porsche 911 GT3 hood: quad cage → SubD → NURBS](experiments/03-porsche-911-gt3-hood-subd-to-nurbs/) | Recover the model's own quads by removing the triangle diagonals, then SubD, then one B-spline face per quad; feature-curve extraction | 🟢 **Best so far.** Smooth, sewn NURBS surface within 1.2 mm of the mesh; SolidCraft-ready SubD cage. No clean CAD solid yet |
+| 03 | [Porsche 911 GT3 hood: quad cage → SubD → NURBS](experiments/03-porsche-911-gt3-hood-subd-to-nurbs/) | Recover the model's own quads by removing the triangle diagonals, then SubD, then one B-spline face per quad; feature-curve extraction | 🟡 **Worked, superseded by 04.** Smooth, sewn NURBS surface within 1.2 mm of the mesh; but 1,217 small patches with edges ending at random |
+| 04 | [Porsche 911 GT3 hood: designer cage, 126 patches](experiments/04-porsche-911-gt3-hood-designer-cage/) | A low-count quad grid drawn along the design lines, fitted to the mesh as a SubD; then the *cage* is thickened into a closed SubD solid | 🟢 **Cleanest so far.** 126 NURBS patches running edge to edge, p99 1.2 mm; first usable 3 mm CAD solid (valid, survives Booleans) |
 
 ## What we know so far
 
 - **A game mesh limits accuracy.** Nothing smaller than its triangles (often 20–40 mm) can be recovered. Aim for a fair surface through
   its vertices, not one that copies the facets.
-- **Don't lay a new layout over the mesh; recover the one inside it.** Game models were usually modelled in quads and then triangulated.
-  Removing each quad's diagonal brings back the designer's edge flow (03). Traced patches (01) and automatic quad remeshing (02) both
-  fought the triangles.
+- **Fewer, bigger patches, laid along the design lines.** Recovering the game model's own quads (03) beats tracing patches (01) or automatic
+  remeshing (02), but it keeps the model's poles and half-finished lines. A small grid drawn from the design (126 quads, lines running edge to
+  edge, doubled lines at creases) and fitted as a SubD gives a far cleaner surface at the same accuracy (04). Low res, dense only where needed.
 - **Quad cage → SubD → NURBS works**, as long as the cage has few quads, creases on the real character lines, and no triangles
   (SolidCraft's Forms import needs an all-quad cage).
-- **Moving the cage points to hug the mesh makes things worse:** it creates ripples and folds at thin features.
+- **Fit the cage to the limit surface, don't push points onto the mesh:** pushing cage points onto the mesh made ripples and folds (03);
+  a least-squares SubD fit with fairness, symmetry and pinned corners stays smooth (04).
+- **For a CAD solid, thicken the cage, not the surface:** a closed cage with sharp rims becomes a valid NURBS solid (04). Offsetting the
+  NURBS sheet in OpenCASCADE crashed or self-intersected.
 - **For printing, thicken with a signed distance field.** The outer surface stays exactly as designed, and material that would poke through is
   trimmed automatically (02, 03). Offsetting the surface inward fails at tight curls and creases.
 - **Always check with the target tool's own reader or checker**, and look at the result close up, before calling anything done. Our own
   numbers have fooled us before (01).
 
-Open problems: a clean CAD **solid** (thickening a NURBS sheet where it curls tighter than the wall), designer-quality layouts
-on coarse meshes, and splitting large panels into printable pieces with alignment keys.
+Open problems: drawing the designer grid automatically (in 04 it is laid out by hand per part), sharper accuracy at tight corners,
+the same method on a whole car, and splitting large panels into printable pieces with alignment keys.
 
 ## Repository layout
 
@@ -51,13 +55,23 @@ mesh2cad/
 ├── experiments/
 │   ├── 01-porsche-911-gt3-hood-bspline-fit/      + the mesh2cad agent skill (skill/)
 │   ├── 02-lamborghini-miura-p400-body-panels/
-│   └── 03-porsche-911-gt3-hood-subd-to-nurbs/
+│   ├── 03-porsche-911-gt3-hood-subd-to-nurbs/
+│   └── 04-porsche-911-gt3-hood-designer-cage/
+├── skills/              agent skills (for Claude) distilled from the experiments
+│   ├── mesh-to-subd-nurbs/       mesh → quad cage → SubD → NURBS / STEP solid, SolidCraft-ready
+│   └── print-ready-thickening/   open surface → 3D-printable solid (SDF), cleanup, splitting, checks
 ├── LICENSE              GPL-3.0-or-later
 └── NOTICE.md            third-party assets, trademarks and code
 ```
 
 Each experiment folder has a `README.md` (what we tried, results, what worked and what didn't), its `scripts/`, `images/`, and its
 inputs and outputs. Large outputs (3 mm solids, 40–155 MB) are published as release downloads rather than committed.
+
+## Agent skills
+
+[`skills/`](skills/) holds what we learned as skills for Claude (a `SKILL.md` with the workflow and rules, plus tested scripts). To use one,
+zip its folder (or download the `.skill` file from the release) and add it as a skill in Claude, or copy the folder into your
+agent's skills directory.
 
 ## Adding an experiment
 
