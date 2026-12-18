@@ -20,7 +20,22 @@ usage: feature_curves.py skin.obj name [mirror_x]   -> name_curves.stp, name_cur
 #  6. output            : STEP file of B-spline curves (opens in Rhino, SolidCraft, any CAD), JSON, Blender preview
 import sys, os, json, numpy as np, collections, trimesh
 from scipy.interpolate import splprep, splev
-sys.path.insert(0, '/home/claude/v2'); from load import boundary_loops
+def boundary_loops(m):
+    """Boundary loops of a triangle mesh as vertex index arrays (edges used by one face, chained)."""
+    import collections
+    b = trimesh.grouping.group_rows(m.edges_sorted, require_count=1); E = m.edges_sorted[b]
+    adj = collections.defaultdict(list)
+    for a, c in E: adj[a].append(c); adj[c].append(a)
+    seen, loops = set(), []
+    for s0 in adj:
+        if s0 in seen: continue
+        loop = [s0]; seen.add(s0); prev, cur = None, s0
+        while True:
+            nx = [n for n in adj[cur] if n != prev and (n not in seen or (n == s0 and len(loop) > 2))]
+            if not nx or nx[0] == s0: break
+            loop.append(nx[0]); seen.add(nx[0]); prev, cur = cur, nx[0]
+        loops.append(np.array(loop))
+    return loops
 
 T_HI, T_LO, MIN_LEN, TURN_MAX, TOL = 3.5, 2.5, 60.0, 40.0, 0.4
 CONTRAST, SHARP_KEEP, DUP_MM, SNAP_MM, COARSE_MM = 2.0, 10.0, 4.0, 10.0, 8.0

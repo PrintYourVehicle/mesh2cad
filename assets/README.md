@@ -47,6 +47,7 @@ All files share the same coordinates, so they line up with each other.
 | [`panels_clean/`](lamborghini-miura-p400/panels_clean/) | **visible outer surfaces only**: hidden parts removed, the cabin's roof slots filled. Start here for your own remeshing or surfacing. `panels.json` lists sizes and triangle counts |
 | [`panels_quads/`](lamborghini-miura-p400/panels_quads/) | the same panels as **all-quad meshes**, symmetric left/right: one OBJ per panel plus a coloured `.blend` with all of them |
 | `miura_p400_front_clam_feature_curves.step` | character lines of the front clam as B-spline curves |
+| [experiment 06 `output/`](../experiments/06-lamborghini-miura-p400-full-body/output/) | **CAD versions of all 8 panels**: SubD cages for SolidCraft/Blender Forms (`.blend` + `.json`), NURBS sheets (STEP), closed 3 mm SubD cages and 3 mm CAD solids (STEP), and an assembly `.blend` with every cage in place. The 3 mm print STLs and the two clams' CAD solids are release downloads |
 
 Panels: front clam (bonnet + front wings), cabin (roof, pillars, window frames), rear clam (engine cover + rear wings), tail panel,
 left and right doors, sill covers.

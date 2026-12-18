@@ -7,7 +7,8 @@
 import sys, numpy as np, trimesh
 from scipy.spatial import cKDTree
 s = trimesh.load(sys.argv[1]); d = trimesh.load(sys.argv[2])
-cp, dist, tri = trimesh.proximity.closest_point(d, s.triangles_center)
+C = s.triangles_center; parts_ = [trimesh.proximity.closest_point(d, C[i:i + 40000]) for i in range(0, len(C), 40000)]   # in chunks: memory
+cp = np.vstack([p[0] for p in parts_]); dist = np.concatenate([p[1] for p in parts_])
 E = d.edges_sorted; u, cnt = np.unique(E, axis=0, return_counts=True); be = u[cnt == 1]
 bpts = np.vstack([np.linspace(d.vertices[a], d.vertices[b], 6) for a, b in be])
 onedge = cKDTree(bpts).query(cp)[0] < 0.3

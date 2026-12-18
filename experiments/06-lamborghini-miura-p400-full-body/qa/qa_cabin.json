@@ -1,0 +1,74 @@
+{
+ "cage_quality": "/home/claude/v9/out/cabin_fit.json: 116 quads; corner angle min 25 p5 58 max 154; quads with an angle < 40: 4; interior poles 0 (on creases 0); irregular boundary vertices 8 (concave hole corners expected: 8)",
+ "cage": {
+  "points": 189,
+  "quads": 116,
+  "creases": 38,
+  "semi_sharp": 6,
+  "corners": 40
+ },
+ "deviation_mm_uniform_area": {
+  "surface_to_mesh": {
+   "p50": 0.226,
+   "p99": 1.092,
+   "max": 2.774
+  },
+  "mesh_to_surface": {
+   "p50": 0.225,
+   "p99": 1.092,
+   "max": 2.248
+  }
+ },
+ "nurbs_sheet": "116 B-spline faces, sewn at 0.01 mm in 8s: free edges 146 (open cage edges: 146 quad sides), multiple edges 0, valid True, interpolation error max 0.112 mm",
+ "solidcraft_reader": "FORM 'Miura P400 cabin': 189 points, faces by size {4: 116}, 38 edge creases (sharpness Some(10.0)), 40 vertex creases, subdivision level 2, bounds mm [-873.9, -707.4, 180.5] .. [873.9, 853.0, 968.5]",
+ "blender_vs_ours": {
+  "blender_points": 30864,
+  "ours": 30864,
+  "blender_to_ours_max": 0.0,
+  "ours_to_blender_max": 0.0,
+  "p99": 0.0
+ },
+ "print_stl": {
+  "cabin_3mm_print_L.stl": {
+   "triangles": 653682,
+   "watertight": true,
+   "winding_ok": true,
+   "volume_cm3": 1826.9,
+   "design_vertices_exact_pct": 100.0,
+   "intersecting_triangle_pairs": 6,
+   "back_depth_median": 2.96,
+   "back_depth_p99": 3.0,
+   "back_depth_max": 3.36
+  },
+  "cabin_3mm_print_R.stl": {
+   "triangles": 653682,
+   "watertight": true,
+   "winding_ok": true,
+   "volume_cm3": 1826.9,
+   "design_vertices_exact_pct": 100.0,
+   "intersecting_triangle_pairs": 6,
+   "back_depth_median": 2.96,
+   "back_depth_p99": 3.0,
+   "back_depth_max": 3.36,
+   "note": "mirror of the _L half"
+  }
+ },
+ "closed_cage": "closed cage: 378 points, 378 quads, open edges 0, non-manifold 0",
+ "cad_solid": [
+  "378 B-spline faces, sewn at 0.01 mm in 14s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.145 mm",
+  "solid: valid True, volume 3620.0 cm3"
+ ],
+ "solidcraft_reader_3mm": "FORM 'Miura P400 cabin 3mm SubD solid': 378 points, faces by size {4: 378}, 368 edge creases (sharpness Some(10.0)), 80 vertex creases, subdivision level 2, bounds mm [-873.9, -707.4, 180.5] .. [873.9",
+ "step_readback": [
+  "cabin_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 378, valid True, volume 3620.0 cm3, area 2.529 m2, size 1743 x 1558 x 782 mm"
+ ],
+ "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 88}",
+ "boolean_half_cut": "cabin_3mm_solid.brep cut done True valid True half volume 1908.2 of 3620.0 cm3",
+ "wall_thickness": [
+  "/home/claude/v9/out/cabin_3mm_cage.json samples 26687 wall thickness p1 2.76 p5 2.88 p50 2.92 p95 3.03 max 1737.09 mm; under 2.5 mm: 0.34 %",
+  "thin zone at [-580.  731.  883.] n 24 min 1.92",
+  "thin zone at [-324. -646.  618.] n 26 min 1.23",
+  "thin zone at [579. 728. 879.] n 12 min 2.00",
+  "thin zone at [ 327. -645.  618.] n 17 min 1.27"
+ ]
+}

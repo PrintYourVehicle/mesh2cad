@@ -142,7 +142,12 @@ def load_surface(path: str) -> SurfaceInfo:
 
     winding_ok = bool(m.is_winding_consistent)
     if not winding_ok:
+        # fix_winding makes the winding consistent but may pick the OPPOSITE global orientation, which then thickens
+        # the part outward. Keep the side the input's normals voted for (area-weighted).
+        n_before = m.face_normals.copy(); a_ = m.area_faces.copy()
         trimesh.repair.fix_winding(m)
+        if float((a_ * (m.face_normals * n_before).sum(1)).sum()) < 0:
+            m.invert()
 
     edges = np.sort(m.edges, axis=1)
     _, cnt = np.unique(edges, axis=0, return_counts=True)

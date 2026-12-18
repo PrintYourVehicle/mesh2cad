@@ -10,9 +10,9 @@ didn't.
 If you just want usable files, go to **[`assets/`](assets/)**. The parts there are already extracted, cleaned and scaled to the real
 car, ready to download.
 
-| Miura P400 body panels (experiment 02) | GT3 hood as a clean 164-patch grid (experiment 05) |
+| Miura P400, whole body as SubD cages and NURBS (experiment 06) | GT3 hood as a clean 164-patch grid (experiment 05) |
 |---|---|
-| ![](experiments/02-lamborghini-miura-p400-body-panels/images/01_quad_panels_coloured.png) | ![](experiments/05-porsche-911-gt3-hood-clean-grid/images/01_cage_and_nurbs.png) |
+| ![](experiments/06-lamborghini-miura-p400-full-body/images/01_assembled_hero.png) | ![](experiments/05-porsche-911-gt3-hood-clean-grid/images/01_cage_and_nurbs.png) |
 
 ## Experiments
 
@@ -23,6 +23,7 @@ car, ready to download.
 | 03 | [Porsche 911 GT3 hood: quad cage → SubD → NURBS](experiments/03-porsche-911-gt3-hood-subd-to-nurbs/) | Recover the model's own quads by removing the triangle diagonals, then SubD, then one B-spline face per quad; feature-curve extraction | 🟡 **Worked, superseded by 04.** Smooth, sewn NURBS surface within 1.2 mm of the mesh; but 1,217 small patches with edges ending at random |
 | 04 | [Porsche 911 GT3 hood: designer cage, 126 patches](experiments/04-porsche-911-gt3-hood-designer-cage/) | A low-count quad grid drawn along the design lines, fitted to the mesh as a SubD; then the *cage* is thickened into a closed SubD solid | 🟡 **Worked, superseded by 05.** 126 NURBS patches, p99 1.2 mm; first usable 3 mm CAD solid; but 8 poles on creases (a pinched vent corner) and wrongly assigned wall creases |
 | 05 | [Porsche 911 GT3 hood: clean grid, flip-flop step](experiments/05-porsche-911-gt3-hood-clean-grid/) | A plain quad grid with no poles; vents cut out of the grid; the step that reverses direction along the hood modelled as one line pair; every crease target checked by height | 🟢 **Cleanest so far.** 164 patches, 0 poles, smooth vent corners, p99 0.81 mm; 3 mm CAD solid with 0 self-intersections. The README lists what went wrong in 04 |
+| 06 | [Lamborghini Miura P400: the whole body with the 05 method](experiments/06-lamborghini-miura-p400-full-body/) | All 8 outer panels: rolled edges peeled, each grid laid out on a flat (LSCM) map of the panel, fitted as SubD, then NURBS, 3 mm CAD solids and 3 mm print solids; checked against the blueprint and published dimensions | 🟢 **Whole car, working.** 1,418 patches; every sheet valid; small panels p99 ~1 mm, rear clam 1.7, front clam 3.0 (facet sag); length within 2 mm. 🟡 CAD solids flag 9–254 self-intersecting faces each; print STLs are watertight and nearly free of them |
 
 ## What we know so far
 
@@ -45,11 +46,18 @@ car, ready to download.
   NURBS sheet in OpenCASCADE crashed or self-intersected.
 - **For printing, thicken with a signed distance field.** The outer surface stays exactly as designed, and material that would poke through is
   trimmed automatically (02, 03). Offsetting the surface inward fails at tight curls and creases.
+- **Peel the game mesh's fake thickness and check the target's symmetry before fitting.** Rolled-down edges (2–6 mm) are spread over
+  a whole cage strip otherwise. A peel can also eat one side of a panel and not the other (06).
+- **Lay out wrapping panels on a flat map.** Flatten the panel half (LSCM) and draw the grid there, with nodes snapped to the outline and to
+  measured feature lines. Take outline corners from the outline's turning angle, never by eye (06).
+- **Check the fitted surface for self-intersections, not only its distance to the mesh.** Thin rings round narrow openings folded over
+  themselves while fitting within a few mm (06).
 - **Always check with the target tool's own reader or checker**, and look at the result close up, before calling anything done. Our own
   numbers have fooled us before (01).
 
-Open problems: drawing the grid automatically (in 04 and 05 it is laid out per part), ending doubled lines cleanly where they're no longer needed,
-the same method on a whole car, and splitting large panels into printable pieces with alignment keys.
+Open problems: drawing the grid automatically (it is still laid out per part, even for the whole car in 06), ending doubled lines cleanly
+where they're no longer needed, CAD solids without self-intersections where features are only a few mm across (06), a pole-free layout
+around round openings in curved surface (06), and splitting large panels into printable pieces with alignment keys.
 
 ## Repository layout
 
@@ -64,7 +72,8 @@ mesh2cad/
 │   ├── 02-lamborghini-miura-p400-body-panels/
 │   ├── 03-porsche-911-gt3-hood-subd-to-nurbs/
 │   ├── 04-porsche-911-gt3-hood-designer-cage/
-│   └── 05-porsche-911-gt3-hood-clean-grid/
+│   ├── 05-porsche-911-gt3-hood-clean-grid/
+│   └── 06-lamborghini-miura-p400-full-body/
 ├── skills/              agent skills (for Claude) distilled from the experiments
 │   ├── mesh-to-subd-nurbs/       mesh → quad cage → SubD → NURBS / STEP solid, SolidCraft-ready
 │   └── print-ready-thickening/   open surface → 3D-printable solid (SDF), cleanup, splitting, checks

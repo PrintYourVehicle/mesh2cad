@@ -40,6 +40,10 @@ verify_solid.py panel_3mm.stl panel.stl
    voxel size stays small. The voxel size grows with the part's area: a 1.8 m front clam at a 25e6 budget had 1.2 mm voxels, while four sections at 35e6 had 0.57–0.61 mm.
    A bed-sized section is needed anyway.
 4. **Thicken one part per process,** in sequence. Memory is about 4.3 GB at a 35e6 budget, and several parts in one process have run out of 8 GB.
+   For a mirror-symmetric part split at x = 0, thicken one half and mirror the
+   solid (x → −x, reverse the faces): it is exact and halves the time. **Check which side the material went to** (a few points of the solid
+   against the surface normal). If the input's winding is inconsistent, `thicken_core.py` makes it consistent and then keeps the side the
+   input's normals vote for. Before this fix, one half of the Miura front clam was thickened outward, and nothing else flagged it.
 5. **Verify** with `verify_solid.py`: closed, consistent winding, **100 % of design vertices unchanged**, back depth (median about t, max a bit over t at
    corners), and self-intersecting triangle pairs. Then look at sections, outer surface against solid.
 6. **Name what is left.** A few intersecting triangle pairs at fins thinner than the wall are normal. Report where they are. Slicers usually merge them.

@@ -66,7 +66,7 @@ def hold_rows(P0, F, crease, target, nv):
     A = sp.csr_matrix((V_, (R_, C_)), shape=(r, 3 * nv)); return A, A @ P0.ravel()
 
 def fit(c, target, lines=None, mirror_x=None, iters=12, level=4, lam=0.02, line_w=1.5, verbose=True, hold=3.0):
-    P = np.array(c['P'], float); F = c['F']; crease = c.get('crease', []); corners = c.get('corners', []); nv = len(P)
+    P = np.array(c['P'], float); P0 = P.copy(); F = c['F']; crease = c.get('crease', []); corners = c.get('corners', []); nv = len(P)
     T, Qk, Ck, face_of = limit_operator(nv, F, crease, corners, level, _cs(c))
     Tri = np.vstack([Qk[:, [0, 1, 2]], Qk[:, [0, 2, 3]]])
     from collections import Counter
@@ -123,7 +123,12 @@ def fit(c, target, lines=None, mirror_x=None, iters=12, level=4, lam=0.02, line_
         A = sp.vstack([b[0] for b in blocks]).tocsr(); b = np.concatenate([b[1] for b in blocks])
         p = spsolve((A.T @ A).tocsc(), A.T @ b)
         if mirror_x is not None:
-            Pn = p.reshape(-1, 3); Pm = Pn[mir].copy(); Pm[:, 0] = 2 * mirror_x - Pm[:, 0]; p = ((Pn + Pm) / 2).ravel()
+            Pn = p.reshape(-1, 3); Pm = Pn[mir].copy(); Pm[:, 0] = 2 * mirror_x - Pm[:, 0]; Pn = (Pn + Pm) / 2
+            # no point may slide across the mirror plane: its mirror twin would cross it and the surface folds over itself
+            # there (thin centre bars, slots near x = 0). Keep each point on its side, at least half its start distance.
+            s0 = np.sign(P0[:, 0] - mirror_x); off = s0 != 0
+            lim_ = np.abs(P0[:, 0] - mirror_x) / 2; dx = (Pn[:, 0] - mirror_x) * s0
+            bad = off & (dx < lim_); Pn[bad, 0] = mirror_x + s0[bad] * lim_[bad]; p = Pn.ravel()
         if verbose: print(f'round {it}: surface->mesh p50 {np.median(dd):.3f} p99 {np.percentile(dd, 99):.2f} max {dd.max():.2f} | mesh->surface p99 {np.percentile(dds, 99):.2f} max {dds.max():.2f} mm', flush=True)
     P = p.reshape(-1, 3); X = T @ P
     d = trimesh.proximity.closest_point(target, X)[1]; dm = trimesh.proximity.closest_point(trimesh.Trimesh(X, Tri, process=False), ms)[1]

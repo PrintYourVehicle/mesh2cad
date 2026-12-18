@@ -1,0 +1,552 @@
+{
+ "front_clam": {
+  "cage_quality": "/home/claude/v9/out/front_clam_fit.json: 394 quads; corner angle min 10 p5 45 max 173; quads with an angle < 40: 38; interior poles 24 (on creases 0); irregular boundary vertices 8 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 468,
+   "quads": 394,
+   "creases": 118,
+   "semi_sharp": 118,
+   "corners": 40
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.403,
+    "p99": 3.02,
+    "max": 7.458
+   },
+   "mesh_to_surface": {
+    "p50": 0.401,
+    "p99": 3.157,
+    "max": 6.347
+   }
+  },
+  "nurbs_sheet": "394 B-spline faces, sewn at 0.01 mm in 14s: free edges 160 (open cage edges: 160 quad sides), multiple edges 0, valid True, interpolation error max 0.216 mm",
+  "solidcraft_reader": "FORM 'Miura P400 front clam': 468 points, faces by size {4: 394}, 118 edge creases (sharpness Some(1.999999952104794)), 40 vertex creases, subdivision level 2, bounds mm [-888.1, -2173.6, 18.3] .. [88",
+  "blender_vs_ours": {
+   "blender_points": 102138,
+   "ours": 102138,
+   "blender_to_ours_max": 0.002,
+   "ours_to_blender_max": 0.002,
+   "p99": 0.0
+  },
+  "print_stl": {
+   "front_clam_3mm_print_L.stl": {
+    "triangles": 853390,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 4956.8,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 38,
+    "back_depth_median": 2.96,
+    "back_depth_p99": 3.0,
+    "back_depth_max": 3.58
+   },
+   "front_clam_3mm_print_R.stl": {
+    "triangles": 853390,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 4956.8,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 38,
+    "back_depth_median": 2.96,
+    "back_depth_p99": 3.0,
+    "back_depth_max": 3.58,
+    "note": "mirror of the _L half"
+   }
+  },
+  "closed_cage": "closed cage: 936 points, 948 quads, open edges 0, non-manifold 0",
+  "cad_solid": [
+   "948 B-spline faces, sewn at 0.01 mm in 34s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.218 mm",
+   "solid: valid True, volume 9876.8 cm3"
+  ],
+  "solidcraft_reader_3mm": "FORM 'Miura P400 front clam 3mm SubD solid': 936 points, faces by size {4: 948}, 556 edge creases (sharpness Some(10.0)), 80 vertex creases, subdivision level 2, bounds mm [-888.1, -2173.6, 18.3] .. [",
+  "step_readback": [
+   "front_clam_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 948, valid True, volume 9876.8 cm3, area 6.791 m2, size 1775 x 1719 x 624 mm"
+  ],
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 224}",
+  "boolean_half_cut": "front_clam_3mm_solid.brep cut done True valid True half volume 9876.8 of 9876.8 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/front_clam_3mm_cage.json samples 28218 wall thickness p1 2.18 p5 2.70 p50 2.95 p95 3.25 max 2101.39 mm; under 2.5 mm: 2.26 %",
+   "thin zone at [-245. -713.  614.] n 46 min 0.45",
+   "thin zone at [  453. -1926.   100.] n 10 min 1.51",
+   "thin zone at [-434. -998.  597.] n 100 min 2.09",
+   "thin zone at [ -530. -1905.   102.] n 12 min 0.08",
+   "thin zone at [  -90. -1999.   127.] n 6 min 1.51",
+   "thin zone at [ 275. -704.  614.] n 59 min 0.04",
+   "thin zone at [ -327. -1985.   132.] n 5 min 0.44",
+   "thin zone at [  637. -1942.   164.] n 5 min 2.47",
+   "thin zone at [ 433. -998.  597.] n 110 min 2.09",
+   "thin zone at [  691. -1999.   290.] n 8 min 0.43",
+   "thin zone at [ -735. -1766.   483.] n 7 min 1.86",
+   "thin zone at [  357. -1984.   131.] n 8 min 1.35",
+   "thin zone at [  738. -1699.   517.] n 8 min 2.14",
+   "thin zone at [  528. -1921.   109.] n 15 min 0.25",
+   "thin zone at [ -780. -1286.   626.] n 12 min 1.58",
+   "thin zone at [ -690. -2000.   289.] n 14 min 0.72",
+   "thin zone at [  780. -1136.   635.] n 16 min 1.84",
+   "thin zone at [  781. -1305.   624.] n 6 min 1.66",
+   "thin zone at [ 781. -935.  632.] n 9 min 1.72",
+   "thin zone at [ -531. -2005.   201.] n 13 min 0.03",
+   "thin zone at [-376. -675.  615.] n 6 min 0.83",
+   "thin zone at [-776. -810.  628.] n 5 min 1.88",
+   "thin zone at [ -375. -1483.   546.] n 5 min 1.12",
+   "thin zone at [   81. -1999.   127.] n 5 min 0.29",
+   "thin zone at [  341. -2020.   165.] n 5 min 0.68",
+   "thin zone at [  373. -1481.   547.] n 5 min 1.61"
+  ]
+ },
+ "cabin": {
+  "cage_quality": "/home/claude/v9/out/cabin_fit.json: 116 quads; corner angle min 25 p5 58 max 154; quads with an angle < 40: 4; interior poles 0 (on creases 0); irregular boundary vertices 8 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 189,
+   "quads": 116,
+   "creases": 38,
+   "semi_sharp": 6,
+   "corners": 40
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.226,
+    "p99": 1.092,
+    "max": 2.774
+   },
+   "mesh_to_surface": {
+    "p50": 0.225,
+    "p99": 1.092,
+    "max": 2.248
+   }
+  },
+  "nurbs_sheet": "116 B-spline faces, sewn at 0.01 mm in 8s: free edges 146 (open cage edges: 146 quad sides), multiple edges 0, valid True, interpolation error max 0.112 mm",
+  "solidcraft_reader": "FORM 'Miura P400 cabin': 189 points, faces by size {4: 116}, 38 edge creases (sharpness Some(10.0)), 40 vertex creases, subdivision level 2, bounds mm [-873.9, -707.4, 180.5] .. [873.9, 853.0, 968.5]",
+  "blender_vs_ours": {
+   "blender_points": 30864,
+   "ours": 30864,
+   "blender_to_ours_max": 0.0,
+   "ours_to_blender_max": 0.0,
+   "p99": 0.0
+  },
+  "print_stl": {
+   "cabin_3mm_print_L.stl": {
+    "triangles": 653682,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 1826.9,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 6,
+    "back_depth_median": 2.96,
+    "back_depth_p99": 3.0,
+    "back_depth_max": 3.36
+   },
+   "cabin_3mm_print_R.stl": {
+    "triangles": 653682,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 1826.9,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 6,
+    "back_depth_median": 2.96,
+    "back_depth_p99": 3.0,
+    "back_depth_max": 3.36,
+    "note": "mirror of the _L half"
+   }
+  },
+  "closed_cage": "closed cage: 378 points, 378 quads, open edges 0, non-manifold 0",
+  "cad_solid": [
+   "378 B-spline faces, sewn at 0.01 mm in 14s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.145 mm",
+   "solid: valid True, volume 3620.0 cm3"
+  ],
+  "solidcraft_reader_3mm": "FORM 'Miura P400 cabin 3mm SubD solid': 378 points, faces by size {4: 378}, 368 edge creases (sharpness Some(10.0)), 80 vertex creases, subdivision level 2, bounds mm [-873.9, -707.4, 180.5] .. [873.9",
+  "step_readback": [
+   "cabin_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 378, valid True, volume 3620.0 cm3, area 2.529 m2, size 1743 x 1558 x 782 mm"
+  ],
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 88}",
+  "boolean_half_cut": "cabin_3mm_solid.brep cut done True valid True half volume 1908.2 of 3620.0 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/cabin_3mm_cage.json samples 26687 wall thickness p1 2.76 p5 2.88 p50 2.92 p95 3.03 max 1737.09 mm; under 2.5 mm: 0.34 %",
+   "thin zone at [-580.  731.  883.] n 24 min 1.92",
+   "thin zone at [-324. -646.  618.] n 26 min 1.23",
+   "thin zone at [579. 728. 879.] n 12 min 2.00",
+   "thin zone at [ 327. -645.  618.] n 17 min 1.27"
+  ]
+ },
+ "rear_clam": {
+  "cage_quality": "/home/claude/v9/out/rear_clam_fit.json: 510 quads; corner angle min 14 p5 56 max 176; quads with an angle < 40: 36; interior poles 2 (on creases 0); irregular boundary vertices 26 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 604,
+   "quads": 510,
+   "creases": 174,
+   "semi_sharp": 90,
+   "corners": 42
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.273,
+    "p99": 1.681,
+    "max": 4.667
+   },
+   "mesh_to_surface": {
+    "p50": 0.273,
+    "p99": 1.769,
+    "max": 6.096
+   }
+  },
+  "nurbs_sheet": "510 B-spline faces, sewn at 0.01 mm in 18s: free edges 196 (open cage edges: 196 quad sides), multiple edges 0, valid True, interpolation error max 0.115 mm",
+  "solidcraft_reader": "FORM 'Miura P400 rear clam': 604 points, faces by size {4: 510}, 174 edge creases (sharpness Some(3.000000225043209)), 42 vertex creases, subdivision level 2, bounds mm [-881.0, 783.5, 51.5] .. [881.0",
+  "blender_vs_ours": {
+   "blender_points": 132124,
+   "ours": 132124,
+   "blender_to_ours_max": 0.018,
+   "ours_to_blender_max": 0.018,
+   "p99": 0.0
+  },
+  "print_stl": {
+   "rear_clam_3mm_print_L.stl": {
+    "triangles": 909660,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 3578.7,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 14,
+    "back_depth_median": 2.96,
+    "back_depth_p99": 3.03,
+    "back_depth_max": 3.51
+   },
+   "rear_clam_3mm_print_R.stl": {
+    "triangles": 909660,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 3578.7,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 14,
+    "back_depth_median": 2.96,
+    "back_depth_p99": 3.03,
+    "back_depth_max": 3.51,
+    "note": "mirror of the _L half"
+   }
+  },
+  "closed_cage": "closed cage: 1208 points, 1216 quads, open edges 0, non-manifold 0",
+  "cad_solid": [
+   "1216 B-spline faces, sewn at 0.01 mm in 46s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.185 mm",
+   "solid: valid True, volume 7152.8 cm3"
+  ],
+  "solidcraft_reader_3mm": "FORM 'Miura P400 rear clam 3mm SubD solid': 1208 points, faces by size {4: 1216}, 740 edge creases (sharpness Some(10.0)), 84 vertex creases, subdivision level 2, bounds mm [-881.0, 783.2, 51.5] .. [8",
+  "step_readback": [
+   "rear_clam_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 1216, valid True, volume 7152.8 cm3, area 4.898 m2, size 1761 x 1385 x 871 mm"
+  ],
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 141}",
+  "boolean_half_cut": "rear_clam_3mm_solid.brep cut done True valid True half volume 7152.7 of 7152.8 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/rear_clam_3mm_cage.json samples 26518 wall thickness p1 2.55 p5 2.84 p50 2.97 p95 3.13 max 1740.76 mm; under 2.5 mm: 0.87 %",
+   "thin zone at [ 406. 2146.  499.] n 47 min 0.04",
+   "thin zone at [ 735. 2105.  390.] n 19 min 0.51",
+   "thin zone at [-412. 2146.  499.] n 52 min 0.13",
+   "thin zone at [-733. 2104.  387.] n 19 min 0.32",
+   "thin zone at [ 731. 2069.  336.] n 8 min 2.15",
+   "thin zone at [ 529. 2088.  534.] n 8 min 0.42",
+   "thin zone at [-536. 2094.  538.] n 8 min 0.11",
+   "thin zone at [ 527. 2014.  543.] n 5 min 1.86"
+  ]
+ },
+ "tail_panel": {
+  "cage_quality": "tail_panel_fit.json: 30 quads; corner angle min 84 p5 85 max 96; quads with an angle < 40: 0; interior poles 0 (on creases 0); irregular boundary vertices 0 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 42,
+   "quads": 30,
+   "creases": 12,
+   "semi_sharp": 12,
+   "corners": 6
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.128,
+    "p99": 0.966,
+    "max": 2.189
+   },
+   "mesh_to_surface": {
+    "p50": 0.126,
+    "p99": 0.926,
+    "max": 2.299
+   }
+  },
+  "nurbs_sheet": "30 B-spline faces, sewn at 0.01 mm in 1s: free edges 22 (open cage edges: 22 quad sides), multiple edges 0, valid True, interpolation error max 0.114 mm",
+  "solidcraft_reader": "FORM 'Miura P400 tail panel': 42 points, faces by size {4: 30}, 12 edge creases (sharpness Some(3.000000225043209)), 6 vertex creases, subdivision level 2, bounds mm [-539.8, 1678.4, 516.4] .. [539.8,",
+  "blender_vs_ours": {
+   "blender_points": 7857,
+   "ours": 7857,
+   "blender_to_ours_max": 0.001,
+   "ours_to_blender_max": 0.001,
+   "p99": 0.001
+  },
+  "print_stl": {
+   "tail_panel_3mm_print.stl": {
+    "triangles": 644276,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 1758.1,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 0,
+    "back_depth_median": 2.97,
+    "back_depth_p99": 2.99,
+    "back_depth_max": 3.39
+   }
+  },
+  "closed_cage": "closed cage: 84 points, 82 quads, open edges 0, non-manifold 0",
+  "cad_solid": [
+   "82 B-spline faces, sewn at 0.01 mm in 3s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.114 mm",
+   "solid: valid True, volume 1733.0 cm3"
+  ],
+  "solidcraft_reader_3mm": "FORM 'Miura P400 tail panel 3mm SubD solid': 84 points, faces by size {4: 82}, 68 edge creases (sharpness Some(10.0)), 12 vertex creases, subdivision level 2, bounds mm [-539.8, 1677.6, 516.4] .. [539",
+  "step_readback": [
+   "tail_panel_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 82, valid True, volume 1733.0 cm3, area 1.202 m2, size 1080 x 509 x 151 mm"
+  ],
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 9}",
+  "boolean_half_cut": "tail_panel_3mm_solid.brep cut done True valid True half volume 1206.8 of 1733.0 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/tail_panel_3mm_cage.json samples 28333 wall thickness p1 2.15 p5 2.69 p50 2.95 p95 3.18 max 45.24 mm; under 2.5 mm: 2.83 %",
+   "thin zone at [ 481. 2120.  541.] n 402 min 1.00",
+   "thin zone at [-481. 2121.  541.] n 400 min 1.22"
+  ]
+ },
+ "door_left": {
+  "cage_quality": "/home/claude/v9/out/door_left_fit.json: 109 quads; corner angle min 5 p5 34 max 175; quads with an angle < 40: 23; interior poles 6 (on creases 6); irregular boundary vertices 5 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 128,
+   "quads": 109,
+   "creases": 27,
+   "semi_sharp": 27,
+   "corners": 13
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.213,
+    "p99": 1.159,
+    "max": 5.08
+   },
+   "mesh_to_surface": {
+    "p50": 0.214,
+    "p99": 1.266,
+    "max": 5.074
+   }
+  },
+  "nurbs_sheet": "109 B-spline faces, sewn at 0.01 mm in 4s: free edges 40 (open cage edges: 40 quad sides), multiple edges 0, valid True, interpolation error max 0.100 mm",
+  "solidcraft_reader": "FORM 'Miura P400 door left': 128 points, faces by size {4: 109}, 27 edge creases (sharpness Some(1.999999952104794)), 13 vertex creases, subdivision level 2, bounds mm [578.9, -544.5, 169.9] .. [881.9",
+  "blender_vs_ours": {
+   "blender_points": 28223,
+   "ours": 28223,
+   "blender_to_ours_max": 0.0,
+   "ours_to_blender_max": 0.0,
+   "p99": 0.0
+  },
+  "print_stl": {
+   "door_left_3mm_print.stl": {
+    "triangles": 642626,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 1707.8,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 76,
+    "back_depth_median": 2.97,
+    "back_depth_p99": 3.0,
+    "back_depth_max": 3.27
+   }
+  },
+  "closed_cage": "closed cage: 256 points, 258 quads, open edges 0, non-manifold 0",
+  "cad_solid": [
+   "258 B-spline faces, sewn at 0.01 mm in 10s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.109 mm",
+   "solid: valid True, volume 1702.8 cm3"
+  ],
+  "solidcraft_reader_3mm": "FORM 'Miura P400 door left 3mm SubD solid': 256 points, faces by size {4: 258}, 134 edge creases (sharpness Some(10.0)), 26 vertex creases, subdivision level 2, bounds mm [578.9, -544.5, 169.9] .. [88",
+  "step_readback": [
+   "door_left_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 258, valid True, volume 1702.8 cm3, area 1.181 m2, size 297 x 1290 x 706 mm"
+  ],
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 254}",
+  "boolean_half_cut": "door_left_3mm_solid.brep cut done True valid True half volume 780.3 of 1702.8 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/door_left_3mm_cage.json samples 27362 wall thickness p1 2.78 p5 2.90 p50 2.96 p95 3.05 max 74.12 mm; under 2.5 mm: 0.24 %",
+   "thin zone at [ 766. -186.  613.] n 5 min 2.11",
+   "thin zone at [750. 626. 626.] n 20 min 1.98",
+   "thin zone at [787. 573. 617.] n 20 min 2.23",
+   "thin zone at [598. 688. 862.] n 11 min 2.34"
+  ]
+ },
+ "door_right": {
+  "cage_quality": "/home/claude/v9/out/door_right_fit.json: 109 quads; corner angle min 5 p5 34 max 175; quads with an angle < 40: 23; interior poles 6 (on creases 6); irregular boundary vertices 5 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 128,
+   "quads": 109,
+   "creases": 27,
+   "semi_sharp": 27,
+   "corners": 13
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.212,
+    "p99": 1.155,
+    "max": 5.11
+   },
+   "mesh_to_surface": {
+    "p50": 0.214,
+    "p99": 1.275,
+    "max": 5.302
+   }
+  },
+  "nurbs_sheet": "109 B-spline faces, sewn at 0.01 mm in 4s: free edges 40 (open cage edges: 40 quad sides), multiple edges 0, valid True, interpolation error max 0.109 mm",
+  "solidcraft_reader": "FORM 'Miura P400 door right': 128 points, faces by size {4: 109}, 27 edge creases (sharpness Some(1.999999952104794)), 13 vertex creases, subdivision level 2, bounds mm [-881.9, -544.5, 169.9] .. [-57",
+  "blender_vs_ours": {
+   "blender_points": 28223,
+   "ours": 28223,
+   "blender_to_ours_max": 0.0,
+   "ours_to_blender_max": 0.0,
+   "p99": 0.0
+  },
+  "cad_solid": [
+   "258 B-spline faces, sewn at 0.01 mm in 11s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.109 mm",
+   "solid: valid True, volume 1702.8 cm3"
+  ],
+  "print_stl": {
+   "door_right_3mm_print.stl": {
+    "triangles": 642626,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 1707.8,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 76,
+    "back_depth_median": 2.97,
+    "back_depth_p99": 3.0,
+    "back_depth_max": 3.27,
+    "note": "mirror of door_left_3mm_print.stl"
+   }
+  },
+  "checks_note": "mirror image of door_left: closed cage, print STL and the checks on them are the same as for door_left",
+  "closed_cage": "closed cage: 256 points, 258 quads, open edges 0, non-manifold 0",
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 254}",
+  "boolean_half_cut": "door_left_3mm_solid.brep cut done True valid True half volume 780.3 of 1702.8 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/door_left_3mm_cage.json samples 27362 wall thickness p1 2.78 p5 2.90 p50 2.96 p95 3.05 max 74.12 mm; under 2.5 mm: 0.24 %",
+   "thin zone at [ 766. -186.  613.] n 5 min 2.11",
+   "thin zone at [750. 626. 626.] n 20 min 1.98",
+   "thin zone at [787. 573. 617.] n 20 min 2.23",
+   "thin zone at [598. 688. 862.] n 11 min 2.34"
+  ]
+ },
+ "sill_left": {
+  "cage_quality": "/home/claude/v9/out/sill_left_fit.json: 75 quads; corner angle min 24 p5 54 max 157; quads with an angle < 40: 5; interior poles 0 (on creases 0); irregular boundary vertices 4 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 98,
+   "quads": 75,
+   "creases": 42,
+   "semi_sharp": 41,
+   "corners": 7
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.214,
+    "p99": 1.223,
+    "max": 2.555
+   },
+   "mesh_to_surface": {
+    "p50": 0.216,
+    "p99": 1.227,
+    "max": 2.564
+   }
+  },
+  "nurbs_sheet": "75 B-spline faces, sewn at 0.01 mm in 4s: free edges 46 (open cage edges: 46 quad sides), multiple edges 0, valid True, interpolation error max 0.139 mm",
+  "solidcraft_reader": "FORM 'Miura P400 sill cover left': 98 points, faces by size {4: 75}, 42 edge creases (sharpness Some(3.000000225043209)), 7 vertex creases, subdivision level 2, bounds mm [634.7, -838.0, -1.8] .. [863",
+  "blender_vs_ours": {
+   "blender_points": 19568,
+   "ours": 19568,
+   "blender_to_ours_max": 0.2,
+   "ours_to_blender_max": 0.2,
+   "p99": 0.0
+  },
+  "print_stl": {
+   "sill_left_3mm_print.stl": {
+    "triangles": 668698,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 1762.4,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 2,
+    "back_depth_median": 2.98,
+    "back_depth_p99": 3.01,
+    "back_depth_max": 3.29
+   }
+  },
+  "closed_cage": "closed cage: 196 points, 196 quads, open edges 0, non-manifold 0",
+  "cad_solid": [
+   "196 B-spline faces, sewn at 0.01 mm in 7s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.155 mm",
+   "solid: valid True, volume 1753.6 cm3"
+  ],
+  "solidcraft_reader_3mm": "FORM 'Miura P400 sill cover left 3mm SubD solid': 196 points, faces by size {4: 196}, 176 edge creases (sharpness Some(10.0)), 14 vertex creases, subdivision level 2, bounds mm [634.4, -838.0, -1.8] .",
+  "step_readback": [
+   "sill_left_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 196, valid True, volume 1753.6 cm3, area 1.209 m2, size 229 x 1785 x 180 mm"
+  ],
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 27}",
+  "boolean_half_cut": "sill_left_3mm_solid.brep cut done True valid True half volume 795.0 of 1753.6 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/sill_left_3mm_cage.json samples 27479 wall thickness p1 2.70 p5 2.87 p50 2.97 p95 3.12 max 128.82 mm; under 2.5 mm: 0.21 %",
+   "thin zone at [817. 592. 161.] n 13 min 2.25",
+   "thin zone at [731. 535.  20.] n 14 min 2.08",
+   "thin zone at [ 844. -806.  157.] n 9 min 2.34"
+  ]
+ },
+ "sill_right": {
+  "cage_quality": "/home/claude/v9/out/sill_right_fit.json: 75 quads; corner angle min 24 p5 54 max 157; quads with an angle < 40: 5; interior poles 0 (on creases 0); irregular boundary vertices 4 (concave hole corners expected: 8)",
+  "cage": {
+   "points": 98,
+   "quads": 75,
+   "creases": 42,
+   "semi_sharp": 41,
+   "corners": 7
+  },
+  "deviation_mm_uniform_area": {
+   "surface_to_mesh": {
+    "p50": 0.215,
+    "p99": 1.224,
+    "max": 2.68
+   },
+   "mesh_to_surface": {
+    "p50": 0.216,
+    "p99": 1.231,
+    "max": 3.292
+   }
+  },
+  "nurbs_sheet": "75 B-spline faces, sewn at 0.01 mm in 3s: free edges 46 (open cage edges: 46 quad sides), multiple edges 0, valid True, interpolation error max 0.140 mm",
+  "solidcraft_reader": "FORM 'Miura P400 sill cover right': 98 points, faces by size {4: 75}, 42 edge creases (sharpness Some(3.000000225043209)), 7 vertex creases, subdivision level 2, bounds mm [-863.6, -838.0, -1.8] .. [-",
+  "blender_vs_ours": {
+   "blender_points": 19568,
+   "ours": 19568,
+   "blender_to_ours_max": 0.2,
+   "ours_to_blender_max": 0.2,
+   "p99": 0.0
+  },
+  "cad_solid": [
+   "196 B-spline faces, sewn at 0.01 mm in 8s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.155 mm",
+   "solid: valid True, volume 1753.6 cm3"
+  ],
+  "print_stl": {
+   "sill_right_3mm_print.stl": {
+    "triangles": 668698,
+    "watertight": true,
+    "winding_ok": true,
+    "volume_cm3": 1762.4,
+    "design_vertices_exact_pct": 100.0,
+    "intersecting_triangle_pairs": 2,
+    "back_depth_median": 2.98,
+    "back_depth_p99": 3.01,
+    "back_depth_max": 3.29,
+    "note": "mirror of sill_left_3mm_print.stl"
+   }
+  },
+  "checks_note": "mirror image of sill_left: closed cage, print STL and the checks on them are the same as for sill_left",
+  "closed_cage": "closed cage: 196 points, 196 quads, open edges 0, non-manifold 0",
+  "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 27}",
+  "boolean_half_cut": "sill_left_3mm_solid.brep cut done True valid True half volume 795.0 of 1753.6 cm3",
+  "wall_thickness": [
+   "/home/claude/v9/out/sill_left_3mm_cage.json samples 27479 wall thickness p1 2.70 p5 2.87 p50 2.97 p95 3.12 max 128.82 mm; under 2.5 mm: 0.21 %",
+   "thin zone at [817. 592. 161.] n 13 min 2.25",
+   "thin zone at [731. 535.  20.] n 14 min 2.08",
+   "thin zone at [ 844. -806.  157.] n 9 min 2.34"
+  ]
+ }
+}

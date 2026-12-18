@@ -1,0 +1,96 @@
+{
+ "cage_quality": "/home/claude/v9/out/front_clam_fit.json: 394 quads; corner angle min 10 p5 45 max 173; quads with an angle < 40: 38; interior poles 24 (on creases 0); irregular boundary vertices 8 (concave hole corners expected: 8)",
+ "cage": {
+  "points": 468,
+  "quads": 394,
+  "creases": 118,
+  "semi_sharp": 118,
+  "corners": 40
+ },
+ "deviation_mm_uniform_area": {
+  "surface_to_mesh": {
+   "p50": 0.403,
+   "p99": 3.02,
+   "max": 7.458
+  },
+  "mesh_to_surface": {
+   "p50": 0.401,
+   "p99": 3.157,
+   "max": 6.347
+  }
+ },
+ "nurbs_sheet": "394 B-spline faces, sewn at 0.01 mm in 14s: free edges 160 (open cage edges: 160 quad sides), multiple edges 0, valid True, interpolation error max 0.216 mm",
+ "solidcraft_reader": "FORM 'Miura P400 front clam': 468 points, faces by size {4: 394}, 118 edge creases (sharpness Some(1.999999952104794)), 40 vertex creases, subdivision level 2, bounds mm [-888.1, -2173.6, 18.3] .. [88",
+ "blender_vs_ours": {
+  "blender_points": 102138,
+  "ours": 102138,
+  "blender_to_ours_max": 0.002,
+  "ours_to_blender_max": 0.002,
+  "p99": 0.0
+ },
+ "print_stl": {
+  "front_clam_3mm_print_L.stl": {
+   "triangles": 853390,
+   "watertight": true,
+   "winding_ok": true,
+   "volume_cm3": 4956.8,
+   "design_vertices_exact_pct": 100.0,
+   "intersecting_triangle_pairs": 38,
+   "back_depth_median": 2.96,
+   "back_depth_p99": 3.0,
+   "back_depth_max": 3.58
+  },
+  "front_clam_3mm_print_R.stl": {
+   "triangles": 853390,
+   "watertight": true,
+   "winding_ok": true,
+   "volume_cm3": 4956.8,
+   "design_vertices_exact_pct": 100.0,
+   "intersecting_triangle_pairs": 38,
+   "back_depth_median": 2.96,
+   "back_depth_p99": 3.0,
+   "back_depth_max": 3.58,
+   "note": "mirror of the _L half"
+  }
+ },
+ "closed_cage": "closed cage: 936 points, 948 quads, open edges 0, non-manifold 0",
+ "cad_solid": [
+  "948 B-spline faces, sewn at 0.01 mm in 34s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.218 mm",
+  "solid: valid True, volume 9876.8 cm3"
+ ],
+ "solidcraft_reader_3mm": "FORM 'Miura P400 front clam 3mm SubD solid': 936 points, faces by size {4: 948}, 556 edge creases (sharpness Some(10.0)), 80 vertex creases, subdivision level 2, bounds mm [-888.1, -2173.6, 18.3] .. [",
+ "step_readback": [
+  "front_clam_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 948, valid True, volume 9876.8 cm3, area 6.791 m2, size 1775 x 1719 x 624 mm"
+ ],
+ "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 224}",
+ "boolean_half_cut": "front_clam_3mm_solid.brep cut done True valid True half volume 9876.8 of 9876.8 cm3",
+ "wall_thickness": [
+  "/home/claude/v9/out/front_clam_3mm_cage.json samples 28218 wall thickness p1 2.18 p5 2.70 p50 2.95 p95 3.25 max 2101.39 mm; under 2.5 mm: 2.26 %",
+  "thin zone at [-245. -713.  614.] n 46 min 0.45",
+  "thin zone at [  453. -1926.   100.] n 10 min 1.51",
+  "thin zone at [-434. -998.  597.] n 100 min 2.09",
+  "thin zone at [ -530. -1905.   102.] n 12 min 0.08",
+  "thin zone at [  -90. -1999.   127.] n 6 min 1.51",
+  "thin zone at [ 275. -704.  614.] n 59 min 0.04",
+  "thin zone at [ -327. -1985.   132.] n 5 min 0.44",
+  "thin zone at [  637. -1942.   164.] n 5 min 2.47",
+  "thin zone at [ 433. -998.  597.] n 110 min 2.09",
+  "thin zone at [  691. -1999.   290.] n 8 min 0.43",
+  "thin zone at [ -735. -1766.   483.] n 7 min 1.86",
+  "thin zone at [  357. -1984.   131.] n 8 min 1.35",
+  "thin zone at [  738. -1699.   517.] n 8 min 2.14",
+  "thin zone at [  528. -1921.   109.] n 15 min 0.25",
+  "thin zone at [ -780. -1286.   626.] n 12 min 1.58",
+  "thin zone at [ -690. -2000.   289.] n 14 min 0.72",
+  "thin zone at [  780. -1136.   635.] n 16 min 1.84",
+  "thin zone at [  781. -1305.   624.] n 6 min 1.66",
+  "thin zone at [ 781. -935.  632.] n 9 min 1.72",
+  "thin zone at [ -531. -2005.   201.] n 13 min 0.03",
+  "thin zone at [-376. -675.  615.] n 6 min 0.83",
+  "thin zone at [-776. -810.  628.] n 5 min 1.88",
+  "thin zone at [ -375. -1483.   546.] n 5 min 1.12",
+  "thin zone at [   81. -1999.   127.] n 5 min 0.29",
+  "thin zone at [  341. -2020.   165.] n 5 min 0.68",
+  "thin zone at [  373. -1481.   547.] n 5 min 1.61"
+ ]
+}

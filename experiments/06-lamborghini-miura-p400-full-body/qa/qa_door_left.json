@@ -1,0 +1,62 @@
+{
+ "cage_quality": "/home/claude/v9/out/door_left_fit.json: 109 quads; corner angle min 5 p5 34 max 175; quads with an angle < 40: 23; interior poles 6 (on creases 6); irregular boundary vertices 5 (concave hole corners expected: 8)",
+ "cage": {
+  "points": 128,
+  "quads": 109,
+  "creases": 27,
+  "semi_sharp": 27,
+  "corners": 13
+ },
+ "deviation_mm_uniform_area": {
+  "surface_to_mesh": {
+   "p50": 0.213,
+   "p99": 1.159,
+   "max": 5.08
+  },
+  "mesh_to_surface": {
+   "p50": 0.214,
+   "p99": 1.266,
+   "max": 5.074
+  }
+ },
+ "nurbs_sheet": "109 B-spline faces, sewn at 0.01 mm in 4s: free edges 40 (open cage edges: 40 quad sides), multiple edges 0, valid True, interpolation error max 0.100 mm",
+ "solidcraft_reader": "FORM 'Miura P400 door left': 128 points, faces by size {4: 109}, 27 edge creases (sharpness Some(1.999999952104794)), 13 vertex creases, subdivision level 2, bounds mm [578.9, -544.5, 169.9] .. [881.9",
+ "blender_vs_ours": {
+  "blender_points": 28223,
+  "ours": 28223,
+  "blender_to_ours_max": 0.0,
+  "ours_to_blender_max": 0.0,
+  "p99": 0.0
+ },
+ "print_stl": {
+  "door_left_3mm_print.stl": {
+   "triangles": 642626,
+   "watertight": true,
+   "winding_ok": true,
+   "volume_cm3": 1707.8,
+   "design_vertices_exact_pct": 100.0,
+   "intersecting_triangle_pairs": 76,
+   "back_depth_median": 2.97,
+   "back_depth_p99": 3.0,
+   "back_depth_max": 3.27
+  }
+ },
+ "closed_cage": "closed cage: 256 points, 258 quads, open edges 0, non-manifold 0",
+ "cad_solid": [
+  "258 B-spline faces, sewn at 0.01 mm in 10s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.109 mm",
+  "solid: valid True, volume 1702.8 cm3"
+ ],
+ "solidcraft_reader_3mm": "FORM 'Miura P400 door left 3mm SubD solid': 256 points, faces by size {4: 258}, 134 edge creases (sharpness Some(10.0)), 26 vertex creases, subdivision level 2, bounds mm [578.9, -544.5, 169.9] .. [88",
+ "step_readback": [
+  "door_left_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 258, valid True, volume 1702.8 cm3, area 1.181 m2, size 297 x 1290 x 706 mm"
+ ],
+ "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 254}",
+ "boolean_half_cut": "door_left_3mm_solid.brep cut done True valid True half volume 780.3 of 1702.8 cm3",
+ "wall_thickness": [
+  "/home/claude/v9/out/door_left_3mm_cage.json samples 27362 wall thickness p1 2.78 p5 2.90 p50 2.96 p95 3.05 max 74.12 mm; under 2.5 mm: 0.24 %",
+  "thin zone at [ 766. -186.  613.] n 5 min 2.11",
+  "thin zone at [750. 626. 626.] n 20 min 1.98",
+  "thin zone at [787. 573. 617.] n 20 min 2.23",
+  "thin zone at [598. 688. 862.] n 11 min 2.34"
+ ]
+}

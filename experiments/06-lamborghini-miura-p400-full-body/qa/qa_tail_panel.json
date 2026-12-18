@@ -1,0 +1,60 @@
+{
+ "cage_quality": "tail_panel_fit.json: 30 quads; corner angle min 84 p5 85 max 96; quads with an angle < 40: 0; interior poles 0 (on creases 0); irregular boundary vertices 0 (concave hole corners expected: 8)",
+ "cage": {
+  "points": 42,
+  "quads": 30,
+  "creases": 12,
+  "semi_sharp": 12,
+  "corners": 6
+ },
+ "deviation_mm_uniform_area": {
+  "surface_to_mesh": {
+   "p50": 0.128,
+   "p99": 0.966,
+   "max": 2.189
+  },
+  "mesh_to_surface": {
+   "p50": 0.126,
+   "p99": 0.926,
+   "max": 2.299
+  }
+ },
+ "nurbs_sheet": "30 B-spline faces, sewn at 0.01 mm in 1s: free edges 22 (open cage edges: 22 quad sides), multiple edges 0, valid True, interpolation error max 0.114 mm",
+ "solidcraft_reader": "FORM 'Miura P400 tail panel': 42 points, faces by size {4: 30}, 12 edge creases (sharpness Some(3.000000225043209)), 6 vertex creases, subdivision level 2, bounds mm [-539.8, 1678.4, 516.4] .. [539.8,",
+ "blender_vs_ours": {
+  "blender_points": 7857,
+  "ours": 7857,
+  "blender_to_ours_max": 0.001,
+  "ours_to_blender_max": 0.001,
+  "p99": 0.001
+ },
+ "print_stl": {
+  "tail_panel_3mm_print.stl": {
+   "triangles": 644276,
+   "watertight": true,
+   "winding_ok": true,
+   "volume_cm3": 1758.1,
+   "design_vertices_exact_pct": 100.0,
+   "intersecting_triangle_pairs": 0,
+   "back_depth_median": 2.97,
+   "back_depth_p99": 2.99,
+   "back_depth_max": 3.39
+  }
+ },
+ "closed_cage": "closed cage: 84 points, 82 quads, open edges 0, non-manifold 0",
+ "cad_solid": [
+  "82 B-spline faces, sewn at 0.01 mm in 3s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.114 mm",
+  "solid: valid True, volume 1733.0 cm3"
+ ],
+ "solidcraft_reader_3mm": "FORM 'Miura P400 tail panel 3mm SubD solid': 84 points, faces by size {4: 82}, 68 edge creases (sharpness Some(10.0)), 12 vertex creases, subdivision level 2, bounds mm [-539.8, 1677.6, 516.4] .. [539",
+ "step_readback": [
+  "tail_panel_3mm_solid.step: read IFSelect_ReturnStatus.IFSelect_RetDone, solids 1, shells 1, faces 82, valid True, volume 1733.0 cm3, area 1.202 m2, size 1080 x 509 x 151 mm"
+ ],
+ "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 9}",
+ "boolean_half_cut": "tail_panel_3mm_solid.brep cut done True valid True half volume 1206.8 of 1733.0 cm3",
+ "wall_thickness": [
+  "/home/claude/v9/out/tail_panel_3mm_cage.json samples 28333 wall thickness p1 2.15 p5 2.69 p50 2.95 p95 3.18 max 45.24 mm; under 2.5 mm: 2.83 %",
+  "thin zone at [ 481. 2120.  541.] n 402 min 1.00",
+  "thin zone at [-481. 2121.  541.] n 400 min 1.22"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "cage_quality": "/home/claude/v9/out/sill_right_fit.json: 75 quads; corner angle min 24 p5 54 max 157; quads with an angle < 40: 5; interior poles 0 (on creases 0); irregular boundary vertices 4 (concave hole corners expected: 8)",
+ "cage": {
+  "points": 98,
+  "quads": 75,
+  "creases": 42,
+  "semi_sharp": 41,
+  "corners": 7
+ },
+ "deviation_mm_uniform_area": {
+  "surface_to_mesh": {
+   "p50": 0.215,
+   "p99": 1.224,
+   "max": 2.68
+  },
+  "mesh_to_surface": {
+   "p50": 0.216,
+   "p99": 1.231,
+   "max": 3.292
+  }
+ },
+ "nurbs_sheet": "75 B-spline faces, sewn at 0.01 mm in 3s: free edges 46 (open cage edges: 46 quad sides), multiple edges 0, valid True, interpolation error max 0.140 mm",
+ "solidcraft_reader": "FORM 'Miura P400 sill cover right': 98 points, faces by size {4: 75}, 42 edge creases (sharpness Some(3.000000225043209)), 7 vertex creases, subdivision level 2, bounds mm [-863.6, -838.0, -1.8] .. [-",
+ "blender_vs_ours": {
+  "blender_points": 19568,
+  "ours": 19568,
+  "blender_to_ours_max": 0.2,
+  "ours_to_blender_max": 0.2,
+  "p99": 0.0
+ },
+ "cad_solid": [
+  "196 B-spline faces, sewn at 0.01 mm in 8s: free edges 0 (open cage edges: 0 quad sides), multiple edges 0, valid True, interpolation error max 0.155 mm",
+  "solid: valid True, volume 1753.6 cm3"
+ ],
+ "print_stl": {
+  "sill_right_3mm_print.stl": {
+   "triangles": 668698,
+   "watertight": true,
+   "winding_ok": true,
+   "volume_cm3": 1762.4,
+   "design_vertices_exact_pct": 100.0,
+   "intersecting_triangle_pairs": 2,
+   "back_depth_median": 2.98,
+   "back_depth_p99": 3.01,
+   "back_depth_max": 3.29,
+   "note": "mirror of sill_left_3mm_print.stl"
+  }
+ },
+ "checks_note": "mirror image of sill_left: closed cage, print STL and the checks on them are the same as for sill_left",
+ "closed_cage": "closed cage: 196 points, 196 quads, open edges 0, non-manifold 0",
+ "bop_self_intersections": "{'BOPAlgo_CheckStatus.BOPAlgo_SelfIntersect': 27}",
+ "boolean_half_cut": "sill_left_3mm_solid.brep cut done True valid True half volume 795.0 of 1753.6 cm3",
+ "wall_thickness": [
+  "/home/claude/v9/out/sill_left_3mm_cage.json samples 27479 wall thickness p1 2.70 p5 2.87 p50 2.97 p95 3.12 max 128.82 mm; under 2.5 mm: 0.21 %",
+  "thin zone at [817. 592. 161.] n 13 min 2.25",
+  "thin zone at [731. 535.  20.] n 14 min 2.08",
+  "thin zone at [ 844. -806.  157.] n 9 min 2.34"
+ ]
+}
