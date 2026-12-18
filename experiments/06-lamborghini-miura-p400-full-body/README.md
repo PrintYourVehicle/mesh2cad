@@ -16,6 +16,27 @@
 
 ![](images/01_assembled_hero.png)
 
+<img width="3012" height="1012" alt="22_panel_cabin" src="https://github.com/user-attachments/assets/baccac1f-c2f7-499c-ac52-774cedc30f1c" />
+<img width="3012" height="1012" alt="21_panel_rear_clam" src="https://github.com/user-attachments/assets/41929c68-5660-4a18-ad06-cafa95098bf7" />
+<img width="3012" height="1012" alt="20_panel_front_clam" src="https://github.com/user-attachments/assets/9cd3d6d2-01cf-445a-8801-2bdc5bc2d2a7" />
+<img width="2406" height="1745" alt="11_tri_quad_subd_nurbs" src="https://github.com/user-attachments/assets/b3501860-09e9-465d-8baa-1392beee63fe" />
+<img width="1600" height="1086" alt="10_overhead_patches" src="https://github.com/user-attachments/assets/99ee13bf-1aa4-462b-9bfc-4d6b785575d5" />
+<img width="1600" height="1086" alt="09_door_cabin_cage" src="https://github.com/user-attachments/assets/781638fd-13fe-4665-b726-9e03e9df5921" />
+<img width="1600" height="1086" alt="08_tail_cage" src="https://github.com/user-attachments/assets/2c5f2497-5ff3-4ba5-9872-a4a4291f592d" />
+<img width="1600" height="1086" alt="07_nose_patches" src="https://github.com/user-attachments/assets/059a8ba5-2efa-43ce-b67a-ae1b1b00748c" />
+<img width="1600" height="1086" alt="06_rear_low" src="https://github.com/user-attachments/assets/e976529c-d174-4813-aa53-54098cc1353d" />
+<img width="1600" height="1086" alt="05_front_low" src="https://github.com/user-attachments/assets/34fa6da6-08e3-4f91-a415-d551c9b10086" />
+<img width="1600" height="1086" alt="04_top_down" src="https://github.com/user-attachments/assets/eb7a05d8-5436-4679-9b24-2f952757f20e" />
+<img width="1600" height="1086" alt="03_side_profile" src="https://github.com/user-attachments/assets/53817e57-e61b-4631-929c-0bf63c3d0372" />
+<img width="1600" height="1086" alt="02_rear_three_quarter" src="https://github.com/user-attachments/assets/f927c510-cbc6-43dd-b40d-e40ebd920cc0" />
+<img width="1600" height="1086" alt="01_front_three_quarter" src="https://github.com/user-attachments/assets/5699ff71-5560-4c4f-a9ac-551d994f8831" />
+<img width="3012" height="1012" alt="25_panel_sill_left" src="https://github.com/user-attachments/assets/7ea652e5-6f2b-46cd-892e-b5d9390bff81" />
+<img width="3012" height="1012" alt="24_panel_door_left" src="https://github.com/user-attachments/assets/368db3f9-96bd-45e8-9619-5149ba44f6e6" />
+<img width="3012" height="1012" alt="23_panel_tail_panel" src="https://github.com/user-attachments/assets/9ddc404b-6fb4-42c4-be32-0bda1d9cb143" />
+
+
+
+
 ## Why this experiment
 
 Experiment 05 made one clean part, the GT3 hood. This time we used the same method on every outer panel of a whole car: plain grid,
