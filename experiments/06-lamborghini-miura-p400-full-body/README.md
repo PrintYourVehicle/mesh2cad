@@ -277,7 +277,26 @@ scripts/
 The scripts were run from one working folder holding `targets/`, `panels/` and `out/`, and they contain that folder's absolute path (`/home/claude/v9`).
 Change the path, then for each panel run:
 1. `python3 panels/<panel>.py`
-2. `fit_subd_cage.py out/<panel>_cage0.json targets/<panel>.obj out/<panel>_fit.json --lines out/<panel>_lines.json [--mirror-x 0] --iters 12 --hold 2` (2 for the clams; the others used the default, 3)
+2. `fit_subd_cage.py out/<panel>_cage0.json targets/<panel>.obj out/<panel>_fit.json --lines out/<panel>_lines.json [--mirror-x 0] --iters 12 --<img width="1600" height="1092" alt="08_front_wing_close" src="https://github.com/user-attachments/assets/bd2febbe-5c46-421f-b4fe-398fb8f5c9e8" />
+<img width="1600" height="1092" alt="07_rear_wing_close_lines" src="https://github.com/user-attachments/assets/b9955e43-c3ed-48ca-91dc-ca833db2d9bf" />
+<img width="1600" height="1092" alt="07_rear_wing_close" src="https://github.com/user-attachments/assets/7b74db06-4784-4b5b-b3a7-3bf4af23170b" />
+<img width="1600" height="1092" alt="06_door_cabin_close_lines" src="https://github.com/user-attachments/assets/8922a1d1-b5ce-4596-bf00-baa9a81c0576" />
+<img width="1600" height="1092" alt="06_door_cabin_close" src="https://github.com/user-attachments/assets/da98c436-95e0-4792-a8e5-c9fa184d0b5b" />
+hold 2` (2 for the clams; the others used the default, 3)
 3. `python3 pipeline.py <panel> <panel>_fit.json targets/<panel>.obj [--halves --mirror-half]`
 
 The skills in [`../../skills/`](../../skills/) were updated with these fixes.
+
+## Zebra Analysis
+<img width="1600" height="1092" alt="05_nose_close_lines" src="https://github.com/user-attachments/assets/37032696-6c0c-4599-ad87-8da3077a69a7" />
+<img width="1600" height="1092" alt="05_nose_close" src="https://github.com/user-attachments/assets/1396f106-14d5-46fc-83ba-b5ba39f02a56" />
+<img width="1600" height="1092" alt="04_top_lines" src="https://github.com/user-attachments/assets/0505186a-b35f-4d5f-b821-2756d16e12af" />
+<img width="1600" height="1092" alt="04_top" src="https://github.com/user-attachments/assets/9c9b551a-e715-41d7-bfba-4415cf32201d" />
+<img width="1600" height="1092" alt="03_rear_three_quarter_lines" src="https://github.com/user-attachments/assets/f94fccc5-afdd-4ac2-b359-7f82f855b9e2" />
+<img width="1600" height="1092" alt="03_rear_three_quarter" src="https://github.com/user-attachments/assets/45865e4f-e60e-4643-bffc-b2e827e19b6a" />
+<img width="1600" height="1092" alt="02_side_lines" src="https://github.com/user-attachments/assets/98274c70-4bd9-4aa3-8039-5b8c5bba0200" />
+<img width="1600" height="1092" alt="02_side" src="https://github.com/user-attachments/assets/8e779df5-12a0-4132-b072-2994a37fa166" />
+<img width="1600" height="1092" alt="01_front_three_quarter_lines" src="https://github.com/user-attachments/assets/a738d218-4ae3-4e32-bc44-b7b387a8dbcb" />
+<img width="1600" height="1092" alt="01_front_three_quarter" src="https://github.com/user-attachments/assets/0a72582a-9f2b-4ab3-8c0a-fce2212eebb8" />
+<img width="1600" height="1092" alt="08_front_wing_close_lines" src="https://github.com/user-attachments/assets/5984150e-10c9-4597-aca4-bf38b82113c2" />
+
