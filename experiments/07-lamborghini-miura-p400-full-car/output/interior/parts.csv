@@ -1,0 +1,178 @@
+group,part,material,quads,poles_on_creases,solid_mm,step_valid,self_intersections,mesh_to_surface_p50_mm,p95_mm,p99_mm,notes
+console,console backrest,leather,242,0,3mm,True,0,0.35,1.24,1.68,"The two openings are true circles r=40.5 about the bezel axes (game: 20-gon r=44.2, same as the bezel edge), so the bezels overlap the leather by 3.7 mm. Lower edge meets the console tunnel point for point."
+console,console clip band left front,leather,21,0,1.5mm,True,0,1.02,7.79,8.88,
+console,console clip band right front,leather,21,0,1.5mm,True,0,1.18,7.85,8.74,
+console,console clip band right rear,leather,21,0,1.5mm,True,0,0.69,8.13,9.04,
+console,console front arch,leather,312,0,3mm,True,0,0.18,1.26,2.21,Bridge that carries the gauge stack. Ends under the two clip bands. Rolled edge round the opening is one continuous smooth roll.
+console,console grab rail right,leather,206,8,closed,True,0,0.71,2.69,3.58,One closed solid with both finger windows open; each window edge is one continuous crease. Ends sit under the two clip bands.
+console,console pull knob front,metal,162,0,closed,True,0,0.17,0.86,1.95,Stem and head one closed solid.
+console,console pull knob front base,chrome,78,0,closed,True,0,0.09,0.25,0.26,Closed solid.
+console,console pull knob rear,metal,162,0,closed,True,0,0.21,1.03,1.19,Stem and head one closed solid.
+console,console pull knob rear base,chrome,102,0,closed,True,0,0.11,0.42,0.48,Closed solid.
+console,console rail left front,leather,118,8,closed,True,0,0.22,0.62,1.06,"Padded rail with thumb hump; closed solid, stands on the tunnel floor. Front end sits under the clip band."
+console,console rail right rear,leather,86,8,closed,True,0,0.26,9.75,14.35,"Closed solid; runs out flush on the backrest. The game mesh dives behind the backrest skin, that hidden bit is dropped."
+console,console rear vent back plate left,plastic,80,0,closed,True,0,0.04,0.05,0.05,"The flat dark backing behind the disc, as a 1.8 mm plate."
+console,console rear vent back plate right,plastic,80,0,closed,True,0,0.04,0.05,0.05,"The flat dark backing behind the disc, as a 1.8 mm plate."
+console,console rear vent bezel left,chrome,176,0,closed,True,0,0.29,0.54,0.59,20-gon rings of the game mesh made true circles about their measured axis; back of the ring closed.
+console,console rear vent bezel right,chrome,176,0,closed,True,0,0.28,0.54,0.59,20-gon rings of the game mesh made true circles about their measured axis; back of the ring closed.
+console,console rear vent disc left,metal,128,0,closed,True,0,0.0,0.79,0.87,Closed solid; 0.2 mm smaller than the bezel bore so the disc is free to tilt.
+console,console rear vent disc right,metal,128,0,closed,True,0,0.0,0.79,0.87,Closed solid; 0.2 mm smaller than the bezel bore so the disc is free to tilt.
+console,console side vent bezel left,plastic,128,0,closed,True,0,0.52,0.82,1.1,16-gon made a true circle.
+console,console side vent bezel right,plastic,128,0,closed,True,0,0.52,0.82,1.11,16-gon made a true circle.
+console,console side vent disc left,plastic,128,0,closed,True,0,0.83,1.09,1.1,The game disc is a 16-sided cone with one centre point; modelled as the shallow dome it stands for. Ribbed label patch left out.
+console,console side vent disc right,plastic,128,0,closed,True,0,0.83,1.09,1.1,The game disc is a 16-sided cone with one centre point; modelled as the shallow dome it stands for. Ribbed label patch left out.
+console,console tray strap,leather,18,0,3mm,True,0,0.07,3.33,5.27,"Leather tab over the edge of the tray, separate from the rail so both stay clean."
+console,console tunnel,leather,380,0,3mm,True,0,0.06,1.06,1.93,Part line to the backrest is the fold at y=401. Tray and floor in one sheet; both openings are clean rounded rectangles. Front ends of the lip run along the arch legs as in the game mesh.
+console,console tunnel buttons,chrome,180,0,closed,True,0,0.19,0.32,0.37,"Two buttons, closed."
+console,console window switch plate,chrome,114,0,closed,True,0,0.13,5.34,5.34,Closed; stands on the leather instead of sinking 5 mm into it.
+console,console window switch rocker,chrome,166,8,closed,True,0,0.4,0.81,0.96,"Rocker plus its two pivot caps, three closed pieces."
+console,handbrake bracket,metal,30,8,closed,True,0,0.38,1.41,1.65,"Plate between gaiter and backrest, closed."
+console,handbrake gaiter,leather,132,0,1mm,True,0,0.94,4.98,8.87,"Soft tube with both mouths turned in; underside made flat, resting on the tunnel (the game mesh is open and sunk below the floor there)."
+console,handbrake lever,metal,234,0,closed,True,0,0.19,0.61,1.72,"Release button, round grip and flat neck in one closed solid; 10-gon of the game made round. Neck ends inside the gaiter."
+console,ignition bezel,chrome,112,0,closed,True,0,0.06,0.41,0.47,"Closed solid, true circles."
+console,ignition key blade,metal,6,8,closed,True,0,3.84,16.3,17.12,Plain box; ends in the slot of the barrel instead of running through the console.
+console,ignition key head,plastic,96,0,closed,True,0,0.27,0.81,1.03,"Closed, with the ring slot open."
+console,ignition lock barrel,metal,78,4,closed,True,0,0.13,0.3,0.44,"Closed, with a real key slot."
+console,shifter boot,rubber,224,0,1.2mm,True,0,0.87,3.86,4.99,Round concertina rings are true circles about the gate centre; the game rings lean about 2 degrees and are faceted.
+console,shifter gate,chrome,228,0,closed,True,0,0.02,0.46,0.87,Closed plate with the real H-gate opening: one continuous edge round all three slots and four fingers.
+console,shifter gate screws,chrome,360,0,closed,True,0,0.3,0.47,0.49,"Four dome heads, closed."
+console,shifter knob,wood,150,0,closed,True,0,0.34,0.85,0.92,Closed; true surface of revolution about the axis fitted to the mesh (rms 0.33 mm of the 20-gon).
+console,shifter lever,chrome,162,0,closed,True,0,0.08,0.75,3.96,"Rod and collar as one closed solid, true circles."
+dash,dash pad driver,leather,474,4,closed,True,0,0.31,7.45,8.53,"Closed solid, 8 mm thick padded slab: game mesh is an open skin with a fake folded lip. Bulge is one surface with the pad (game: loose shell stuck through it). Fold where the ramp meets the flat is softened towards the outer end, so p99 is about 1.5-2 mm there (12-gon-like coarse game facets). Top skin alone (visible side) to game mesh: p50/p95/p99/max [0.27, 1.29, 2.13, 3.39] mm; the listed surface_to_mesh also counts the added underside. "
+dash,dash pad passenger,leather,608,4,closed,True,0,0.39,3.36,8.59,"Closed solid, 8 mm thick padded slab: game mesh is an open skin with a fake folded lip. Bulge is one surface with the pad (game: loose shell stuck through it). Fold where the ramp meets the flat is softened towards the outer end, so p99 is about 1.5-2 mm there (12-gon-like coarse game facets). Top skin alone (visible side) to game mesh: p50/p95/p99/max [0.34, 1.26, 2.35, 4.97] mm; the listed surface_to_mesh also counts the added underside. Recess floor is 4.4 mm below the pad with a crisp foot line and rounded shoulder."
+dash,dash panel driver,leather,344,0,2mm,True,0,0.21,2.75,3.68,Steering column opening closed with a plain back wall (separate black patch in the game). Lever slot has even width. 
+dash,dash panel passenger,leather,320,0,3mm,True,0,0.77,3.44,4.56,Glovebox is a closed box with one rolled edge radius all round. 
+dash,dash rail left,leather,202,12,closed,True,0,0.53,3.44,4.23,In the game this strip is one mesh with the dash pad; here it is its own closed bar. Driver and passenger side are made exactly mirrored (game sides differ by 1-3 mm at the outer corner). 
+dash,dash rail right,leather,202,12,closed,True,0,0.54,3.44,4.26,In the game this strip is one mesh with the dash pad; here it is its own closed bar. Driver and passenger side are made exactly mirrored (game sides differ by 1-3 mm at the outer corner). 
+dash,defroster vent centre,plastic,218,0,closed,True,0,0.05,0.48,0.77,Closed solid with a real 3.5 mm wide slot with half-round ends. 
+dash,defroster vent left,plastic,262,0,closed,True,0,0.24,1.38,2.13,Slot with half-round ends along one smooth arc. Skirt goes about 4 mm further down than the open game shell so that it sinks into the pad. 
+dash,defroster vent right,plastic,262,0,closed,True,0,0.24,1.38,2.18,Slot with half-round ends along one smooth arc. Skirt goes about 4 mm further down than the open game shell so that it sinks into the pad. 
+dash,gauge bezel speedo,plastic,216,0,closed,True,0,0.47,0.84,1.1,"True ring, closed solid. "
+dash,gauge bezel tacho,plastic,216,0,closed,True,0,0.33,0.81,1.13,"True ring, closed solid. "
+dash,gauge dial speedo,dial,144,0,closed,True,0,0.01,0.02,0.03,"Plain disc, no print. "
+dash,gauge dial tacho,dial,144,0,closed,True,0,0.01,0.03,0.04,"Plain disc, no print. "
+dash,gauge needle counterweight speedo,plastic,80,0,closed,True,0,0.06,0.51,0.92,Round disc (game: ragged crescent under the hub). 
+dash,gauge needle counterweight tacho,plastic,80,0,closed,True,0,0.06,0.53,1.01,Round disc (game: ragged crescent under the hub). 
+dash,gauge needle hub speedo,metal,128,0,closed,True,0,0.11,0.22,0.25,"True round, closed solid. "
+dash,gauge needle hub tacho,metal,128,0,closed,True,0,0.11,0.23,0.28,"True round, closed solid. "
+dash,gauge needle speedo,needle,22,8,closed,True,0,0.06,0.19,0.22,Closed blade with a ridge; its root sits inside the hub. 
+dash,gauge needle tacho,needle,22,8,closed,True,0,0.05,0.19,0.23,Closed blade with a ridge; its root sits inside the hub. 
+dash,gauge pod speedo,leather,396,0,2.5mm,True,0,0.48,1.5,1.8,"Front opening and lip are true circles in the front plane (tilted 6.7 deg as in the game mesh; its lip wanders +-1 mm). The ragged game cut is replaced by an end that finishes 3 mm under the dash pad surface and, below the pad, behind the dash panel."
+dash,gauge pod tacho,leather,396,0,2.5mm,True,0,0.38,1.45,1.91,"Front opening and lip are true circles in the front plane (tilted 6.7 deg as in the game mesh; its lip wanders +-1 mm). The ragged game cut is replaced by an end that finishes 3 mm under the dash pad surface and, below the pad, behind the dash panel."
+dash,heater lever knob,plastic,176,0,closed,True,0,0.19,0.33,0.49,Ridges of the game texture left out. 
+dash,heater lever stem,metal,78,0,closed,True,0,0.15,0.2,0.22,
+dash,ignition switch barrel,metal,144,0,closed,True,0,0.07,0.2,0.23,Closed solid; only its front face exists in the game mesh. 
+dash,ignition switch centre,plastic,66,0,closed,True,0,0.07,0.08,0.11,"Plain plug, no key slot modelled (print in the game). "
+dash,ignition switch nut,chrome,90,0,closed,True,0,0.02,0.09,0.28,True hexagon and round bore. 
+dash,toggle switch lever,chrome,138,0,closed,True,0,4.31,8.55,9.06,Target mesh also contains the nut. 
+dash,toggle switch nut,chrome,114,0,closed,True,0,0.06,11.74,13.28,Target mesh also contains the lever. 
+doors,door card left,leather,373,0,3mm,True,0,0.2,1.13,1.91,"Boss round the crank is a shallow round DISH in the source mesh (about 5 mm recessed), concentric with the crank here (source is a 4 mm lopsided polygon). Opening front edge made a true circle R98.5 about the crank axis; lower front corner moves about 14 mm from the mesh. Fake rolled edge on front/rear/bottom dropped; solid adds 3 mm."
+doors,door card right,leather,373,0,3mm,True,0,0.2,1.12,1.9,"Boss round the crank is a shallow round DISH in the source mesh (about 5 mm recessed), concentric with the crank here (source is a 4 mm lopsided polygon). Opening front edge made a true circle R98.5 about the crank axis; lower front corner moves about 14 mm from the mesh. Fake rolled edge on front/rear/bottom dropped; solid adds 3 mm."
+doors,door card screws left,metal,384,48,closed,True,0,0.82,1.25,1.45,"Flat decals in the source, made small domes."
+doors,door card screws right,metal,384,48,closed,True,0,0.83,1.25,1.45,"Flat decals in the source, made small domes."
+doors,door latch left,chrome,424,0,closed,True,0,0.36,1.77,2.61,"Escutcheon dish and lever, two solids."
+doors,door latch right,chrome,424,0,closed,True,0,0.37,1.81,2.65,"Escutcheon dish and lever, two solids."
+doors,door lock button left,metal,102,4,closed,True,0,0.17,1.43,2.79,Stem ends inside the housing.
+doors,door lock button right,metal,102,4,closed,True,0,0.17,1.41,2.75,Stem ends inside the housing.
+doors,door lock housing left,metal,192,0,closed,True,0,0.36,1.24,1.54,Its flat back is buried 5 mm in the lock plate.
+doors,door lock housing right,metal,192,0,closed,True,0,0.36,1.25,1.54,Its flat back is buried 5 mm in the lock plate.
+doors,door lock plate left,metal,76,4,closed,True,0,0.02,0.11,0.33,
+doors,door lock plate right,metal,76,4,closed,True,0,0.02,0.1,0.32,
+doors,door pocket left,leather,136,4,closed,True,0,0.41,1.72,2.26,Closed box as in the source mesh (its top is closed there too).
+doors,door pocket right,leather,136,4,closed,True,0,0.39,1.71,2.24,Closed box as in the source mesh (its top is closed there too).
+doors,door pull left,leather2,198,0,closed,True,0,0.41,1.14,1.36,"Straight leather-covered bar, oval section, bent ends sit in the mount sockets."
+doors,door pull mounts left,chrome,480,0,closed,True,0,1.04,3.54,3.83,Two mirrored cast mounts with a round socket for the handle; polygonal boss made smooth oval.
+doors,door pull mounts right,chrome,480,0,closed,True,0,1.04,3.55,3.87,Two mirrored cast mounts with a round socket for the handle; polygonal boss made smooth oval.
+doors,door pull right,leather2,198,0,closed,True,0,0.41,1.14,1.36,"Straight leather-covered bar, oval section, bent ends sit in the mount sockets."
+doors,door rib panel left,leather2,612,0,2.5mm,True,0,0.26,1.86,4.32,"11 flutes, exactly parallel, pitch 39.77 mm; in the mesh they fan by about 7 degrees in total. The 12th, faded flute that runs out in the lower front corner is left out."
+doors,door rib panel right,leather2,612,0,2.5mm,True,0,0.25,1.86,4.23,"11 flutes, exactly parallel, pitch 39.77 mm; in the mesh they fan by about 7 degrees in total. The 12th, faded flute that runs out in the lower front corner is left out."
+doors,door trim left,chrome,616,0,closed,True,0,0.47,3.27,5.59,"One closed solid ring of constant section with mitred corners; face depth and flange depth follow the mesh, smoothed. The loose 19 mm2 chrome scrap of the left source mesh is ignored (it exists only on the left)."
+doors,door trim right,chrome,616,0,closed,True,0,0.47,3.27,5.55,"One closed solid ring of constant section with mitred corners; face depth and flange depth follow the mesh, smoothed. The loose 19 mm2 chrome scrap of the left source mesh is ignored (it exists only on the left)."
+doors,door window seal left,rubber,202,12,closed,True,0,0.54,3.57,4.78,Lip seal with a constant C section; closed solid. Moved by at most 1.6 mm to clear the body panels.
+doors,door window seal right,rubber,202,12,closed,True,0,0.54,3.57,4.81,Lip seal with a constant C section; closed solid. Moved by at most 1.6 mm to clear the body panels.
+doors,window crank left,metal,474,4,closed,True,0,0.32,1.13,1.67,"Knob, arm and conical escutcheon are three solids; polygons made true circles."
+doors,window crank right,metal,474,4,closed,True,0,0.32,1.13,1.67,"Knob, arm and conical escutcheon are three solids; polygons made true circles."
+seats,headrest buttons left,chrome,84,8,closed,True,0,0.52,1.29,1.38,Two domed buttons (true circles; 12-sided cones in the game mesh).
+seats,headrest buttons right,chrome,84,8,closed,True,0,0.53,1.29,1.38,Two domed buttons (true circles; 12-sided cones in the game mesh).
+seats,headrest left,leather,344,0,closed,True,0,0.62,2.96,4.94,"Closed cushion: 6 pleats, creased valleys run from piping to piping; piping goes round the whole outline. The game mesh is open at the bottom and at the lower back: closed with a smooth back and a flat underside. Mesh crown and corners are coarse polygons, given a smooth curve."
+seats,headrest right,leather,344,0,closed,True,0,0.63,2.97,4.85,"Closed cushion: 6 pleats, creased valleys run from piping to piping; piping goes round the whole outline. The game mesh is open at the bottom and at the lower back: closed with a smooth back and a flat underside. Mesh crown and corners are coarse polygons, given a smooth curve."
+seats,seat belt left,belt,350,16,closed,True,0,0.51,2.4,2.85,"Two webbings, 1.5 mm thick closed strips: shoulder belt (36 mm, narrowing to 32 mm at the tongue as in the game mesh) and short tunnel-side belt (32 mm). Both now run as one continuous strip through the slot and round the bar of the steel part; the game mesh stops or merges there. Kinked game polylines are smoothed. Ends at the anchors are simply cut, as in the game mesh."
+seats,seat belt right,belt,350,16,closed,True,0,0.52,2.38,2.81,"Two webbings, 1.5 mm thick closed strips: shoulder belt (36 mm, narrowing to 32 mm at the tongue as in the game mesh) and short tunnel-side belt (32 mm). Both now run as one continuous strip through the slot and round the bar of the steel part; the game mesh stops or merges there. Kinked game polylines are smoothed. Ends at the anchors are simply cut, as in the game mesh."
+seats,seat belt steel left,chrome,244,48,closed,True,0,0.13,1.4,1.64,"Tongue with two slots and buckle plate, 1.5 mm sheet; the game mesh has no further buckle detail and no anchor plates. The free end of the buckle plate is raised about 3 mm so that it lies on the fuller seat pleats instead of sinking in."
+seats,seat belt steel right,chrome,244,48,closed,True,0,0.13,1.4,1.66,"Tongue with two slots and buckle plate, 1.5 mm sheet; the game mesh has no further buckle detail and no anchor plates. The free end of the buckle plate is raised about 3 mm so that it lies on the fuller seat pleats instead of sinking in."
+seats,seat insert left,leather2,656,8,closed,True,0,1.25,3.09,3.39,"Closed pad, 20 pleats + front and top roll. One pleat = two rows of quads between creased valleys, valleys at the exact places of the game mesh grooves. Pleats are deliberately fuller (about 4.5 mm) than the flat game strips with thin grooves, which gives most of the deviation. surface_to_mesh is large only on the hidden underside."
+seats,seat insert right,leather2,656,8,closed,True,0,1.26,3.11,3.41,"Closed pad, 20 pleats + front and top roll. One pleat = two rows of quads between creased valleys, valleys at the exact places of the game mesh grooves. Pleats are deliberately fuller (about 4.5 mm) than the flat game strips with thin grooves, which gives most of the deviation. surface_to_mesh is large only on the hidden underside."
+seats,seat runners left,metal,188,16,closed,True,0,0.06,0.57,0.75,Two open-top channels with turned-in lips; the game chamfers are modelled as rounded bends.
+seats,seat runners right,metal,188,16,closed,True,0,0.06,0.57,0.73,Two open-top channels with turned-in lips; the game chamfers are modelled as rounded bends.
+seats,seat shell left,leather,442,8,closed,True,0,0.46,2.09,3.25,"Closed solid: bolsters, back and base in one skin, with a pocket under the pleated insert (meets it on the same seam line, max gap 0.25 mm; pocket floor clears the pad except for a hidden overlap of under 2 mm at the two front corners). Base edges are rounded ~10 mm where the game mesh has a faceted fold; underside closed flat (open in the game mesh); the inner side wall missing in the game mesh is the mirror of the outer one. The three fine cross seams on each bolster are left out so that the bolster is one smooth surface. surface_to_mesh is large only on the hidden pocket and underside."
+seats,seat shell right,leather,442,8,closed,True,0,0.46,2.04,3.19,"Closed solid: bolsters, back and base in one skin, with a pocket under the pleated insert (meets it on the same seam line, max gap 0.25 mm; pocket floor clears the pad except for a hidden overlap of under 2 mm at the two front corners). Base edges are rounded ~10 mm where the game mesh has a faceted fold; underside closed flat (open in the game mesh); the inner side wall missing in the game mesh is the mirror of the outer one. The three fine cross seams on each bolster are left out so that the bolster is one smooth surface. surface_to_mesh is large only on the hidden pocket and underside."
+stack,gauge bezels,metal,768,0,closed,True,0,0.08,0.19,0.22,"Game bezels are 24-gons; ours are true circles, closed rings with a back."
+stack,gauge dials,dial,480,0,closed,True,0,0.0,0.95,1.98,"Plain flat discs, no print."
+stack,gauge half covers,plastic,240,40,closed,True,0,0.01,0.01,0.01,The plate over the lower half of five dials; hides the needle roots. Printed window left out.
+stack,gauge needles,needle,446,72,closed,True,0,0.09,0.28,0.37,"Flat bevelled blades; clock with hour, minute and second hand, each a closed solid."
+stack,stack clock knob,metal,112,0,closed,True,0,0.18,1.07,1.47,"Setting knob, one turned solid. Stem made parallel to the gauge axis and centred on the head (game stem is tilted 3 degrees)."
+stack,stack lower roll,leather,78,0,2mm,True,0,0.41,1.05,1.12,Hidden top end moved 1 mm forward so that it lies behind the 2 mm panel. Game polygon (12 facets) replaced by one smooth sweep.
+stack,stack panel,leather,672,0,2mm,True,0,0.05,1.02,2.64,"Six recesses: true circle at the gauge, true ellipse in the panel. Rim rolled evenly all round (game mesh: chamfer of varying width on the sides). Holes for the switches added under the nuts."
+stack,stack screws,metal,396,0,closed,True,0,0.24,0.47,0.57,Domed heads sitting on the panel; the game has flat decals floating 0.2 to 1.2 mm above it.
+stack,stack switch lamps,plastic,330,0,closed,True,0,,,,Domed lamp in each nut (flat green disc in the game mesh).
+stack,stack switches,chrome,360,0,closed,True,0,0.03,0.67,0.96,"In the game mesh these are hexagon nuts with a conical bore and a small lamp, not toggles. Nut stands on the panel (game: sunk 1 mm into it)."
+steering,column bolts,metal,132,0,closed,True,0,0.01,0.39,0.64,"Two hexagon heads, 1 mm chamfer added."
+steering,column stalk,plastic,608,0,closed,True,0,0.12,0.31,0.99,Rod and grip in one closed solid. Tiny ribs on the end of the grip and its printed symbols are left out.
+steering,footrest,metal,144,0,closed,True,0,0.14,0.84,1.05,Closed solids; the open hollow backs of the game mesh are filled. No lettering. Foot plate; the panel behind it is a separate part.
+steering,footrest panel,metal,144,0,closed,True,0,0.28,0.5,1.0,"Plain sheet in the game with a folded top edge; given 4 mm thickness as a closed solid. It runs into the back of the footrest, as in the game mesh."
+steering,footrest rubber,rubber,288,0,closed,True,0,0.76,0.89,0.9,Flat textured patches in the game; drawn as two rubber blocks standing 1 mm proud.
+steering,horn button,plastic,208,0,closed,True,0,0.29,0.78,0.79,Bull emblem left out on purpose.
+steering,pedal brake,metal,144,0,closed,True,0,0.17,0.59,0.77,"Closed solids; the open hollow backs of the game mesh are filled. No lettering. Pad plate; arm, clevis and pin are separate parts."
+steering,pedal brake arm,metal,208,0,closed,True,0,0.18,0.45,0.58,Closed solids; the open hollow backs of the game mesh are filled. No lettering. 
+steering,pedal brake rubber,rubber,288,0,closed,True,0,0.7,0.88,0.89,The game has flat textured patches; drawn as two rubber blocks standing 1 mm proud.
+steering,pedal clevis pins,metal,204,0,closed,True,0,0.65,1.01,1.08,"8-sided bars in the game, drawn as true round pins."
+steering,pedal clevises,metal,276,16,closed,True,0,0.04,0.61,1.16,Closed solids; the open hollow backs of the game mesh are filled. No lettering. Brake and clutch clevis.
+steering,pedal clutch,metal,144,0,closed,True,0,0.17,0.59,0.77,"Closed solids; the open hollow backs of the game mesh are filled. No lettering. Pad plate; arm, clevis and pin are separate parts."
+steering,pedal clutch arm,metal,208,0,closed,True,0,0.24,0.68,0.9,Closed solids; the open hollow backs of the game mesh are filled. No lettering. 
+steering,pedal clutch rubber,rubber,288,0,closed,True,0,0.7,0.88,0.89,The game has flat textured patches; drawn as two rubber blocks standing 1 mm proud.
+steering,pedal gas,metal,144,0,closed,True,0,0.15,0.73,0.91,Closed solids; the open hollow backs of the game mesh are filled. No lettering. Pad plate; the arm is a separate part.
+steering,pedal gas arm,metal,144,0,closed,True,0,0.05,0.34,0.5,Closed solids; the open hollow backs of the game mesh are filled. No lettering. 
+steering,pedal gas rubber,rubber,288,0,closed,True,0,0.77,0.89,0.9,Flat textured patches in the game; drawn as two rubber blocks standing 1 mm proud.
+steering,pedal master cylinders,metal,576,0,closed,True,0,0.25,0.45,0.48,"Two drums with push rods; open 14-sided cans in the game, drawn as true round closed cylinders."
+steering,pedal shaft cover,metal,40,0,2mm,True,0,0.33,1.26,1.52,"One true-arc half shell; the game mesh is a 5-sided strip cut into six coloured bands, printed ridges left out."
+steering,steering column shroud,leather,688,0,2mm,True,0,0.23,2.17,3.34,Game boot is a handful of flat triangles with torn corners; drawn as a smooth hood from the round neck to a rounded rectangle. The ragged stalk cut-out is a clean rounded opening. Neck fold is one closed crease.
+steering,steering wheel hub,chrome,224,0,closed,True,0,0.17,0.46,0.58,"Closed solid (the game tube is hollow with no thickness). It passes through the centre of the spoke plate. Back end cut 5 deg off square so that it meets the column shroud evenly, as in the game mesh. Tube is on the wheel axis; the collar plane leans 1.5 deg, as in the game mesh."
+steering,steering wheel rim,wood,864,0,closed,True,0,0.4,0.63,0.68,"36 even finger grips, 3 mm deep (measured). Section 24 x 27 mm oval. Game rim is a 72 x 12 facet polygon; ours is a true circle through its corners."
+steering,steering wheel spokes,chrome,2454,12,closed,True,0,0.09,0.56,1.12,"One plate, 6.9 mm thick, edges rounded ~0.6 mm. The game wheel has 2 slots per spoke (not 3); their slanted square ends are drawn as full rounds. The rim ends of the spokes sit inside the wood."
+trim,a pillar trim left,leather,65,0,1.5mm,True,0,0.57,2.37,2.94,"Game facets on the pillar smoothed; the fold line under the windscreen edge fades out into the foot, as in the game mesh. Moved by at most 3.2 mm to clear the body panels."
+trim,a pillar trim right,leather,65,0,1.5mm,True,0,0.56,2.35,2.88,"Game facets on the pillar smoothed; the fold line under the windscreen edge fades out into the foot, as in the game mesh. Moved by at most 3.2 mm to clear the body panels."
+trim,b pillar trim left,leather,21,0,3mm,True,0,0.09,0.68,0.94,
+trim,b pillar trim right,leather,21,0,3mm,True,0,0.09,0.69,0.95,
+trim,floor carpet,carpet,110,0,3mm,True,0,0.23,1.82,2.16,Flat panels made truly flat: the game mesh bows the rear bulkhead 3.5 mm and peaks the hidden top edge of the front bulkhead 7 mm at the centre. Folds have a ~10 mm soft radius. Floor and front bulkhead share the pedal recess opening.
+trim,headliner,fabric,230,0,2mm,True,0,0.59,2.08,2.95,"Groove has one constant width (the mesh groove is faceted), smooth crown instead of the 4.5 mm centre-line ridge of the mesh; one constant width and depth all the way round, round corners R46 front / R38 rear. Moved by at most 3.5 mm to clear the body panels."
+trim,kick panel left,leather,11,0,3mm,True,0,0.42,1.15,1.4,
+trim,kick panel right,leather,11,0,3mm,True,0,0.42,1.14,1.4,
+trim,mirror ball joint,plastic,138,0,closed,True,0,0.62,1.74,2.96,Round ball and neck; the end faces are hidden inside the arm and the mounting plate.
+trim,mirror glass,mirror,108,0,closed,True,0,0.28,0.37,0.41,"1.7 mm glass plate, 0.4 mm even gap to the housing lip. Flat."
+trim,mirror mounting plate,plastic,148,0,closed,True,0,0.11,0.54,0.99,
+trim,mirror stem,plastic,138,0,closed,True,0,1.01,10.13,15.03,"Round where the game has 8-sided facets. The foot sits inside the overhead console; its hidden top 8 mm, which stuck out through the headliner, is left off."
+trim,overhead console,leather,130,0,closed,True,0,0.09,1.41,4.06,Closed on top; the top edge follows the headliner (the game box pokes 2-5 mm through it).
+trim,pedal recess box,metal,34,6,2mm,True,0,2.27,2.95,6.72,Set 2.2 mm inside the carpet opening on every side (even gap); hidden double skins of the game mesh dropped.
+trim,rear shelf trim,leather,33,0,2mm,True,0,0.31,1.35,2.16,
+trim,rearview mirror,plastic,328,0,closed,True,0,0.22,0.63,0.91,Closed housing with a pocket for the glass; pocket and inner wall are hidden behind the glass (not in the game mesh).
+trim,release lever boot,rubber,138,0,closed,True,0,1.3,3.78,4.84,"Bellows made round; the game mesh is a coarse 6-8 sided shape, so deviations are facet size."
+trim,release lever mount,metal,132,8,closed,True,0,0.07,0.54,2.94,"Mounting plate, D-shaped boss and round pin (three solids). Only on the driver side, as in the source."
+trim,release lever rod,chrome,96,0,closed,True,0,0.6,2.34,2.89,"Rounded-rectangle bar, smooth bends instead of mitred facets; ends closed (hidden in hub and boot)."
+trim,sill carpet left,carpet,20,0,3mm,True,0,0.21,2.07,3.2,
+trim,sill carpet right,carpet,20,0,3mm,True,0,0.22,2.1,3.24,
+trim,sill screws left,metal,200,0,closed,True,0,0.63,0.74,1.19,Round domed screw heads (the game has flat 7.7 mm picture squares).
+trim,sill screws right,metal,200,0,closed,True,0,0.63,0.74,1.19,Round domed screw heads (the game has flat 7.7 mm picture squares).
+trim,sill strip left,chrome,58,16,closed,True,0,0.04,0.12,0.39,"Chrome sill scuff strip: U channel, closed solid."
+trim,sill strip right,chrome,58,16,closed,True,0,0.04,0.12,0.37,"Chrome sill scuff strip: U channel, closed solid."
+trim,sun visor clips left,metal,80,16,closed,True,0,1.27,7.57,8.03,Two mounting hooks; the rod runs through the hook. Tops cut 2 mm inside the headliner.
+trim,sun visor clips right,metal,80,16,closed,True,0,1.24,7.53,8.04,Two mounting hooks; the rod runs through the hook. Tops cut 2 mm inside the headliner.
+trim,sun visor left,fabric,310,0,closed,True,0,0.85,1.74,2.65,Closed pad (the game mesh is open on top). Pad kept just clear of the headliner. Front edge has the two clip recesses.
+trim,sun visor right,fabric,310,0,closed,True,0,0.85,1.72,2.58,Closed pad (the game mesh is open on top). Pad kept just clear of the headliner. Front edge has the two clip recesses.
+trim,sun visor rods left,metal,80,0,closed,True,0,0.52,5.72,8.32,"Round rods, 3.2 mm (game: 4-sided); ends buried in the pad."
+trim,sun visor rods right,metal,80,0,closed,True,0,0.52,5.64,8.26,"Round rods, 3.2 mm (game: 4-sided); ends buried in the pad."
+trim,switch bezels,chrome,288,0,closed,True,0,0.2,0.29,0.3,Six true-round chrome rings.
+trim,switch guard bar,metal,14,8,closed,True,0,0.02,0.06,0.13,Light grey strip running behind the six levers.
+trim,switches,metal,324,48,closed,True,0,0.05,0.35,0.36,"Six grey switch faces, each a separate round disc, and six levers."
+trim,tunnel side carpet left,carpet,8,0,3mm,True,0,0.37,1.16,1.45,Flat strip; top edge is one smooth curve instead of 9 facets.
+trim,tunnel side carpet right,carpet,8,0,3mm,True,0,0.37,1.16,1.45,Flat strip; top edge is one smooth curve instead of 9 facets.
+trim,windscreen seal,rubber,384,0,closed,True,0,1.14,3.54,3.95,"One closed solid sweep with the same 17 mm section everywhere (the game mesh is an open strip with a different, 8 mm deep filler along the roof edge, hence up to ~5 mm there). Four corners rounded."

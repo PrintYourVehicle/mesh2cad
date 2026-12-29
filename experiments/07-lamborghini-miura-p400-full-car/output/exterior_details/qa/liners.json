@@ -1,0 +1,66 @@
+[
+ {
+  "part": "fog_lamp_bay_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 24,
+  "cm3": 137.763,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.55,
+   21.13,
+   24.29
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   3.65,
+   15.15,
+   17.51
+  ],
+  "reconstructed": false,
+  "note": "Box measured; outer wall moved out to meet the round lamp housing, back wall 10 mm further back for clearance."
+ },
+ {
+  "part": "bonnet_vent_pan_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 35,
+  "cm3": 381.661,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Not in the source: an optional dark pan so you do not see through the empty front of the car. Leave it out to look into the front compartment."
+ },
+ {
+  "part": "fog_lamp_bay_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 24,
+  "cm3": 137.763,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.61,
+   21.41,
+   25.37
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   3.6,
+   15.02,
+   17.23
+  ],
+  "reconstructed": false,
+  "note": "Box measured; outer wall moved out to meet the round lamp housing, back wall 10 mm further back for clearance."
+ },
+ {
+  "part": "bonnet_vent_pan_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 35,
+  "cm3": 381.661,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Not in the source: an optional dark pan so you do not see through the empty front of the car. Leave it out to look into the front compartment."
+ }
+]

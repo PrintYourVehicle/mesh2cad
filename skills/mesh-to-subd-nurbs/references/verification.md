@@ -14,3 +14,8 @@
    - `.blend`: run blendcheck, and also evaluate Blender's own subdivision and compare it with your evaluator (expect < 0.1 mm);
    - the interpolation error of the B-spline faces against the exact limit (skipped grid points).
 8. **Look at what the user will see,** in the format they will open it in (shading, scale, units).
+9. **Open edges:** `scripts/open_edges.py panel.step`. Every loop must be the outline or a real opening, and there must be no slit.
+10. **Character lines:** `scripts/line_sharpness.py lines.json game=mesh.obj new=panel.step`. A line below about 80 % of the mesh's angle looks soft.
+11. **Highlights:** `scripts/highlights.py old=a.step new=b.step --line x,z=450 --line z,x=250`. Compare versions of the same car; the numbers mean little on their own. A few bumps per metre are real shape.
+12. **A second CAD program:** `scripts/solidcraft_check.py panel.step --cli /path/to/solidcraft-cli`. OpenCASCADE called sheets valid that SolidCraft had to leave faces out of.
+13. **A trial print solid** (`step_to_mesh.py`, then the `print-ready-thickening` skill). It fails on slits and folds that both CAD programs accept.

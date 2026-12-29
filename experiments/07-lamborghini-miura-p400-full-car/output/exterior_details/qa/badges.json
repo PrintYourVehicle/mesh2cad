@@ -1,0 +1,214 @@
+[
+ {
+  "part": "script_lamborghini",
+  "valid": true,
+  "solids": 1,
+  "faces": 228,
+  "cm3": 5.824,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.14,
+   1.85,
+   2.65
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.09,
+   0.5,
+   0.62
+  ],
+  "reconstructed": false,
+  "note": "outline traced from the mesh lettering, thickness measured; square top edge (the source has a 0.4 mm soft bevel there)"
+ },
+ {
+  "part": "script_miura",
+  "valid": true,
+  "solids": 1,
+  "faces": 75,
+  "cm3": 4.582,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.15,
+   3.41,
+   3.45
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.1,
+   0.65,
+   0.86
+  ],
+  "reconstructed": false,
+  "note": "outline traced from the mesh lettering, thickness measured; square top edge (the source has a 0.4 mm soft bevel there)"
+ },
+ {
+  "part": "side_mark_base_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 20,
+  "cm3": 2.118,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.11,
+   3.97,
+   4.36
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.35,
+   0.61,
+   0.88
+  ],
+  "reconstructed": false,
+  "note": "black base under the chrome b mark"
+ },
+ {
+  "part": "side_mark_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 38,
+  "cm3": 2.246,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.17,
+   2.24,
+   2.77
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.01,
+   1.56,
+   2.02
+  ],
+  "reconstructed": false,
+  "note": "chrome b mark (Bertone), straight-sided as in the mesh"
+ },
+ {
+  "part": "side_bar_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 4.058,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.05,
+   5.37,
+   5.63
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.06,
+   0.13,
+   0.2
+  ],
+  "reconstructed": false,
+  "note": "chrome frame, size measured"
+ },
+ {
+  "part": "side_bar_insert_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 10,
+  "cm3": 0.773,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "plain insert: the source only has a picture here (its lettering is not in the mesh)"
+ },
+ {
+  "part": "side_mark_base_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 20,
+  "cm3": 2.118,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.13,
+   3.97,
+   4.36
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.35,
+   0.61,
+   0.88
+  ],
+  "reconstructed": false,
+  "note": "black base under the chrome b mark"
+ },
+ {
+  "part": "side_mark_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 38,
+  "cm3": 2.246,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.17,
+   2.24,
+   2.77
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.01,
+   1.56,
+   2.02
+  ],
+  "reconstructed": false,
+  "note": "chrome b mark (Bertone), straight-sided as in the mesh"
+ },
+ {
+  "part": "side_bar_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 4.058,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.05,
+   5.37,
+   5.63
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.06,
+   0.13,
+   0.2
+  ],
+  "reconstructed": false,
+  "note": "chrome frame, size measured"
+ },
+ {
+  "part": "side_bar_insert_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 10,
+  "cm3": 0.773,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "plain insert: the source only has a picture here (its lettering is not in the mesh)"
+ },
+ {
+  "part": "roof_vent_insert_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 106,
+  "cm3": 37.07,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "2 mm slotted plate under the roof skin; slot size, count, pitch and place measured, plate itself is ours"
+ },
+ {
+  "part": "roof_vent_insert_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 106,
+  "cm3": 37.07,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "2 mm slotted plate under the roof skin; slot size, count, pitch and place measured, plate itself is ours"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "part": "headlight_lash_upper_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 598,
+  "cm3": 36.562,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.34,
+   2.55,
+   4.73
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.25,
+   1.13,
+   2.86
+  ],
+  "reconstructed": false,
+  "note": "14 slats 1.8 mm, equal pitch, measured"
+ },
+ {
+  "part": "headlight_lash_lower_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 658,
+  "cm3": 31.379,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.35,
+   2.53,
+   3.79
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.31,
+   1.97,
+   2.77
+  ],
+  "reconstructed": false,
+  "note": "13 slats 1.8 mm, equal pitch, measured"
+ },
+ {
+  "part": "headlight_pivot_rod_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 23.187,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.33,
+   2.07,
+   4.96
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.33,
+   2.28,
+   7.41
+  ],
+  "reconstructed": false,
+  "note": "measured; ends butt against the pod wall, passes through the bucket behind the bezel"
+ },
+ {
+  "part": "headlight_pod_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 10,
+  "cm3": 235.077,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "rim follows the measured opening, hole follows the measured bucket; floor depth chosen"
+ },
+ {
+  "part": "headlight_ring_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 44.438,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.04,
+   4.36,
+   4.94
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.49,
+   1.59,
+   2.07
+  ],
+  "reconstructed": false,
+  "note": "measured: ellipse 1.0986:1, 254.4 x 279.5 mm outside"
+ },
+ {
+  "part": "headlight_lens_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 47,
+  "cm3": 191.056,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.5,
+   7.88,
+   9.5
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.8,
+   1.63,
+   1.83
+  ],
+  "reconstructed": false,
+  "note": "dome measured; 4 mm glass and flutes are ours (painted in the source)"
+ },
+ {
+  "part": "headlight_reflector_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 80.484,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   3.75,
+   15.02,
+   16.75
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   2.51,
+   9.32,
+   11.35
+  ],
+  "reconstructed": false,
+  "note": "paraboloid of revolution fitted to the source, f = 40.9 mm, 1 mm rms"
+ },
+ {
+  "part": "headlight_housing_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 210.401,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.42,
+   4.79,
+   5.35
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.69,
+   3.35,
+   5.18
+  ],
+  "reconstructed": false,
+  "note": "bucket profile measured; two pivot holes for the rod are ours"
+ },
+ {
+  "part": "headlight_bulb_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 2,
+  "cm3": 22.365,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.04,
+   4.25,
+   7.4
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.96,
+   1.97,
+   2.05
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "headlight_bulb_socket_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 13.334,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "guessed: something has to hold the bulb"
+ },
+ {
+  "part": "headlight_lash_upper_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 598,
+  "cm3": 36.562,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.35,
+   2.73,
+   5.19
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.25,
+   1.13,
+   3.48
+  ],
+  "reconstructed": false,
+  "note": "14 slats 1.8 mm, equal pitch, measured"
+ },
+ {
+  "part": "headlight_lash_lower_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 658,
+  "cm3": 31.379,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.34,
+   2.63,
+   3.4
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.31,
+   1.81,
+   3.16
+  ],
+  "reconstructed": false,
+  "note": "13 slats 1.8 mm, equal pitch, measured"
+ },
+ {
+  "part": "headlight_pivot_rod_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 23.187,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.33,
+   1.86,
+   4.85
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.33,
+   2.2,
+   7.34
+  ],
+  "reconstructed": false,
+  "note": "measured; ends butt against the pod wall, passes through the bucket behind the bezel"
+ },
+ {
+  "part": "headlight_pod_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 10,
+  "cm3": 235.077,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "rim follows the measured opening, hole follows the measured bucket; floor depth chosen"
+ },
+ {
+  "part": "headlight_ring_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 44.438,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.05,
+   4.35,
+   4.86
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.48,
+   1.57,
+   2.07
+  ],
+  "reconstructed": false,
+  "note": "measured: ellipse 1.0986:1, 254.4 x 279.5 mm outside"
+ },
+ {
+  "part": "headlight_lens_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 47,
+  "cm3": 191.056,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.51,
+   7.99,
+   9.33
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.79,
+   1.64,
+   1.99
+  ],
+  "reconstructed": false,
+  "note": "dome measured; 4 mm glass and flutes are ours (painted in the source)"
+ },
+ {
+  "part": "headlight_reflector_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 80.6,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   3.73,
+   14.94,
+   16.62
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   2.48,
+   9.38,
+   13.61
+  ],
+  "reconstructed": false,
+  "note": "paraboloid of revolution fitted to the source, f = 40.9 mm, 1 mm rms"
+ },
+ {
+  "part": "headlight_housing_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 210.402,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.45,
+   4.79,
+   5.35
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.69,
+   3.35,
+   5.46
+  ],
+  "reconstructed": false,
+  "note": "bucket profile measured; two pivot holes for the rod are ours"
+ },
+ {
+  "part": "headlight_bulb_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 2,
+  "cm3": 22.365,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.04,
+   4.66,
+   7.5
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.98,
+   1.97,
+   2.03
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "headlight_bulb_socket_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 13.334,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "guessed: something has to hold the bulb"
+ }
+]

@@ -49,6 +49,10 @@ verify_solid.py panel_3mm.stl panel.stl
 6. **Name what is left.** A few intersecting triangle pairs at fins thinner than the wall are normal. Report where they are. Slicers usually merge them.
 
 ## What makes the result clean
+- **Meshing a STEP/BREP sheet:** weld the triangles by the CAD model's shared edges, not by distance, and collapse the tiny edges left over. Welding by distance (0.01–0.1 mm)
+  folded slivers over. Tool: `mesh-to-subd-nurbs/scripts/step_to_mesh.py panel.step panel.stl`.
+- **A solid that comes out open, or with walls many times too deep, points to a fault in the design surface:** a sheet that folds over itself, or a slit narrower than the wall. One Miura half had
+  both and came out with walls up to 62 mm deep. Find slits with `mesh-to-subd-nurbs/scripts/open_edges.py` and folds with `selfx_surf.py` there; changing the voxel size does not help.
 - **A clean, smooth design surface.** A 126-patch SubD surface laid on the design lines gave 8 intersecting triangle pairs; a dense
   surface built on the game mesh's own topology gave 694. Thicken the cleaned surface, not the raw game mesh.
 - Voxel size about thickness/5 or finer. The tool warns when it has to coarsen.
@@ -78,4 +82,4 @@ verify_solid.py panel_3mm.stl panel.stl
 | `split_surface.py` | cut a design surface into sections with planes |
 | `verify_solid.py` | closed, design vertices exact, back depth, self-intersections |
 
-Needs: `numpy scipy trimesh igl pyvista` (thicken), `networkx`; Blender's `bpy` for the self-intersection check.
+Needs: `numpy scipy trimesh libigl pyvista` (thicken), `networkx`; Blender's `bpy` for the self-intersection check.

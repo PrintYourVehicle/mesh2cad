@@ -1,0 +1,581 @@
+[
+ {
+  "part": "vent_grille_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 839,
+  "cm3": 213.027,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.49,
+   1.93,
+   3.28
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.51,
+   1.43,
+   2.19
+  ],
+  "reconstructed": false,
+  "note": "slat profile, end line, rails and brackets measured; slats set to one equal pitch (game mesh is up to 1.3 mm off)"
+ },
+ {
+  "part": "vent_grille_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 839,
+  "cm3": 213.023,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.49,
+   1.93,
+   3.11
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.5,
+   1.42,
+   1.94
+  ],
+  "reconstructed": false,
+  "note": "slat profile, end line, rails and brackets measured; slats set to one equal pitch (game mesh is up to 1.3 mm off)"
+ },
+ {
+  "part": "mouth_frame",
+  "valid": true,
+  "solids": 1,
+  "faces": 46,
+  "cm3": 434.622,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.67,
+   8.94,
+   11.26
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.14,
+   2.15,
+   24.22
+  ],
+  "reconstructed": false,
+  "note": "lip section and uprights measured every few cm and smoothed; 2.5 mm C-section lip and solid uprights are our choice (the mesh is a skin)"
+ },
+ {
+  "part": "mouth_mesh",
+  "valid": true,
+  "solids": 1,
+  "faces": 2368,
+  "cm3": 106.558,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.47,
+   8.43,
+   11.2
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.87,
+   3.75,
+   5.14
+  ],
+  "reconstructed": false,
+  "note": "curve, tilt, 18.7 x 13.35 mm pitch and bar width measured; drawn as flat bars instead of the mesh's twisted strands"
+ },
+ {
+  "part": "mouth_mesh_backing",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 145.579,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "plain dark sheet 8 mm behind the grille, as in the source; optional"
+ },
+ {
+  "part": "chin_mesh_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 601,
+  "cm3": 25.114,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.37,
+   11.65,
+   13.11
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.48,
+   4.56,
+   5.58
+  ],
+  "reconstructed": false,
+  "note": "as the mouth mesh"
+ },
+ {
+  "part": "chin_mesh_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 601,
+  "cm3": 25.114,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.36,
+   11.57,
+   13.45
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.52,
+   4.57,
+   5.51
+  ],
+  "reconstructed": false,
+  "note": "as the mouth mesh"
+ },
+ {
+  "part": "chin_mesh_backing_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 31.046,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "plain dark sheet, optional"
+ },
+ {
+  "part": "chin_mesh_backing_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 31.046,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "plain dark sheet, optional"
+ },
+ {
+  "part": "nose_lamp_housing_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 19,
+  "cm3": 34.274,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   10.36,
+   34.66,
+   38.81
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.23,
+   26.81,
+   30.11
+  ],
+  "reconstructed": false,
+  "note": "back wall outline measured from the body mesh, 2 mm walls ours; needed because the outer panel stops at the lip"
+ },
+ {
+  "part": "nose_lamp_seal_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 4.893,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.22,
+   4.26,
+   4.41
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   0.27,
+   0.28
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "nose_lamp_bezel_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 6.554,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.61,
+   6.86,
+   6.96
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   0.51,
+   0.54
+  ],
+  "reconstructed": false,
+  "note": "measured; back side ours"
+ },
+ {
+  "part": "nose_lamp_reflector_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 3.131,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.72,
+   1.95,
+   2.02
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.35,
+   0.82,
+   3.37
+  ],
+  "reconstructed": false,
+  "note": "rim and depth measured; the mesh is a flat cone, drawn as a bowl with a bulb hole"
+ },
+ {
+  "part": "nose_lamp_bulb_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 0.555,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.64,
+   1.56,
+   2.06
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.48,
+   1.54,
+   1.64
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "nose_lamp_lens_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 6.858,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.79,
+   4.92,
+   5.13
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   0.99,
+   1.02
+  ],
+  "reconstructed": false,
+  "note": "outside measured; hollow inside is ours"
+ },
+ {
+  "part": "nose_lamp_screws_left",
+  "valid": true,
+  "solids": 2,
+  "faces": 34,
+  "cm3": 0.052,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.8,
+   2.67,
+   2.92
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.22,
+   1.15,
+   1.19
+  ],
+  "reconstructed": false,
+  "note": "size measured, cross slot ours; two screws"
+ },
+ {
+  "part": "nose_lamp_housing_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 19,
+  "cm3": 34.273,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   10.5,
+   34.97,
+   38.8
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.27,
+   26.62,
+   30.23
+  ],
+  "reconstructed": false,
+  "note": "back wall outline measured from the body mesh, 2 mm walls ours; needed because the outer panel stops at the lip"
+ },
+ {
+  "part": "nose_lamp_seal_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 4.893,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.22,
+   4.27,
+   4.4
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   0.27,
+   0.29
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "nose_lamp_bezel_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 6.554,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.52,
+   6.83,
+   6.93
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   0.51,
+   0.54
+  ],
+  "reconstructed": false,
+  "note": "measured; back side ours"
+ },
+ {
+  "part": "nose_lamp_reflector_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 3.131,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.72,
+   1.96,
+   2.03
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.34,
+   1.07,
+   3.37
+  ],
+  "reconstructed": false,
+  "note": "rim and depth measured; the mesh is a flat cone, drawn as a bowl with a bulb hole"
+ },
+ {
+  "part": "nose_lamp_bulb_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 0.555,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.63,
+   1.56,
+   2.04
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.49,
+   1.53,
+   1.64
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "nose_lamp_lens_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 6.858,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.77,
+   4.92,
+   5.13
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   0.99,
+   1.04
+  ],
+  "reconstructed": false,
+  "note": "outside measured; hollow inside is ours"
+ },
+ {
+  "part": "nose_lamp_screws_right",
+  "valid": true,
+  "solids": 2,
+  "faces": 34,
+  "cm3": 0.052,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.76,
+   2.7,
+   2.98
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.23,
+   1.15,
+   1.2
+  ],
+  "reconstructed": false,
+  "note": "size measured, cross slot ours; two screws"
+ },
+ {
+  "part": "side_marker_base_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 5.789,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   3.67,
+   13.7,
+   15.58
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.13,
+   0.45,
+   0.52
+  ],
+  "reconstructed": false,
+  "note": "measured; back plate ours"
+ },
+ {
+  "part": "side_marker_lens_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 4,
+  "cm3": 1.411,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.86,
+   2.56,
+   2.69
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.1,
+   0.27,
+   0.28
+  ],
+  "reconstructed": false,
+  "note": "outside measured; bulb and inner reflector left out (hidden)"
+ },
+ {
+  "part": "side_marker_base_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 5.789,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   3.58,
+   13.53,
+   15.71
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.13,
+   0.45,
+   0.52
+  ],
+  "reconstructed": false,
+  "note": "measured; back plate ours"
+ },
+ {
+  "part": "side_marker_lens_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 4,
+  "cm3": 1.411,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.91,
+   2.54,
+   2.68
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.1,
+   0.27,
+   0.28
+  ],
+  "reconstructed": false,
+  "note": "outside measured; bulb and inner reflector left out (hidden)"
+ },
+ {
+  "part": "nose_badge_rim",
+  "valid": true,
+  "solids": 1,
+  "faces": 28,
+  "cm3": 11.244,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.24,
+   20.57,
+   22.87
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.29,
+   1.11,
+   1.16
+  ],
+  "reconstructed": false,
+  "note": "outline and heights measured, smoothed and made symmetric"
+ },
+ {
+  "part": "nose_badge_shield",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 4.838,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.65,
+   3.31,
+   3.39
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.21,
+   1.26,
+   1.49
+  ],
+  "reconstructed": false,
+  "note": "plain domed shield; the bull artwork is not modelled"
+ }
+]

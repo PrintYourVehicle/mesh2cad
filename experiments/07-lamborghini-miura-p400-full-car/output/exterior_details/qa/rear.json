@@ -1,0 +1,991 @@
+[
+ {
+  "part": "engine_louvre_1",
+  "valid": true,
+  "solids": 1,
+  "faces": 26,
+  "cm3": 395.17,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.39,
+   2.89,
+   6.62
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.37,
+   1.87,
+   2.26
+  ],
+  "reconstructed": false,
+  "note": "Crown, ends and pitch measured; mesh slats taper from 0 to 2.5 mm, made 2.5 mm constant; side flange runs out to 6 mm at the front."
+ },
+ {
+  "part": "engine_louvre_2",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 364.397,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.28,
+   3.03,
+   5.18
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.23,
+   1.2,
+   1.38
+  ],
+  "reconstructed": false,
+  "note": "Crown, ends and pitch measured; mesh slats taper from 0 to 2.5 mm, made 2.5 mm constant; side flange runs out to 6 mm at the front."
+ },
+ {
+  "part": "engine_louvre_3",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 362.086,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.26,
+   3.13,
+   5.07
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.21,
+   1.21,
+   1.24
+  ],
+  "reconstructed": false,
+  "note": "Crown, ends and pitch measured; mesh slats taper from 0 to 2.5 mm, made 2.5 mm constant; side flange runs out to 6 mm at the front."
+ },
+ {
+  "part": "engine_louvre_4",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 358.87,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.24,
+   2.97,
+   5.77
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.21,
+   1.2,
+   1.23
+  ],
+  "reconstructed": false,
+  "note": "Crown, ends and pitch measured; mesh slats taper from 0 to 2.5 mm, made 2.5 mm constant; side flange runs out to 6 mm at the front."
+ },
+ {
+  "part": "engine_louvre_5",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 355.236,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.24,
+   3.12,
+   7.5
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.2,
+   1.2,
+   1.25
+  ],
+  "reconstructed": false,
+  "note": "Crown, ends and pitch measured; mesh slats taper from 0 to 2.5 mm, made 2.5 mm constant; side flange runs out to 6 mm at the front."
+ },
+ {
+  "part": "engine_louvre_6",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 351.536,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.24,
+   3.02,
+   7.53
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.2,
+   1.21,
+   1.24
+  ],
+  "reconstructed": false,
+  "note": "Crown, ends and pitch measured; mesh slats taper from 0 to 2.5 mm, made 2.5 mm constant; side flange runs out to 6 mm at the front."
+ },
+ {
+  "part": "rear_grille_surround",
+  "valid": true,
+  "solids": 1,
+  "faces": 43,
+  "cm3": 2725.478,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.1,
+   12.63,
+   21.34
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.06,
+   9.18,
+   11.62
+  ],
+  "reconstructed": false,
+  "note": "Outline, band width, lean, back panel and lower recess measured; 2.5 mm wall assumed."
+ },
+ {
+  "part": "rear_grille_honeycomb",
+  "valid": true,
+  "solids": 1,
+  "faces": 321,
+  "cm3": 317.152,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.18,
+   25.19,
+   27.92
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.73,
+   4.09,
+   5.88
+  ],
+  "reconstructed": false,
+  "note": "Cell pitch 110.4 x 44.5 mm, web width and depth measured and made regular; a 2.5 mm border is added so the cut cells stay joined."
+ },
+ {
+  "part": "grille_screws",
+  "valid": true,
+  "solids": 15,
+  "faces": 45,
+  "cm3": 1.552,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.41,
+   2.62,
+   2.99
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.33,
+   1.35,
+   1.77
+  ],
+  "reconstructed": false,
+  "note": "15 small heads round the grille; positions and size measured"
+ },
+ {
+  "part": "valance_rivets",
+  "valid": true,
+  "solids": 8,
+  "faces": 24,
+  "cm3": 5.55,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.39,
+   4.42,
+   4.72
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.62,
+   0.74,
+   0.75
+  ],
+  "reconstructed": false,
+  "note": "8 domed heads by the exhaust cut-outs; positions and size measured"
+ },
+ {
+  "part": "tail_lamp_gasket_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 64,
+  "cm3": 97.367,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   6.88,
+   14.08,
+   15.2
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.45,
+   2.12,
+   2.53
+  ],
+  "reconstructed": false,
+  "note": "Outline and 9 mm section measured; the recessed 2.5 mm lip that closes the slot round the lens is added (the source is open there)."
+ },
+ {
+  "part": "tail_lamp_lens_red_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 70.691,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.41,
+   47.43,
+   49.37
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.12,
+   12.89,
+   21.29
+  ],
+  "reconstructed": false,
+  "note": "Outline, skirt draft, front curve and joint measured; 2.5 mm wall assumed. The red half is closed along the joint by an assumed 1 mm floor. Moulded inner ribs are left off."
+ },
+ {
+  "part": "tail_lamp_lens_amber_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 25,
+  "cm3": 69.337,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.54,
+   3.01,
+   3.21
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   10.57,
+   21.17
+  ],
+  "reconstructed": false,
+  "note": "Outline, skirt draft, front curve and joint measured; 2.5 mm wall assumed. The red half is closed along the joint by an assumed 1 mm floor. Moulded inner ribs are left off."
+ },
+ {
+  "part": "tail_lamp_reversing_lens_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 36,
+  "cm3": 8.751,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.29,
+   4.5,
+   4.74
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.14,
+   1.82,
+   2.11
+  ],
+  "reconstructed": false,
+  "note": "Outline, position and height above the lens measured; plug and 2.5 mm wall assumed."
+ },
+ {
+  "part": "tail_lamp_screws_left",
+  "valid": true,
+  "solids": 3,
+  "faces": 24,
+  "cm3": 0.278,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.99,
+   5.43,
+   5.87
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.71,
+   2.36,
+   2.49
+  ],
+  "reconstructed": false,
+  "note": "Three 7.2 mm lens screws, positions and head size measured; slot and shank assumed."
+ },
+ {
+  "part": "tail_lamp_housing_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 19,
+  "cm3": 120.943,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.81,
+   29.34,
+   33.15
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.13,
+   20.65,
+   23.45
+  ],
+  "reconstructed": false,
+  "note": "Rim outline, rim plane and depth measured (back wall 4 mm deeper so the lower reflector clears it); 2 mm wall, bulb sockets assumed."
+ },
+ {
+  "part": "tail_lamp_reflector_upper_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 13.145,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.01,
+   2.66,
+   3.55
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.21,
+   3.71,
+   7.31
+  ],
+  "reconstructed": false,
+  "note": "Trough curve and lean measured, both troughs share one curve; 1.5 mm wall and bulb hole assumed."
+ },
+ {
+  "part": "tail_lamp_reflector_lower_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 14.943,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.24,
+   3.8,
+   5.39
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.46,
+   3.3,
+   7.19
+  ],
+  "reconstructed": false,
+  "note": "Trough curve and lean measured, both troughs share one curve; 1.5 mm wall and bulb hole assumed."
+ },
+ {
+  "part": "tail_lamp_chamber_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 36,
+  "cm3": 33.83,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.75,
+   2.7,
+   3.71
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.67,
+   13.82,
+   19.57
+  ],
+  "reconstructed": false,
+  "note": "Bright liner from rim to reflectors and the divider between the red and amber chambers, measured; 1 and 1.5 mm walls assumed."
+ },
+ {
+  "part": "tail_lamp_bulb_upper_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 5.097,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.43,
+   2.77,
+   4.56
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.39,
+   1.41,
+   1.62
+  ],
+  "reconstructed": false,
+  "note": "Size and position measured."
+ },
+ {
+  "part": "tail_lamp_bulb_lower_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 5.097,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.43,
+   2.79,
+   4.55
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.39,
+   1.39,
+   1.6
+  ],
+  "reconstructed": false,
+  "note": "Size and position measured."
+ },
+ {
+  "part": "tail_lamp_gasket_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 64,
+  "cm3": 97.367,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   6.85,
+   14.16,
+   15.19
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.44,
+   2.11,
+   2.56
+  ],
+  "reconstructed": false,
+  "note": "Outline and 9 mm section measured; the recessed 2.5 mm lip that closes the slot round the lens is added (the source is open there)."
+ },
+ {
+  "part": "tail_lamp_lens_red_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 70.691,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.42,
+   47.37,
+   48.83
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.12,
+   12.44,
+   20.8
+  ],
+  "reconstructed": false,
+  "note": "Outline, skirt draft, front curve and joint measured; 2.5 mm wall assumed. The red half is closed along the joint by an assumed 1 mm floor. Moulded inner ribs are left off."
+ },
+ {
+  "part": "tail_lamp_lens_amber_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 25,
+  "cm3": 69.337,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.5,
+   2.98,
+   3.18
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.11,
+   10.89,
+   21.34
+  ],
+  "reconstructed": false,
+  "note": "Outline, skirt draft, front curve and joint measured; 2.5 mm wall assumed. The red half is closed along the joint by an assumed 1 mm floor. Moulded inner ribs are left off."
+ },
+ {
+  "part": "tail_lamp_reversing_lens_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 36,
+  "cm3": 8.751,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.31,
+   4.5,
+   4.76
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.14,
+   1.83,
+   2.08
+  ],
+  "reconstructed": false,
+  "note": "Outline, position and height above the lens measured; plug and 2.5 mm wall assumed."
+ },
+ {
+  "part": "tail_lamp_screws_right",
+  "valid": true,
+  "solids": 3,
+  "faces": 24,
+  "cm3": 0.278,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.98,
+   5.43,
+   5.86
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.64,
+   2.34,
+   2.47
+  ],
+  "reconstructed": false,
+  "note": "Three 7.2 mm lens screws, positions and head size measured; slot and shank assumed."
+ },
+ {
+  "part": "tail_lamp_housing_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 19,
+  "cm3": 120.942,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.84,
+   29.44,
+   34.17
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.11,
+   21.16,
+   24.44
+  ],
+  "reconstructed": false,
+  "note": "Rim outline, rim plane and depth measured (back wall 4 mm deeper so the lower reflector clears it); 2 mm wall, bulb sockets assumed."
+ },
+ {
+  "part": "tail_lamp_reflector_upper_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 13.145,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.03,
+   2.7,
+   3.64
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.2,
+   4.32,
+   8.45
+  ],
+  "reconstructed": false,
+  "note": "Trough curve and lean measured, both troughs share one curve; 1.5 mm wall and bulb hole assumed."
+ },
+ {
+  "part": "tail_lamp_reflector_lower_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 14.942,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.25,
+   3.96,
+   5.36
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.46,
+   3.9,
+   7.02
+  ],
+  "reconstructed": false,
+  "note": "Trough curve and lean measured, both troughs share one curve; 1.5 mm wall and bulb hole assumed."
+ },
+ {
+  "part": "tail_lamp_chamber_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 36,
+  "cm3": 33.832,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.76,
+   2.71,
+   3.64
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.68,
+   13.97,
+   21.5
+  ],
+  "reconstructed": false,
+  "note": "Bright liner from rim to reflectors and the divider between the red and amber chambers, measured; 1 and 1.5 mm walls assumed."
+ },
+ {
+  "part": "tail_lamp_bulb_upper_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 5.097,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.43,
+   2.69,
+   4.74
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.4,
+   1.44,
+   1.62
+  ],
+  "reconstructed": false,
+  "note": "Size and position measured."
+ },
+ {
+  "part": "tail_lamp_bulb_lower_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 3,
+  "cm3": 5.097,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.43,
+   2.67,
+   4.74
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.4,
+   1.44,
+   1.6
+  ],
+  "reconstructed": false,
+  "note": "Size and position measured."
+ },
+ {
+  "part": "number_plate_blank",
+  "valid": true,
+  "solids": 1,
+  "faces": 30,
+  "cm3": 55.982,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.9,
+   3.36,
+   3.61
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.81,
+   2.9,
+   3.51
+  ],
+  "reconstructed": false,
+  "note": "Source size and position (297 x 149 mm), registration left off; 1.2 mm with a raised rim."
+ },
+ {
+  "part": "number_plate_bracket",
+  "valid": true,
+  "solids": 1,
+  "faces": 40,
+  "cm3": 29.136,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.58,
+   6.88,
+   8.66
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   2.43,
+   14.69,
+   17.21
+  ],
+  "reconstructed": false,
+  "note": "Uprights, hooks and cross bar measured; the source legs are loose sheets, replaced by two solid feet."
+ },
+ {
+  "part": "number_plate_bolt_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 0.669,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Position measured on the source plate; plain slotted dome head instead of the Japanese seal."
+ },
+ {
+  "part": "number_plate_bolt_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 0.669,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Position measured on the source plate; plain slotted dome head instead of the Japanese seal."
+ },
+ {
+  "part": "plate_lamp_housing_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 33,
+  "cm3": 34.8,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.4,
+   7.68,
+   9.64
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.35,
+   7.4,
+   10.38
+  ],
+  "reconstructed": false,
+  "note": "Housing, lens and gasket sizes measured; 2.2 mm walls assumed."
+ },
+ {
+  "part": "plate_lamp_lens_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 36,
+  "cm3": 14.774,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   4.18,
+   11.31,
+   11.39
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.45,
+   2.11,
+   2.31
+  ],
+  "reconstructed": false,
+  "note": "Housing, lens and gasket sizes measured; 2.2 mm walls assumed."
+ },
+ {
+  "part": "plate_lamp_gasket_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 18,
+  "cm3": 1.192,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "Housing, lens and gasket sizes measured; 2.2 mm walls assumed."
+ },
+ {
+  "part": "plate_lamp_housing_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 33,
+  "cm3": 34.8,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.4,
+   7.97,
+   9.68
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.34,
+   7.37,
+   10.46
+  ],
+  "reconstructed": false,
+  "note": "Housing, lens and gasket sizes measured; 2.2 mm walls assumed."
+ },
+ {
+  "part": "plate_lamp_lens_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 36,
+  "cm3": 14.774,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   4.24,
+   11.31,
+   11.37
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.45,
+   2.1,
+   2.33
+  ],
+  "reconstructed": false,
+  "note": "Housing, lens and gasket sizes measured; 2.2 mm walls assumed."
+ },
+ {
+  "part": "plate_lamp_gasket_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 18,
+  "cm3": 1.192,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "Housing, lens and gasket sizes measured; 2.2 mm walls assumed."
+ },
+ {
+  "part": "boot_lock_barrel",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 8.744,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.11,
+   12.45,
+   14.09
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.35,
+   1.48,
+   1.66
+  ],
+  "reconstructed": false,
+  "note": "Diameters, length and axis measured."
+ },
+ {
+  "part": "boot_lock_cylinder",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 1.525,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.05,
+   9.99,
+   10.0
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.97,
+   1.61,
+   1.71
+  ],
+  "reconstructed": false,
+  "note": "Face measured; key slot 8.5 x 1.8 mm guessed."
+ },
+ {
+  "part": "exhaust_pipe_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 22,
+  "cm3": 207.563,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.55,
+   86.39,
+   93.38
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.7,
+   5.97,
+   8.94
+  ],
+  "reconstructed": false,
+  "note": "Centre line and 40 mm outside diameter measured up to the hook end; the run from there into the silencer is guessed; 2 mm wall assumed."
+ },
+ {
+  "part": "exhaust_tailpipe_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 112.75,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.03,
+   15.04,
+   20.73
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.37,
+   21.8,
+   29.68
+  ],
+  "reconstructed": false,
+  "note": "Diameter 65 mm, axis, tip angle and square cut measured; the source elbow is a sharp mitre, drawn as a 40 mm radius bend; 1.5 mm wall assumed."
+ },
+ {
+  "part": "exhaust_pipe_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 22,
+  "cm3": 207.563,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.55,
+   86.92,
+   92.73
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.7,
+   5.85,
+   9.84
+  ],
+  "reconstructed": false,
+  "note": "Centre line and 40 mm outside diameter measured up to the hook end; the run from there into the silencer is guessed; 2 mm wall assumed."
+ },
+ {
+  "part": "exhaust_tailpipe_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 112.75,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.01,
+   13.86,
+   19.05
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.39,
+   21.31,
+   29.37
+  ],
+  "reconstructed": false,
+  "note": "Diameter 65 mm, axis, tip angle and square cut measured; the source elbow is a sharp mitre, drawn as a 40 mm radius bend; 1.5 mm wall assumed."
+ },
+ {
+  "part": "exhaust_silencer",
+  "valid": true,
+  "solids": 1,
+  "faces": 56,
+  "cm3": 320.47,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.51,
+   1.68,
+   1.94
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.01,
+   13.43,
+   30.2
+  ],
+  "reconstructed": false,
+  "note": "Box size and position measured (the source has 5 mm chamfers, drawn as 8 mm radii); hollow, 1.5 mm wall and pipe holes assumed."
+ }
+]

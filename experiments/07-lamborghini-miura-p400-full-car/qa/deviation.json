@@ -1,0 +1,128 @@
+{
+ "front_clam": {
+  "surface_to_mesh": [
+   0.34,
+   1.24,
+   5.65,
+   25.98
+  ],
+  "mesh_to_surface": [
+   0.34,
+   1.18,
+   3.51,
+   6.79
+  ],
+  "mesh_vertices_to_surface": [
+   0.43,
+   2.1,
+   5.31,
+   7.4
+  ],
+  "area_m2": 3.445
+ },
+ "cabin": {
+  "surface_to_mesh": [
+   0.29,
+   0.73,
+   2.14,
+   8.96
+  ],
+  "mesh_to_surface": [
+   0.29,
+   0.72,
+   2.0,
+   5.27
+  ],
+  "mesh_vertices_to_surface": [
+   0.15,
+   0.44,
+   2.61,
+   5.79
+  ],
+  "area_m2": 1.26
+ },
+ "rear_clam": {
+  "surface_to_mesh": [
+   0.4,
+   1.39,
+   3.74,
+   8.16
+  ],
+  "mesh_to_surface": [
+   0.41,
+   1.43,
+   4.97,
+   11.16
+  ],
+  "mesh_vertices_to_surface": [
+   0.51,
+   3.15,
+   7.62,
+   8.88
+  ],
+  "area_m2": 2.441
+ },
+ "tail_panel": {
+  "surface_to_mesh": [
+   0.12,
+   0.55,
+   3.7,
+   9.16
+  ],
+  "mesh_to_surface": [
+   0.11,
+   0.49,
+   2.7,
+   8.64
+  ],
+  "mesh_vertices_to_surface": [
+   0.32,
+   1.88,
+   7.28,
+   7.36
+  ],
+  "area_m2": 0.603
+ },
+ "door_left": {
+  "surface_to_mesh": [
+   0.26,
+   0.72,
+   2.43,
+   6.28
+  ],
+  "mesh_to_surface": [
+   0.26,
+   0.81,
+   3.05,
+   7.29
+  ],
+  "mesh_vertices_to_surface": [
+   0.38,
+   2.43,
+   5.24,
+   7.8
+  ],
+  "area_m2": 0.585
+ },
+ "sill_left": {
+  "surface_to_mesh": [
+   0.32,
+   1.07,
+   2.74,
+   6.17
+  ],
+  "mesh_to_surface": [
+   0.32,
+   1.05,
+   2.57,
+   4.86
+  ],
+  "mesh_vertices_to_surface": [
+   0.29,
+   1.37,
+   2.68,
+   6.48
+  ],
+  "area_m2": 0.607
+ }
+}

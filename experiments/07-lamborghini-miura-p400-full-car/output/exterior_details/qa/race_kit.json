@@ -1,0 +1,380 @@
+[
+ {
+  "part": "splitter",
+  "valid": true,
+  "solids": 1,
+  "faces": 35,
+  "cm3": 3939.202,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.35,
+   5.69,
+   7.67
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.34,
+   3.63,
+   5.79
+  ],
+  "reconstructed": false,
+  "note": "ruled blade on fair rails read from ten sections; aftermarket, not stock"
+ },
+ {
+  "part": "splitter_screw_1_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.401,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.36,
+   2.47,
+   2.65
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.22,
+   1.21,
+   1.43
+  ],
+  "reconstructed": false,
+  "note": "button-head screw, diameter and place measured, hex socket assumed"
+ },
+ {
+  "part": "splitter_screw_2_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.401,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.58,
+   3.09,
+   3.16
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.5,
+   1.32,
+   1.63
+  ],
+  "reconstructed": false,
+  "note": "button-head screw, diameter and place measured, hex socket assumed"
+ },
+ {
+  "part": "splitter_screw_3_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.401,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.48,
+   3.12,
+   3.24
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.33,
+   1.44,
+   1.63
+  ],
+  "reconstructed": false,
+  "note": "button-head screw, diameter and place measured, hex socket assumed"
+ },
+ {
+  "part": "splitter_bracket_1_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 17.971,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.95,
+   5.52,
+   5.94
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.37,
+   3.01,
+   3.2
+  ],
+  "reconstructed": false,
+  "note": "triangular bracket under the blade, measured"
+ },
+ {
+  "part": "splitter_bracket_2_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 15.864,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.35,
+   5.57,
+   5.95
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.54,
+   3.64,
+   4.03
+  ],
+  "reconstructed": false,
+  "note": "triangular bracket under the blade, measured"
+ },
+ {
+  "part": "wing_blade",
+  "valid": true,
+  "solids": 1,
+  "faces": 26,
+  "cm3": 785.133,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.25,
+   1.35,
+   3.23
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.25,
+   0.86,
+   1.42
+  ],
+  "reconstructed": false,
+  "note": "ruled blade on fair symmetric rails read from the mesh; aftermarket, not stock"
+ },
+ {
+  "part": "wing_stay_outer_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 37,
+  "cm3": 4.002,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.95,
+   5.27,
+   6.49
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.73,
+   3.54,
+   4.23
+  ],
+  "reconstructed": false,
+  "note": "turnbuckle stay: pins, pads, rod and hex barrel at measured places and sizes; foot follows the source tail skin"
+ },
+ {
+  "part": "wing_stay_inner_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 37,
+  "cm3": 4.603,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.71,
+   4.41,
+   5.37
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.6,
+   2.78,
+   3.2
+  ],
+  "reconstructed": false,
+  "note": "turnbuckle stay: pins, pads, rod and hex barrel at measured places and sizes; foot follows the source tail skin"
+ },
+ {
+  "part": "sill_grille_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 14.353,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.7,
+   4.91,
+   5.69
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.07,
+   1.93,
+   2.0
+  ],
+  "reconstructed": false,
+  "note": "outline and place measured; the source is one flat plate with a picture on it, so the slot pattern is a guess"
+ },
+ {
+  "part": "splitter_screw_1_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.401,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.36,
+   2.45,
+   2.63
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.23,
+   1.17,
+   1.43
+  ],
+  "reconstructed": false,
+  "note": "button-head screw, diameter and place measured, hex socket assumed"
+ },
+ {
+  "part": "splitter_screw_2_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.401,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.57,
+   3.09,
+   3.17
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.47,
+   1.32,
+   1.63
+  ],
+  "reconstructed": false,
+  "note": "button-head screw, diameter and place measured, hex socket assumed"
+ },
+ {
+  "part": "splitter_screw_3_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.401,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.5,
+   3.09,
+   3.22
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.36,
+   1.47,
+   1.6
+  ],
+  "reconstructed": false,
+  "note": "button-head screw, diameter and place measured, hex socket assumed"
+ },
+ {
+  "part": "splitter_bracket_1_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 17.971,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.91,
+   5.65,
+   5.93
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.4,
+   3.01,
+   3.19
+  ],
+  "reconstructed": false,
+  "note": "triangular bracket under the blade, measured"
+ },
+ {
+  "part": "splitter_bracket_2_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 15.864,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.37,
+   5.59,
+   5.93
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.57,
+   3.53,
+   4.05
+  ],
+  "reconstructed": false,
+  "note": "triangular bracket under the blade, measured"
+ },
+ {
+  "part": "wing_stay_outer_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 37,
+  "cm3": 4.002,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.96,
+   5.42,
+   6.46
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.73,
+   3.45,
+   4.35
+  ],
+  "reconstructed": false,
+  "note": "turnbuckle stay: pins, pads, rod and hex barrel at measured places and sizes; foot follows the source tail skin"
+ },
+ {
+  "part": "wing_stay_inner_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 37,
+  "cm3": 4.603,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.69,
+   4.49,
+   5.21
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.6,
+   2.78,
+   3.13
+  ],
+  "reconstructed": false,
+  "note": "turnbuckle stay: pins, pads, rod and hex barrel at measured places and sizes; foot follows the source tail skin"
+ },
+ {
+  "part": "sill_grille_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 14.419,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.74,
+   4.85,
+   5.66
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.07,
+   1.96,
+   2.0
+  ],
+  "reconstructed": false,
+  "note": "outline and place measured; the source is one flat plate with a picture on it, so the slot pattern is a guess"
+ }
+]

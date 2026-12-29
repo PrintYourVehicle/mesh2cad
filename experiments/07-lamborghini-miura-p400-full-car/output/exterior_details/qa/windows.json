@@ -1,0 +1,1096 @@
+[
+ {
+  "part": "windscreen_trim_base",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 51.392,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.8,
+   2.18,
+   3.47
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.59,
+   1.35,
+   2.29
+  ],
+  "reconstructed": false,
+  "note": "Width, path and mitred corners measured from the source strip; solid section, crown height 1 mm from source sections."
+ },
+ {
+  "part": "windscreen_trim_header",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 29.787,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.8,
+   1.6,
+   2.34
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.65,
+   0.89,
+   1.33
+  ],
+  "reconstructed": false,
+  "note": "Width, path and mitred corners measured from the source strip; solid section, crown height 1 mm from source sections."
+ },
+ {
+  "part": "windscreen_trim_pillar_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 13.515,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.87,
+   4.37,
+   7.24
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.35,
+   1.53,
+   1.78
+  ],
+  "reconstructed": false,
+  "note": "Width, path and mitred corners measured from the source strip; solid section, crown height 1 mm from source sections."
+ },
+ {
+  "part": "windscreen_trim_pillar_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 13.515,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.86,
+   4.5,
+   7.65
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.35,
+   1.51,
+   1.76
+  ],
+  "reconstructed": false,
+  "note": "Width, path and mitred corners measured from the source strip; solid section, crown height 1 mm from source sections."
+ },
+ {
+  "part": "windscreen_seal",
+  "valid": true,
+  "solids": 1,
+  "faces": 112,
+  "cm3": 1485.483,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   3.37,
+   14.62,
+   17.55
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.63,
+   3.39,
+   5.15
+  ],
+  "reconstructed": false,
+  "note": "Outer lips and cabin-side outline measured; the grooves for glass and body flange are designed (not in source)."
+ },
+ {
+  "part": "windscreen_glass",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 4073.502,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   4.71,
+   7.16,
+   9.52
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   2.21,
+   2.9,
+   3.44
+  ],
+  "reconstructed": false,
+  "note": "Smooth surface fitted to the source glass, set 2.5 mm lower so the rubber lip laps over it; edge follows the measured seal; 4 mm is a guess."
+ },
+ {
+  "part": "door_window_trim_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 17.631,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.51,
+   1.72,
+   3.03
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.15,
+   0.65,
+   3.58
+  ],
+  "reconstructed": false,
+  "note": "Rows measured: paint edge, outer corner, free lip. 1.2 mm metal is a guess."
+ },
+ {
+  "part": "window_drip_trim_pillar_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 5.257,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.57,
+   1.66,
+   2.05
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.23,
+   0.71,
+   4.57
+  ],
+  "reconstructed": false,
+  "note": "Rows measured; 1.2 mm metal is a guess."
+ },
+ {
+  "part": "window_drip_trim_roof_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 8.544,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.58,
+   1.8,
+   2.12
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.17,
+   0.83,
+   2.03
+  ],
+  "reconstructed": false,
+  "note": "Rows measured; 1.2 mm metal is a guess."
+ },
+ {
+  "part": "window_channel_pillar_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 17,
+  "cm3": 180.14,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.96,
+   13.17,
+   16.48
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.94,
+   9.98,
+   14.72
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side outline, nose and centre groove measured from the source door seal; the glass slot (0.3 mm clearance each face) and the lip over the glass are designed."
+ },
+ {
+  "part": "window_channel_roof_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 20,
+  "cm3": 234.611,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.04,
+   10.82,
+   17.03
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.88,
+   6.35,
+   8.57
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side outline, nose and centre groove measured from the source door seal; the glass slot (0.3 mm clearance each face) and the lip over the glass are designed."
+ },
+ {
+  "part": "window_seal_outer_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 41.029,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Not in source: lip between door trim and glass along waist and rear edge."
+ },
+ {
+  "part": "window_seal_waist_inner_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 50.002,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.35,
+   11.6,
+   11.87
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   2.62,
+   13.11,
+   16.71
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side section and path measured; the face against the glass is designed."
+ },
+ {
+  "part": "window_channel_rear_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 9,
+  "cm3": 41.942,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   6.59,
+   14.68,
+   15.97
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.9,
+   6.26,
+   6.66
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side section and path measured; the web behind the glass edge, which makes it a U with the outer lip, is designed."
+ },
+ {
+  "part": "side_glass_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 9,
+  "cm3": 969.721,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.32,
+   66.98,
+   77.47
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.65,
+   2.49,
+   3.46
+  ],
+  "reconstructed": false,
+  "note": "Smooth surface fitted to the source glass, set 2 mm inward for the outer rubber lip; runs 1 mm past the drip trim edge, 8 mm behind the door trim, 60 mm below the waist; 4 mm is a guess."
+ },
+ {
+  "part": "door_louvre_1_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 5.568,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.73,
+   3.21
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.28,
+   0.76
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_2_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 4.477,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.82,
+   2.25
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.27,
+   0.75
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_3_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 3.622,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.51,
+   0.82
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.2,
+   0.55
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_4_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 2.886,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.01,
+   0.64,
+   1.05
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.01,
+   0.86,
+   3.02
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_5_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 2.214,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.69,
+   1.23
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   1.08,
+   2.88
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_6_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 1.517,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.71,
+   1.27
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.71,
+   2.1
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_handle_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 81,
+  "cm3": 7.562,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.03,
+   5.29,
+   7.14
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.03,
+   2.67,
+   3.67
+  ],
+  "reconstructed": false,
+  "note": "Lever outline, slope and thickness measured; end feet squared up from two 12-vertex blocks."
+ },
+ {
+  "part": "door_lock_button_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 37,
+  "cm3": 5.878,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.3,
+   7.34,
+   9.12
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.05,
+   0.59,
+   0.8
+  ],
+  "reconstructed": false,
+  "note": "Plate and button size, tilt and keyhole diameter measured."
+ },
+ {
+  "part": "door_lock_barrel_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 0.129,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Diameter measured; the key slot is a guess."
+ },
+ {
+  "part": "door_window_trim_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 27,
+  "cm3": 17.631,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.5,
+   1.71,
+   3.05
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.16,
+   0.63,
+   1.43
+  ],
+  "reconstructed": false,
+  "note": "Rows measured: paint edge, outer corner, free lip. 1.2 mm metal is a guess."
+ },
+ {
+  "part": "window_drip_trim_pillar_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 5.257,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.57,
+   1.67,
+   2.08
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.24,
+   0.75,
+   4.57
+  ],
+  "reconstructed": false,
+  "note": "Rows measured; 1.2 mm metal is a guess."
+ },
+ {
+  "part": "window_drip_trim_roof_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 12,
+  "cm3": 8.544,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.56,
+   1.79,
+   2.14
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.16,
+   0.78,
+   2.05
+  ],
+  "reconstructed": false,
+  "note": "Rows measured; 1.2 mm metal is a guess."
+ },
+ {
+  "part": "window_channel_pillar_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 17,
+  "cm3": 180.14,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.95,
+   12.94,
+   15.6
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.9,
+   9.66,
+   14.47
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side outline, nose and centre groove measured from the source door seal; the glass slot (0.3 mm clearance each face) and the lip over the glass are designed."
+ },
+ {
+  "part": "window_channel_roof_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 20,
+  "cm3": 234.611,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.02,
+   10.67,
+   17.18
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.9,
+   6.13,
+   8.1
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side outline, nose and centre groove measured from the source door seal; the glass slot (0.3 mm clearance each face) and the lip over the glass are designed."
+ },
+ {
+  "part": "window_seal_outer_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 14,
+  "cm3": 41.029,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Not in source: lip between door trim and glass along waist and rear edge."
+ },
+ {
+  "part": "window_seal_waist_inner_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 7,
+  "cm3": 50.002,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.34,
+   11.5,
+   11.86
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   2.68,
+   13.12,
+   16.67
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side section and path measured; the face against the glass is designed."
+ },
+ {
+  "part": "window_channel_rear_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 9,
+  "cm3": 41.942,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   6.64,
+   14.72,
+   16.4
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.89,
+   6.28,
+   6.76
+  ],
+  "reconstructed": false,
+  "note": "Cabin-side section and path measured; the web behind the glass edge, which makes it a U with the outer lip, is designed."
+ },
+ {
+  "part": "side_glass_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 9,
+  "cm3": 969.721,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   5.29,
+   67.62,
+   77.13
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.67,
+   2.63,
+   3.18
+  ],
+  "reconstructed": false,
+  "note": "Smooth surface fitted to the source glass, set 2 mm inward for the outer rubber lip; runs 1 mm past the drip trim edge, 8 mm behind the door trim, 60 mm below the waist; 4 mm is a guess."
+ },
+ {
+  "part": "door_louvre_1_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 5.568,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.73,
+   3.21
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.26,
+   0.68
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_2_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 4.477,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.76,
+   2.25
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.24,
+   0.69
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_3_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 3.622,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.53,
+   0.82
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.19,
+   0.54
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_4_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 2.886,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.01,
+   0.64,
+   1.1
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.01,
+   1.0,
+   2.78
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_5_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 2.214,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.71,
+   1.19
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   1.46,
+   2.9
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_louvre_6_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 13,
+  "cm3": 1.517,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.0,
+   0.72,
+   1.19
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.0,
+   0.99,
+   1.94
+  ],
+  "reconstructed": false,
+  "note": "Plan outline and 1.5 mm thickness measured."
+ },
+ {
+  "part": "door_handle_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 81,
+  "cm3": 7.561,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.03,
+   5.57,
+   7.23
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.03,
+   2.55,
+   3.73
+  ],
+  "reconstructed": false,
+  "note": "Lever outline, slope and thickness measured; end feet squared up from two 12-vertex blocks."
+ },
+ {
+  "part": "door_lock_button_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 37,
+  "cm3": 5.878,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.3,
+   6.93,
+   9.26
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.05,
+   0.61,
+   0.81
+  ],
+  "reconstructed": false,
+  "note": "Plate and button size, tilt and keyhole diameter measured."
+ },
+ {
+  "part": "door_lock_barrel_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 8,
+  "cm3": 0.129,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "Diameter measured; the key slot is a guess."
+ },
+ {
+  "part": "wiper_grommet_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 3.32,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.87,
+   8.48,
+   9.89
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.93,
+   5.31,
+   5.8
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: cone, collar and tilt."
+ },
+ {
+  "part": "wiper_arm_head_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 16,
+  "cm3": 11.882,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.44,
+   5.03,
+   6.16
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.39,
+   3.36,
+   5.79
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: head, spindle axis and diameter."
+ },
+ {
+  "part": "wiper_arm_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 38,
+  "cm3": 29.921,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.51,
+   8.04,
+   9.34
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.53,
+   8.09,
+   8.86
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: pressed channel, rod and hook; about 1 mm wall is a guess. Tilted down with the blade."
+ },
+ {
+  "part": "wiper_blade_frame_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 98,
+  "cm3": 26.115,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   2.46,
+   9.68,
+   9.76
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   2.41,
+   9.61,
+   10.24
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: bridge with eight slots, two levers, two links. Lowered up to 9 mm so the blade touches the glass (the source blade hovers)."
+ },
+ {
+  "part": "wiper_blade_rubber_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 18,
+  "cm3": 16.053,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   4.63,
+   11.12,
+   11.56
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   4.08,
+   9.51,
+   9.65
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: path, width and height; the neck and wiping edge are designed, the edge touches our glass."
+ },
+ {
+  "part": "wiper_grommet_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 3.594,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.93,
+   8.6,
+   9.88
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.93,
+   5.36,
+   5.68
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: cone, collar and tilt."
+ },
+ {
+  "part": "wiper_arm_head_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 16,
+  "cm3": 11.877,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.44,
+   5.06,
+   5.81
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.39,
+   3.33,
+   5.79
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: head, spindle axis and diameter."
+ },
+ {
+  "part": "wiper_arm_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 38,
+  "cm3": 29.804,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.74,
+   5.2,
+   8.25
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.55,
+   6.96,
+   8.84
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: pressed channel, rod and hook; about 1 mm wall is a guess. Tilted down with the blade."
+ },
+ {
+  "part": "wiper_blade_frame_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 98,
+  "cm3": 25.655,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.12,
+   8.07,
+   8.67
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.01,
+   7.74,
+   9.07
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: bridge with eight slots, two levers, two links. Lowered up to 9 mm so the blade touches the glass (the source blade hovers)."
+ },
+ {
+  "part": "wiper_blade_rubber_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 18,
+  "cm3": 15.315,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.79,
+   9.26,
+   9.99
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.5,
+   8.95,
+   9.26
+  ],
+  "reconstructed": false,
+  "note": "Measured from the source part by slicing: path, width and height; the neck and wiping edge are designed, the edge touches our glass."
+ },
+ {
+  "part": "washer_jet_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 1.376,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.32,
+   5.43,
+   6.26
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.16,
+   0.71,
+   0.74
+  ],
+  "reconstructed": false,
+  "note": "Radii, heights and tilt measured (these were taken for wiper spindles before)."
+ },
+ {
+  "part": "washer_jet_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 1.376,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.32,
+   5.32,
+   6.25
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.16,
+   0.71,
+   0.74
+  ],
+  "reconstructed": false,
+  "note": "Radii, heights and tilt measured (these were taken for wiper spindles before)."
+ }
+]

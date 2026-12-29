@@ -48,6 +48,7 @@ All files share the same coordinates, so they line up with each other.
 | [`panels_quads/`](lamborghini-miura-p400/panels_quads/) | the same panels as **all-quad meshes**, symmetric left/right: one OBJ per panel plus a coloured `.blend` with all of them |
 | `miura_p400_front_clam_feature_curves.step` | character lines of the front clam as B-spline curves |
 | [experiment 06 `output/`](../experiments/06-lamborghini-miura-p400-full-body/output/) | **CAD versions of all 8 panels**: SubD cages for SolidCraft/Blender Forms (`.blend` + `.json`), NURBS sheets (STEP), closed 3 mm SubD cages and 3 mm CAD solids (STEP), and an assembly `.blend` with every cage in place. The 3 mm print STLs and the two clams' CAD solids are release downloads |
+| [experiment 07 `output/`](../experiments/07-lamborghini-miura-p400-full-car/output/) | ⭐ **the full car**: all 8 panels cut from one smooth skin (NURBS sheets, STEP, and an editable `.blend`), and the interior as 177 SubD cages. The 3 mm print STLs, the lights/vents/windows STEPs, the interior STEPs and the full-car `.blend` are release downloads. Smoother than 06, but up to a few mm further from the game mesh |
 
 Panels: front clam (bonnet + front wings), cabin (roof, pillars, window frames), rear clam (engine cover + rear wings), tail panel,
 left and right doors, sill covers.
@@ -58,7 +59,16 @@ windscreen cowl stubs are missing; the front vent rims and badge are softened in
 
 ## Big files (not in git)
 
-The 3 mm printable solids are too large for the repository (40–155 MB each). They are published as **release downloads** instead:
+The 3 mm printable solids are too large for the repository (40–155 MB each). They are published as **release downloads** instead.
+
+Experiment 07, the full Miura (all files share the same coordinates):
+- `miura_p400_exp07_print_stl.zip`: ⭐ 3 mm print solids of every outer panel (11 STL files; clams and cabin in halves)
+- `miura_p400_exp07_full_car_blend.zip`: the whole car with materials, for Blender
+- `miura_p400_exp07_exterior_details.zip`: lights, vents, windows and trim as STEP, and a `.blend`
+- `miura_p400_exp07_interior_step.zip`: the interior as one STEP assembly, 177 parts
+- `miura_p400_exp07_interior_parts.zip`: every interior part on its own (cage, surface, solid, picture)
+
+Earlier experiments:
 - `Miura_P400_body_panels_3mm_solids.blend`: all panels as closed 3 mm solids (front clam in 4 print sections, cabin in 2 halves)
 - `GT3_hood_v5_3mm_print.stl`: closed 3 mm print solid of the v5 hood (37 MB)
 - `GT3_hood_v4_3mm_print.stl`: closed 3 mm print solid of the v4 hood (37 MB)

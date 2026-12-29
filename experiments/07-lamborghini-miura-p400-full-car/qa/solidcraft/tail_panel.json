@@ -1,0 +1,143 @@
+[
+  {
+    "analysis": "continuity",
+    "bodies": [
+      {
+        "body": "tail_panel",
+        "edges": [
+          {
+            "curvature_change_jump_per_mm2": {
+              "at": [
+                -511.0482681761,
+                2068.523518797,
+                518.4418942941
+              ],
+              "edge_fraction": 1.0,
+              "value": 0.00009442766960961638
+            },
+            "curvature_change_rate_jump_per_mm3": {
+              "at": [
+                424.99122600827826,
+                2070.532069214906,
+                527.9337233909324
+              ],
+              "edge_fraction": 0.125,
+              "value": 0.00001118053554916181
+            },
+            "curvature_jump_per_mm": {
+              "at": [
+                -424.99122600819805,
+                2070.5320692149066,
+                527.9337233909324
+              ],
+              "edge_fraction": 0.875,
+              "value": 0.0019324829610519534
+            },
+            "edge": 2,
+            "gap_mm": {
+              "at": [
+                139.06786953357562,
+                2077.0857587259766,
+                533.3308285560311
+              ],
+              "edge_fraction": 0.375,
+              "value": 4.721768995590352e-13
+            },
+            "length_mm": 1023.5069046134473,
+            "normal_angle_deg": {
+              "at": [
+                -511.0482681761,
+                2068.523518797,
+                518.4418942941
+              ],
+              "edge_fraction": 1.0,
+              "value": 49.88929613768102
+            },
+            "order": "g0",
+            "samples": 9,
+            "verdict": "sharp"
+          },
+          {
+            "curvature_change_jump_per_mm2": {
+              "at": [
+                -513.99081393,
+                2169.16709031,
+                554.17761654
+              ],
+              "edge_fraction": 0.0,
+              "value": 0.00012378361264239138
+            },
+            "curvature_change_rate_jump_per_mm3": {
+              "at": [
+                513.99081393,
+                2169.16709031,
+                554.17761654
+              ],
+              "edge_fraction": 1.0,
+              "value": 9.196400631468265e-7
+            },
+            "curvature_jump_per_mm": {
+              "at": [
+                513.99081393,
+                2169.16709031,
+                554.17761654
+              ],
+              "edge_fraction": 1.0,
+              "value": 0.0002053926087349896
+            },
+            "edge": 5,
+            "gap_mm": {
+              "at": [
+                269.0776408829579,
+                2183.900835598302,
+                564.8824975383145
+              ],
+              "edge_fraction": 0.75,
+              "value": 4.547473508864641e-13
+            },
+            "length_mm": 1029.6405897127302,
+            "normal_angle_deg": {
+              "at": [
+                269.0776408829579,
+                2183.900835598302,
+                564.8824975383145
+              ],
+              "edge_fraction": 0.75,
+              "value": 136.03586779609896
+            },
+            "order": "g0",
+            "samples": 9,
+            "verdict": "sharp"
+          }
+        ],
+        "skipped": 8,
+        "unmeasured": 0
+      }
+    ],
+    "samples": 9,
+    "summary": {
+      "curvature_jump": 0,
+      "edges": 2,
+      "gap": 0,
+      "orders": {
+        "g0": 2,
+        "g1": 0,
+        "g2": 0,
+        "g3": 0,
+        "g4": 0
+      },
+      "sharp": 2,
+      "skipped": 8,
+      "smooth": 0,
+      "unmeasured": 0,
+      "worst": "sharp"
+    },
+    "tolerances": {
+      "angle_deg": 1.0,
+      "curvature_change_per_mm2": 0.001,
+      "curvature_change_rate_per_mm3": 0.0001,
+      "curvature_per_mm": 0.01,
+      "gap_mm": 0.001
+    }
+  }
+]

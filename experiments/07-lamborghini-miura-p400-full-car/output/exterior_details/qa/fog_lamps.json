@@ -1,0 +1,402 @@
+[
+ {
+  "part": "fog_lamp_housing_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 52,
+  "cm3": 36.314,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.75,
+   2.45,
+   3.3
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.25,
+   1.45,
+   7.98
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "fog_lamp_bezel_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 18,
+  "cm3": 2.82,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.6,
+   1.7,
+   1.85
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.15,
+   0.76,
+   1.29
+  ],
+  "reconstructed": false,
+  "note": "measured outline and window"
+ },
+ {
+  "part": "fog_lamp_reflector_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 17,
+  "cm3": 15.681,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.87,
+   9.44,
+   12.58
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.39,
+   1.65,
+   6.55
+  ],
+  "reconstructed": false,
+  "note": "measured; fair bowl between flat walls"
+ },
+ {
+  "part": "fog_lamp_lens_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 75,
+  "cm3": 33.398,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   7.43,
+   31.65,
+   32.9
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.45,
+   1.26,
+   1.46
+  ],
+  "reconstructed": false,
+  "note": "measured cap; ridged area where the source paints it, ridge pitch and depth guessed"
+ },
+ {
+  "part": "fog_lamp_bulb_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 2,
+  "cm3": 3.141,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.26,
+   2.3,
+   3.86
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.25,
+   0.76,
+   0.79
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "fog_lamp_socket_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 2.56,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "guessed: holds the bulb"
+ },
+ {
+  "part": "fog_lamp_clip_inner_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 16,
+  "cm3": 1.368,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.27,
+   4.52,
+   5.0
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.57,
+   4.71,
+   4.96
+  ],
+  "reconstructed": false,
+  "note": "measured, moved about 1 mm outwards to clear the housing"
+ },
+ {
+  "part": "fog_lamp_clip_outer_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 16,
+  "cm3": 1.368,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.36,
+   4.69,
+   4.94
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.58,
+   4.46,
+   4.84
+  ],
+  "reconstructed": false,
+  "note": "measured, moved about 1 mm outwards to clear the housing"
+ },
+ {
+  "part": "fog_lamp_stud_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 17,
+  "cm3": 4.24,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.06,
+   8.67,
+   10.08
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.45,
+   1.69,
+   2.26
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "fog_lamp_screw_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.269,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.51,
+   7.13,
+   7.63
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.39,
+   4.93,
+   5.35
+  ],
+  "reconstructed": false,
+  "note": "measured, lowered about 3 mm and smaller so it clears the housing"
+ },
+ {
+  "part": "fog_lamp_housing_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 52,
+  "cm3": 36.314,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.77,
+   2.42,
+   3.3
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.25,
+   1.68,
+   8.27
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "fog_lamp_bezel_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 18,
+  "cm3": 2.82,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.62,
+   1.68,
+   1.83
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.15,
+   0.79,
+   1.31
+  ],
+  "reconstructed": false,
+  "note": "measured outline and window"
+ },
+ {
+  "part": "fog_lamp_reflector_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 17,
+  "cm3": 15.681,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.85,
+   9.16,
+   12.54
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.41,
+   1.9,
+   7.0
+  ],
+  "reconstructed": false,
+  "note": "measured; fair bowl between flat walls"
+ },
+ {
+  "part": "fog_lamp_lens_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 75,
+  "cm3": 33.398,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   7.51,
+   31.55,
+   33.07
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.46,
+   1.28,
+   1.59
+  ],
+  "reconstructed": false,
+  "note": "measured cap; ridged area where the source paints it, ridge pitch and depth guessed"
+ },
+ {
+  "part": "fog_lamp_bulb_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 2,
+  "cm3": 3.141,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   0.27,
+   2.2,
+   4.04
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.25,
+   0.75,
+   0.78
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "fog_lamp_socket_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 5,
+  "cm3": 2.56,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "reconstructed": true,
+  "note": "guessed: holds the bulb"
+ },
+ {
+  "part": "fog_lamp_clip_inner_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 16,
+  "cm3": 1.368,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.28,
+   4.55,
+   5.02
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.56,
+   4.6,
+   4.94
+  ],
+  "reconstructed": false,
+  "note": "measured, moved about 1 mm outwards to clear the housing"
+ },
+ {
+  "part": "fog_lamp_clip_outer_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 16,
+  "cm3": 1.368,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.38,
+   4.62,
+   4.91
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.52,
+   4.55,
+   4.86
+  ],
+  "reconstructed": false,
+  "note": "measured, moved about 1 mm outwards to clear the housing"
+ },
+ {
+  "part": "fog_lamp_stud_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 17,
+  "cm3": 4.24,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.06,
+   8.82,
+   10.13
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   0.46,
+   1.6,
+   2.38
+  ],
+  "reconstructed": false,
+  "note": "measured"
+ },
+ {
+  "part": "fog_lamp_screw_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 11,
+  "cm3": 0.269,
+  "bop_faults": 0,
+  "open_edges": 0,
+  "cad_to_mesh_p50_p99_max": [
+   1.53,
+   7.12,
+   7.57
+  ],
+  "mesh_to_cad_p50_p99_max": [
+   1.42,
+   5.01,
+   5.52
+  ],
+  "reconstructed": false,
+  "note": "measured, lowered about 3 mm and smaller so it clears the housing"
+ }
+]

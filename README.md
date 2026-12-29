@@ -10,9 +10,11 @@ didn't.
 If you just want usable files, go to **[`assets/`](assets/)**. The parts there are already extracted, cleaned and scaled to the real
 car, ready to download.
 
-| Miura P400, whole body as SubD cages and NURBS (experiment 06) | GT3 hood as a clean 164-patch grid (experiment 05) |
+**Starting on a new car, or an agent picking this up?** Go to [`AGENTS.md`](AGENTS.md), then the [`full-car-rebuild`](skills/full-car-rebuild/SKILL.md) skill: the whole job in stages, with a check after each.
+
+| Miura P400, the full car: outer body cut from one smooth skin, interior, lights and trim (experiment 07) | GT3 hood as a clean 164-patch grid (experiment 05) |
 |---|---|
-| ![](experiments/06-lamborghini-miura-p400-full-body/images/01_assembled_hero.png) | ![](experiments/05-porsche-911-gt3-hood-clean-grid/images/01_cage_and_nurbs.png) |
+| ![](experiments/07-lamborghini-miura-p400-full-car/images/2_character_lines/paint_01_front_three_quarter.jpg) | ![](experiments/05-porsche-911-gt3-hood-clean-grid/images/01_cage_and_nurbs.png) |
 
 ## Experiments
 
@@ -24,6 +26,7 @@ car, ready to download.
 | 04 | [Porsche 911 GT3 hood: designer cage, 126 patches](experiments/04-porsche-911-gt3-hood-designer-cage/) | A low-count quad grid drawn along the design lines, fitted to the mesh as a SubD; then the *cage* is thickened into a closed SubD solid | 🟡 **Worked, superseded by 05.** 126 NURBS patches, p99 1.2 mm; first usable 3 mm CAD solid; but 8 poles on creases (a pinched vent corner) and wrongly assigned wall creases |
 | 05 | [Porsche 911 GT3 hood: clean grid, flip-flop step](experiments/05-porsche-911-gt3-hood-clean-grid/) | A plain quad grid with no poles; vents cut out of the grid; the step that reverses direction along the hood modelled as one line pair; every crease target checked by height | 🟢 **Cleanest so far.** 164 patches, 0 poles, smooth vent corners, p99 0.81 mm; 3 mm CAD solid with 0 self-intersections. The README lists what went wrong in 04 |
 | 06 | [Lamborghini Miura P400: the whole body with the 05 method](experiments/06-lamborghini-miura-p400-full-body/) | All 8 outer panels: rolled edges peeled, each grid laid out on a flat (LSCM) map of the panel, fitted as SubD, then NURBS, 3 mm CAD solids and 3 mm print solids; checked against the blueprint and published dimensions | 🟢 **Whole car, working.** 1,418 patches; every sheet valid; small panels p99 ~1 mm, rear clam 1.7, front clam 3.0 (facet sag); length within 2 mm. 🟡 CAD solids flag 9–254 self-intersecting faces each; print STLs are watertight and nearly free of them |
+| 07 | [Lamborghini Miura P400: one continuous skin, and the full car](experiments/07-lamborghini-miura-p400-full-car/) | One SubD cage for the whole outer skin, fitted to the mesh's vertices for smooth curvature, written as large exact B-spline faces and *then* cut into panels; plus 177 interior parts and 188 lights, vents, windows and trim parts | 🟢 **Smoothest so far.** Body lines and zebra run across the gaps: 0.06–0.24° between panels (was 1.3–2.1°), curvature variation −37 %, 307 faces instead of 1,418. 🟡 Fits the mesh less closely (p99 2.1–5.7 mm); some bonnet lines got bumpier; the bonnet crease is half as sharp as in the mesh; no 3 mm CAD solids, print STLs only |
 
 ## What we know so far
 
@@ -52,10 +55,20 @@ car, ready to download.
   measured feature lines. Take outline corners from the outline's turning angle, never by eye (06).
 - **Check the fitted surface for self-intersections, not only its distance to the mesh.** Thin rings round narrow openings folded over
   themselves while fitting within a few mm (06).
+- **Surface the whole outer skin once, then cut the panels.** Panels fitted one by one can't agree at a gap: body lines stop and restart, and highlights jump.
+  Two panels cut from one skin match by construction (07).
+- **Smoothness and closeness to the mesh pull against each other.** Fitting only the mesh's vertices and punishing the *change* of curvature took out most of the zebra
+  wobble, and cost 1–3 mm of fit. Judge a surface by zebra and curvature as well as by deviation (07).
+- **A regular SubD area is already one B-spline.** Write the cage out as the control net instead of one interpolated patch per quad: exact, fewer faces, much smaller files (07).
+- **Count the open edges after sewing, and look where they are.** A valid sheet can still have a hairline crack, and a slit that opens at
+  the outline does not even show up as an extra loop: also look for open edges that run side by side (07).
+- **A character line is only as sharp as its rows.** A line without rows of its own in the cage goes soft, and neither deviation nor zebra says so clearly. Measure the fold angle along each line against the mesh (07).
+- **Making a print solid is the strictest test of a sheet.** Slits and folds that two CAD programs accepted showed up as an open or far too deep solid (07).
 - **Always check with the target tool's own reader or checker**, and look at the result close up, before calling anything done. Our own
   numbers have fooled us before (01).
 
-Open problems: drawing the grid automatically (it is still laid out per part, even for the whole car in 06), ending doubled lines cleanly
+Open problems: drawing the grid automatically (it is still laid out by hand, also for the skin in 07), a smooth skin that also keeps crisp folds within 1–2 mm (07), 3 mm CAD solids
+from trimmed panels (07), ending doubled lines cleanly
 where they're no longer needed, CAD solids without self-intersections where features are only a few mm across (06), a pole-free layout
 around round openings in curved surface (06), and splitting large panels into printable pieces with alignment keys.
 
@@ -64,6 +77,7 @@ around round openings in curved surface (06), and splitting large panels into pr
 ```
 mesh2cad/
 ├── README.md            this page: the index
+├── AGENTS.md            where an agent starts, and the rules of this repository (CLAUDE.md points to it)
 ├── assets/              ready-to-use parts: extracted, cleaned, real scale, mm (see assets/README.md)
 │   ├── porsche-911-gt3/hood/
 │   └── lamborghini-miura-p400/
@@ -73,8 +87,10 @@ mesh2cad/
 │   ├── 03-porsche-911-gt3-hood-subd-to-nurbs/
 │   ├── 04-porsche-911-gt3-hood-designer-cage/
 │   ├── 05-porsche-911-gt3-hood-clean-grid/
-│   └── 06-lamborghini-miura-p400-full-body/
+│   ├── 06-lamborghini-miura-p400-full-body/
+│   └── 07-lamborghini-miura-p400-full-car/
 ├── skills/              agent skills (for Claude) distilled from the experiments
+│   ├── full-car-rebuild/         a whole car from model file to release: stages, checks, script map
 │   ├── mesh-to-subd-nurbs/       mesh → quad cage → SubD → NURBS / STEP solid, SolidCraft-ready
 │   └── print-ready-thickening/   open surface → 3D-printable solid (SDF), cleanup, splitting, checks
 ├── LICENSE              GPL-3.0-or-later
@@ -86,7 +102,15 @@ inputs and outputs. Large outputs (3 mm solids, 40–155 MB) are published as re
 
 ## Agent skills
 
-[`skills/`](skills/) holds what we learned as skills for Claude (a `SKILL.md` with the workflow and rules, plus tested scripts). To use one,
+[`skills/`](skills/) holds what we learned as skills for Claude (a `SKILL.md` with the workflow and rules, plus scripts):
+
+| Skill | Use it for |
+|---|---|
+| [`full-car-rebuild`](skills/full-car-rebuild/SKILL.md) | a new car, start to finish. Uses the other two |
+| [`mesh-to-subd-nurbs`](skills/mesh-to-subd-nurbs/SKILL.md) | one surface or part: mesh, quad cage, SubD, NURBS, and the checks |
+| [`print-ready-thickening`](skills/print-ready-thickening/SKILL.md) | an open surface to a printable solid |
+
+An agent that works in a clone of this repository can use them where they are. The skills link to each other, so install all three. To use one in Claude,
 zip its folder (or download the `.skill` file from the release) and add it as a skill in Claude, or copy the folder into your
 agent's skills directory.
 
@@ -97,6 +121,7 @@ agent's skills directory.
    and how to run it. Put the scripts that produced the outputs in `scripts/`.
 3. If it produced a part others can use, add it to `assets/` and link back to the experiment.
 4. Add a row to the table above.
+5. Put new lessons and general tools into the skills. The full checklist is in [`handoff.md`](skills/full-car-rebuild/references/handoff.md).
 
 ## Tools we use
 

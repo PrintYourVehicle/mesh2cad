@@ -26,6 +26,11 @@ make thickening and later CAD work fail.
 3. **Feature curves** come first, because the cage lines and the crease targets come from them:
    `scripts/feature_curves.py skin.obj name [mirror_x]`. On coarse meshes, set `SKIP_SOFT=1`, because soft lines there are facet noise.
 
+4. **Several panels that share a surface (a whole car body)? Surface the skin once and cut the panels out of it.** Fitting panels one by one makes body lines and highlights
+   break at every gap. See [references/one-skin.md](references/one-skin.md), and the [`full-car-rebuild`](../full-car-rebuild/SKILL.md) skill for the whole job.
+5. **Creases or no creases?** `fit_subd_cage.py` keeps crisp steps and stays closest to the mesh: right for a hood with scoops and ribs. `fair_fit.py` gives calmer highlights and rounds folds a
+   little: right for a painted skin that is judged by its reflections. On the GT3 hood, which is full of steps, the smooth fit is clearly worse (p99 2.2 against 0.81 mm).
+
 ## Workflow
 
 1. **Clean the mesh into a single visible skin.** Remove fake edge thickness (turned-down strips), inner sheets and badges/emblems
@@ -96,6 +101,13 @@ make thickening and later CAD work fail.
 - **Game meshes are faceted.** On big panels, area deviation includes the chord sag of 100–300 mm facets (2–3 mm). Show it with a section
   before creasing a kink: most kinks are facets, not design lines.
 
+- **A character line needs its own rows.** With one row on the line and a close one on each side it keeps its angle; without them it goes soft however well the surface fits. On the Miura the
+  bonnet crease had no rows and came out at 7° where the mesh has 14°. Measure it with `line_sharpness.py`.
+- **Tell the fair fit which rows carry lines** (`--keep`). Without it, the same Miura skin was refitted with p99 7.0 instead of 2.7 mm.
+- **Two edges that meet must have the same shape, corner for corner.** Where one has a corner and the other runs through smoothly, sewing leaves a slit, and both CAD programs call the sheet valid.
+  `open_edges.py` finds it.
+- **Normals for a zebra must come from the CAD surface.** Averaged triangle normals made the same panels look several times bumpier than they are.
+
 ## SolidCraft specifics
 
 See [references/solidcraft.md](references/solidcraft.md). In short:
@@ -147,6 +159,15 @@ Softening the inner copy's creases did not help on the hood: at the rib it thinn
 | `cage_quality.py` | poles (and poles on creases), irregular boundary points, corner angles, worst quads |
 | `fit_subd_cage.py` | fit a cage to a mesh (tags, pins, symmetry, layout hold) |
 | `cage_to_nurbs_step.py` | cage → sewn NURBS sheet, or a solid with `--solid` (STEP + BREP) |
+| `exact_export.py` | cage → STEP with the refined cage as the exact control net; keeps semi-sharp creases smooth (`cage_to_nurbs_step.py` turns them into kinks) |
+| `large_faces.py` | cage → a few large exact B-spline faces (single patches only beside irregular points and creases). Use this for the final STEP |
+| `fair_fit.py` | fit a cage for smoothness: mesh vertices only, robust weights, least change of curvature; zones, kept lines, mirror |
+| `line_sharpness.py` | fold angle along character lines, game mesh against one or more surfaces; table and chart |
+| `highlights.py` | bumps and variation of curvature per metre along test lines, several surfaces side by side |
+| `open_edges.py` | loops of open edges and **slits** in a STEP/BREP sheet; exit code 1 if there is a slit |
+| `solidcraft_check.py` | opens STEP files in SolidCraft's command-line program: faces left out, gaps, unwanted kinks |
+| `step_to_mesh.py` | STEP/BREP sheet → surface STL for `thicken.py`, welded by the CAD model's shared edges; one half with `--half-x` |
+| `cadio.py` | helper: read STEP/BREP/STL/OBJ/limit `.npz`, mesh with exact normals |
 | `back_skin.py` | SDF solid + its design surface → the back skin only (the target for `cage_thicken.py`) |
 | `cage_thicken.py` | open cage + back skin → closed cage (sharp rims) for a CAD solid |
 | `cage_to_blend.py` | cage → Blender/SolidCraft Forms `.blend` (needs `bpy`); semi-sharp creases as value = √(sharpness/10) |
@@ -159,7 +180,7 @@ Softening the inner copy's creases did not help on the hood: at the rib it thinn
 | `selfx_surf.py` | self-intersections of a fitted limit surface, clustered by place (needs `bpy`) |
 | `tools/blendcheck` | SolidCraft's `.blend` reader as a standalone checker (Rust) |
 
-Needs: Python 3.11+, `numpy scipy trimesh networkx matplotlib` (+ `libigl` and `shapely` for `layout.py`), `cadquery-ocp` (OCP) for STEP, Blender's `bpy` for `.blend`
+Needs: Python 3.11+, `numpy scipy trimesh networkx matplotlib` (+ `libigl` and `shapely` for `layout.py`), `cadquery-ocp` (OCP; tested with 8.0.1.2) for STEP, Blender's `bpy` for `.blend`
 and BVH checks, `cargo` for blendcheck.
 
 Cage JSON format: `{"P": [[x,y,z]...], "F": [[a,b,c,d]...], "crease": [[a,b]...], "corners": [v...], "crease_tag": [...],

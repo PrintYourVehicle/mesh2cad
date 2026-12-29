@@ -1,0 +1,482 @@
+[
+ {
+  "part": "roof_slot_cutter_01_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_02_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_03_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_04_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_05_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_06_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_07_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_08_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_09_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_10_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_11_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_12_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_13_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_14_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_15_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_16_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_17_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_18_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_19_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_20_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_21_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_22_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_23_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_24_left",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_01_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_02_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_03_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_04_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_05_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_06_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_07_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_08_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_09_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_10_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_11_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_12_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_13_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_14_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_15_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_16_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_17_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_18_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_19_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_20_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_21_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_22_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_23_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ },
+ {
+  "part": "roof_slot_cutter_24_right",
+  "valid": true,
+  "solids": 1,
+  "faces": 6,
+  "cm3": 9.394,
+  "open_edges": 0,
+  "reconstructed": false,
+  "note": "tool body: subtract from the roof panel"
+ }
+]
