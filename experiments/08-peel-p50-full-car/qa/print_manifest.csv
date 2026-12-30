@@ -1,0 +1,474 @@
+id,part,file,copies,size_x,size_y,size_z,volume_cm3,support_area_cm2,number_engraved,suggested_material,use
+U01,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U01.stl,1,165.3,189.2,173.5,219.3,55.4,yes,PETG or ASA,real build
+U02,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U02.stl,1,173.5,30.1,165.3,128.5,0.3,yes,PETG or ASA,real build
+U03,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U03.stl,1,173.5,31.3,165.3,130.9,1.4,yes,PETG or ASA,real build
+U04,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U04.stl,1,173.5,31.3,165.3,131.0,1.5,yes,PETG or ASA,real build
+U05,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U05.stl,1,173.5,30.1,165.3,128.5,0.3,yes,PETG or ASA,real build
+U06,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U06.stl,1,165.3,189.2,173.5,219.3,55.4,yes,PETG or ASA,real build
+U07,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U07.stl,1,31.1,166.8,189.2,141.4,0.2,yes,PETG or ASA,real build
+U08,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U08.stl,1,37.8,96.2,166.8,76.9,15.6,yes,PETG or ASA,real build
+U09,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U09.stl,1,35.7,160.1,189.2,133.2,0.2,yes,PETG or ASA,real build
+U10,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U10.stl,1,41.9,153.5,189.2,128.6,0.2,yes,PETG or ASA,real build
+U11,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U11.stl,1,43.2,146.8,189.2,123.8,0.2,yes,PETG or ASA,real build
+U12,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U12.stl,1,44.2,140.1,189.2,118.9,0.1,yes,PETG or ASA,real build
+U13,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U13.stl,1,84.5,172.2,133.4,118.6,36.2,yes,PETG or ASA,real build
+U14,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U14.stl,1,84.5,172.2,133.4,118.6,36.2,yes,PETG or ASA,real build
+U15,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U15.stl,1,29.4,67.5,135.6,47.1,9.3,yes,PETG or ASA,real build
+U16,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U16.stl,1,128.1,37.4,165.3,97.2,0.1,yes,PETG or ASA,real build
+U17,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U17.stl,1,128.1,37.4,165.3,97.2,0.1,yes,PETG or ASA,real build
+U18,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U18.stl,1,127.6,26.9,165.3,95.9,1.3,yes,PETG or ASA,real build
+U19,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U19.stl,1,127.6,26.9,165.3,95.9,1.3,yes,PETG or ASA,real build
+U20,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U20.stl,1,143.2,109.9,163.2,110.5,37.7,yes,PETG or ASA,real build
+U21,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U21.stl,1,130.1,164.6,165.3,154.8,0.2,yes,PETG or ASA,real build
+U22,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U22.stl,1,138.4,168.6,165.3,181.4,16.5,yes,PETG or ASA,real build
+U23,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U23.stl,1,138.4,168.6,165.3,181.4,16.6,yes,PETG or ASA,real build
+U24,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U24.stl,1,130.1,164.6,165.3,154.8,0.2,yes,PETG or ASA,real build
+U25,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U25.stl,1,143.1,109.9,163.2,110.4,37.5,yes,PETG or ASA,real build
+U26,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U26.stl,1,146.3,173.5,189.2,161.2,1.4,yes,PETG or ASA,real build
+U27,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U27.stl,1,155.9,173.5,124.1,93.8,38.9,yes,PETG or ASA,real build
+U28,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U28.stl,1,124.8,173.5,189.2,166.3,0.3,yes,PETG or ASA,real build
+U29,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U29.stl,1,118.3,187.9,189.2,167.0,0.3,yes,PETG or ASA,real build
+U30,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U30.stl,1,103.3,173.5,189.2,151.4,0.3,yes,PETG or ASA,real build
+U31,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U31.stl,1,86.0,173.5,189.2,144.2,0.2,yes,PETG or ASA,real build
+U32,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U32.stl,1,72.9,162.5,173.5,105.3,0.4,yes,PETG or ASA,real build
+U33,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U33.stl,1,72.9,162.5,173.5,105.3,0.3,yes,PETG or ASA,real build
+U34,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U34.stl,1,84.7,80.0,173.5,66.4,0.3,yes,PETG or ASA,real build
+U35,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U35.stl,1,173.5,94.3,165.3,121.3,3.2,yes,PETG or ASA,real build
+U36,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U36.stl,1,173.5,55.8,165.3,121.6,0.3,yes,PETG or ASA,real build
+U37,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U37.stl,1,173.5,55.8,165.3,120.7,0.2,yes,PETG or ASA,real build
+U38,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U38.stl,1,173.5,94.3,165.3,121.4,3.1,yes,PETG or ASA,real build
+U39,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U39.stl,1,67.7,90.8,165.3,68.1,0.1,yes,PETG or ASA,real build
+U40,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U40.stl,1,67.7,90.8,165.3,68.1,0.2,yes,PETG or ASA,real build
+U41,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U41.stl,1,77.8,90.8,165.3,80.9,0.2,yes,PETG or ASA,real build
+U42,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U42.stl,1,77.7,90.7,165.3,80.8,0.2,yes,PETG or ASA,real build
+U43,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U43.stl,1,186.1,119.9,173.5,71.2,0.5,yes,PETG or ASA,real build
+U44,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U44.stl,1,181.3,156.0,173.5,77.5,0.2,yes,PETG or ASA,real build
+U45,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U45.stl,1,45.7,189.2,173.5,14.5,0.4,yes,PETG or ASA,real build
+U46,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U46.stl,1,12.4,189.2,22.7,14.7,0.4,yes,PETG or ASA,real build
+U47,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U47.stl,1,28.6,189.2,173.5,63.4,0.7,yes,PETG or ASA,real build
+U48,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U48.stl,1,47.0,91.2,173.5,70.1,0.6,yes,PETG or ASA,real build
+U49,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U49.stl,1,178.7,126.1,173.5,170.7,1.0,yes,PETG or ASA,real build
+U50,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U50.stl,1,178.7,126.1,173.5,170.7,1.1,yes,PETG or ASA,real build
+U51,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U51.stl,1,173.5,25.2,165.3,103.4,0.3,yes,PETG or ASA,real build
+U52,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U52.stl,1,173.5,25.2,165.3,103.2,0.3,yes,PETG or ASA,real build
+U53,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U53.stl,1,50.4,142.5,173.5,39.9,0.1,yes,PETG or ASA,real build
+U54,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U54.stl,1,49.0,148.5,173.5,55.7,0.1,yes,PETG or ASA,real build
+U55,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U55.stl,1,45.4,104.7,173.5,77.7,0.4,yes,PETG or ASA,real build
+U56,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U56.stl,1,186.7,167.2,173.5,184.3,0.5,yes,PETG or ASA,real build
+U57,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U57.stl,1,185.0,109.0,173.5,148.4,0.6,yes,PETG or ASA,real build
+U58,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U58.stl,1,136.7,102.9,189.2,126.5,0.1,yes,PETG or ASA,real build
+U59,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U59.stl,1,129.2,95.7,139.7,59.6,30.6,yes,PETG or ASA,real build
+U60,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U60.stl,1,61.5,61.7,165.3,54.9,0.2,yes,PETG or ASA,real build
+U61,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U61.stl,1,61.8,61.6,165.3,54.9,0.2,yes,PETG or ASA,real build
+U62,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U62.stl,1,137.4,118.1,189.2,151.9,0.2,yes,PETG or ASA,real build
+U63,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U63.stl,1,137.9,129.2,95.7,67.2,42.2,yes,PETG or ASA,real build
+U64,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U64.stl,1,134.1,92.1,189.2,123.4,0.2,yes,PETG or ASA,real build
+U65,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U65.stl,1,135.5,110.6,189.2,151.1,0.3,yes,PETG or ASA,real build
+U66,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U66.stl,1,135.5,166.5,189.2,138.7,0.2,yes,PETG or ASA,real build
+U67,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U67.stl,1,135.5,166.5,189.2,175.5,8.6,yes,PETG or ASA,real build
+U68,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U68.stl,1,134.0,86.7,160.3,110.6,51.6,yes,PETG or ASA,real build
+U69,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U69.stl,1,165.4,87.5,165.3,125.7,0.3,yes,PETG or ASA,real build
+U70,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U70.stl,1,165.4,87.5,165.3,127.3,0.3,yes,PETG or ASA,real build
+U71,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U71.stl,1,134.0,86.7,160.3,110.7,51.6,yes,PETG or ASA,real build
+U72,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U72.stl,1,39.3,189.2,165.3,127.4,0.5,yes,PETG or ASA,real build
+U73,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U73.stl,1,39.3,189.2,165.3,127.3,0.5,yes,PETG or ASA,real build
+U74,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U74.stl,1,20.0,189.2,165.3,125.1,0.9,yes,PETG or ASA,real build
+U75,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U75.stl,1,20.0,189.2,165.3,125.1,0.9,yes,PETG or ASA,real build
+U76,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U76.stl,1,17.3,189.2,165.3,125.2,0.5,yes,PETG or ASA,real build
+U77,body_upper_moulding,1_parts_for_a_real_build/U_body_upper/U77.stl,1,17.3,189.2,165.3,125.2,0.5,yes,PETG or ASA,real build
+L01,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L01.stl,1,165.2,79.2,189.3,139.4,27.5,yes,PETG or ASA,real build
+L02,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L02.stl,1,66.4,189.3,165.2,167.5,12.3,yes,PETG or ASA,real build
+L03,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L03.stl,1,66.4,189.3,165.2,167.5,12.4,yes,PETG or ASA,real build
+L04,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L04.stl,1,165.2,92.9,189.3,144.9,34.3,yes,PETG or ASA,real build
+L05,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L05.stl,1,144.2,48.4,101.7,122.6,28.0,yes,PETG or ASA,real build
+L06,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L06.stl,1,165.2,70.0,189.3,183.1,36.9,yes,PETG or ASA,real build
+L07,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L07.stl,1,165.2,70.0,189.3,183.0,36.9,yes,PETG or ASA,real build
+L08,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L08.stl,1,165.2,89.8,189.3,168.4,1.0,yes,PETG or ASA,real build
+L09,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L09.stl,1,140.5,139.7,189.3,181.4,0.2,yes,PETG or ASA,real build
+L10,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L10.stl,1,138.6,27.7,105.5,57.5,4.7,yes,PETG or ASA,real build
+L11,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L11.stl,1,165.2,94.0,189.3,163.0,1.0,yes,PETG or ASA,real build
+L12,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L12.stl,1,124.1,139.8,189.3,166.7,0.2,yes,PETG or ASA,real build
+L13,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L13.stl,1,165.2,90.0,189.3,149.9,0.9,yes,PETG or ASA,real build
+L14,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L14.stl,1,108.1,134.9,189.3,148.0,0.2,yes,PETG or ASA,real build
+L15,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L15.stl,1,65.3,93.1,189.3,67.3,7.8,yes,PETG or ASA,real build
+L16,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L16.stl,1,88.0,93.2,189.3,83.6,7.1,yes,PETG or ASA,real build
+L17,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L17.stl,1,123.9,93.1,116.3,94.0,26.1,yes,PETG or ASA,real build
+L18,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L18.stl,1,165.2,189.2,111.8,177.2,127.6,yes,PETG or ASA,real build
+L19,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L19.stl,1,34.3,171.4,114.8,91.5,1.3,yes,PETG or ASA,real build
+L20,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L20.stl,1,111.8,28.7,165.2,88.3,0.2,yes,PETG or ASA,real build
+L21,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L21.stl,1,24.5,167.1,165.2,111.0,0.6,yes,PETG or ASA,real build
+L22,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L22.stl,1,111.8,28.7,165.2,90.6,0.2,yes,PETG or ASA,real build
+L23,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L23.stl,1,25.0,167.0,165.2,111.5,0.6,yes,PETG or ASA,real build
+L24,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L24.stl,1,165.2,189.2,111.8,177.1,127.7,yes,PETG or ASA,real build
+L25,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L25.stl,1,36.6,171.2,114.8,92.8,1.4,yes,PETG or ASA,real build
+L26,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L26.stl,1,124.3,189.3,163.9,189.9,78.7,yes,PETG or ASA,real build
+L27,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L27.stl,1,99.8,165.7,54.3,107.3,0.8,yes,PETG or ASA,real build
+L28,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L28.stl,1,99.8,165.7,54.3,107.3,0.8,yes,PETG or ASA,real build
+L29,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L29.stl,1,121.0,189.3,163.9,157.5,31.1,yes,PETG or ASA,real build
+L30,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L30.stl,1,130.9,189.3,156.5,200.5,32.7,yes,PETG or ASA,real build
+L31,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L31.stl,1,121.8,172.7,42.3,128.3,1.3,yes,PETG or ASA,real build
+L32,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L32.stl,1,165.2,72.0,189.3,114.7,23.0,yes,PETG or ASA,real build
+L33,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L33.stl,1,193.0,189.3,144.2,207.7,111.3,yes,PETG or ASA,real build
+L34,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L34.stl,1,121.8,153.9,42.3,99.1,1.3,yes,PETG or ASA,real build
+L35,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L35.stl,1,165.2,28.6,189.3,106.9,9.4,yes,PETG or ASA,real build
+L36,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L36.stl,1,11.3,189.3,165.2,123.5,1.0,yes,PETG or ASA,real build
+L37,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L37.stl,1,11.3,189.3,165.2,123.4,0.9,yes,PETG or ASA,real build
+L38,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L38.stl,1,43.9,144.3,189.3,124.0,0.2,yes,PETG or ASA,real build
+L39,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L39.stl,1,107.4,54.7,189.3,95.0,0.2,yes,PETG or ASA,real build
+L40,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L40.stl,1,34.5,189.3,165.2,128.6,1.2,yes,PETG or ASA,real build
+L41,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L41.stl,1,165.2,6.5,140.1,62.5,0.5,yes,PETG or ASA,real build
+L42,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L42.stl,1,165.2,6.6,139.2,61.8,0.6,yes,PETG or ASA,real build
+L43,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L43.stl,1,165.2,6.5,140.3,62.5,0.6,yes,PETG or ASA,real build
+L44,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L44.stl,1,165.2,6.6,139.3,61.8,0.6,yes,PETG or ASA,real build
+L45,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L45.stl,1,57.4,151.0,189.3,130.3,0.2,yes,PETG or ASA,real build
+L46,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L46.stl,1,40.9,189.3,165.2,128.4,1.1,yes,PETG or ASA,real build
+L47,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L47.stl,1,86.0,37.1,189.3,60.9,0.2,yes,PETG or ASA,real build
+L48,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L48.stl,1,97.6,189.3,165.2,198.0,65.6,yes,PETG or ASA,real build
+L49,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L49.stl,1,165.2,97.6,189.3,172.7,56.3,yes,PETG or ASA,real build
+L50,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L50.stl,1,16.3,189.3,128.3,87.5,5.2,yes,PETG or ASA,real build
+L51,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L51.stl,1,43.6,151.0,189.3,86.2,13.5,yes,PETG or ASA,real build
+L52,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L52.stl,1,168.8,186.7,165.2,205.6,0.8,yes,PETG or ASA,real build
+L53,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L53.stl,1,85.0,169.3,174.3,157.2,51.0,yes,PETG or ASA,real build
+L54,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L54.stl,1,165.2,145.7,189.3,230.5,114.4,yes,PETG or ASA,real build
+L55,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L55.stl,1,145.6,189.3,165.2,245.4,135.2,yes,PETG or ASA,real build
+L56,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L56.stl,1,157.6,186.7,165.2,191.4,9.8,yes,PETG or ASA,real build
+L57,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L57.stl,1,85.0,157.1,174.3,138.8,52.3,yes,PETG or ASA,real build
+L58,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L58.stl,1,165.2,21.7,189.3,146.8,15.3,yes,PETG or ASA,real build
+L59,body_lower_moulding,1_parts_for_a_real_build/L_body_lower/L59.stl,1,165.2,21.7,189.3,146.8,15.3,yes,PETG or ASA,real build
+D01,door_outer,1_parts_for_a_real_build/D_door_outer/D01.stl,1,48.3,171.4,161.7,164.5,14.8,yes,PETG or ASA,real build
+D02,door_outer,1_parts_for_a_real_build/D_door_outer/D02.stl,1,54.6,171.4,162.3,176.5,0.4,yes,PETG or ASA,real build
+D03,door_outer,1_parts_for_a_real_build/D_door_outer/D03.stl,1,56.6,166.9,162.3,170.3,0.5,yes,PETG or ASA,real build
+D04,door_outer,1_parts_for_a_real_build/D_door_outer/D04.stl,1,50.7,162.0,162.3,165.9,0.6,yes,PETG or ASA,real build
+D05,door_outer,1_parts_for_a_real_build/D_door_outer/D05.stl,1,42.4,155.2,162.3,160.3,12.9,yes,PETG or ASA,real build
+D06,door_outer,1_parts_for_a_real_build/D_door_outer/D06.stl,1,81.9,162.3,171.4,126.4,0.6,yes,PETG or ASA,real build
+D07,door_outer,1_parts_for_a_real_build/D_door_outer/D07.stl,1,57.6,162.3,171.4,114.1,0.8,yes,PETG or ASA,real build
+D08,door_outer,1_parts_for_a_real_build/D_door_outer/D08.stl,1,55.5,162.3,171.4,115.0,0.4,yes,PETG or ASA,real build
+D09,door_outer,1_parts_for_a_real_build/D_door_outer/D09.stl,1,52.2,162.3,171.4,113.8,0.2,yes,PETG or ASA,real build
+D10,door_outer,1_parts_for_a_real_build/D_door_outer/D10.stl,1,61.8,161.8,171.4,118.7,0.1,yes,PETG or ASA,real build
+D11,door_outer,1_parts_for_a_real_build/D_door_outer/D11.stl,1,110.3,171.4,161.0,120.1,31.0,yes,PETG or ASA,real build
+D12,door_outer,1_parts_for_a_real_build/D_door_outer/D12.stl,1,90.3,103.8,162.3,94.8,0.2,yes,PETG or ASA,real build
+D13,door_outer,1_parts_for_a_real_build/D_door_outer/D13.stl,1,88.2,110.7,162.3,95.3,0.3,yes,PETG or ASA,real build
+D14,door_outer,1_parts_for_a_real_build/D_door_outer/D14.stl,1,84.4,118.2,162.3,95.4,0.2,yes,PETG or ASA,real build
+D15,door_outer,1_parts_for_a_real_build/D_door_outer/D15.stl,1,89.6,153.0,171.4,104.4,11.9,yes,PETG or ASA,real build
+D16,door_outer,1_parts_for_a_real_build/D_door_outer/D16.stl,1,39.7,132.5,171.4,37.3,0.1,yes,PETG or ASA,real build
+D17,door_outer,1_parts_for_a_real_build/D_door_outer/D17.stl,1,39.2,33.8,171.4,30.3,0.1,yes,PETG or ASA,real build
+D18,door_outer,1_parts_for_a_real_build/D_door_outer/D18.stl,1,32.4,151.8,155.5,39.7,12.8,yes,PETG or ASA,real build
+D19,door_outer,1_parts_for_a_real_build/D_door_outer/D19.stl,1,31.4,130.1,171.4,44.3,14.1,yes,PETG or ASA,real build
+D20,door_outer,1_parts_for_a_real_build/D_door_outer/D20.stl,1,22.0,39.3,162.3,32.0,0.1,yes,PETG or ASA,real build
+D21,door_outer,1_parts_for_a_real_build/D_door_outer/D21.stl,1,25.7,34.8,162.3,31.8,0.2,yes,PETG or ASA,real build
+C01,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C01.stl,1,29.4,194.6,162.9,112.0,0.3,yes,PETG,real build
+C02,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C02.stl,1,35.7,195.1,161.7,124.5,0.4,yes,PETG,real build
+C03,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C03.stl,1,34.6,195.1,155.9,119.6,0.3,yes,PETG,real build
+C04,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C04.stl,1,26.7,195.1,149.3,108.9,0.3,yes,PETG,real build
+C05,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C05.stl,1,68.5,195.1,162.9,136.6,1.8,yes,PETG,real build
+C06,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C06.stl,1,60.2,195.1,162.9,131.7,0.7,yes,PETG,real build
+C07,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C07.stl,1,57.2,195.1,162.9,131.3,0.3,yes,PETG,real build
+C08,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C08.stl,1,53.7,194.2,162.9,127.9,0.1,yes,PETG,real build
+C09,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C09.stl,1,83.5,96.7,193.6,84.6,0.9,yes,PETG,real build
+C10,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C10.stl,1,83.5,92.8,195.1,94.0,0.2,yes,PETG,real build
+C11,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C11.stl,1,80.4,101.2,195.1,94.8,0.2,yes,PETG,real build
+C12,door_inner_card,1_parts_for_a_real_build/C_door_inner_card/C12.stl,1,80.8,162.9,185.8,94.4,1.6,yes,PETG,real build
+T01,belt_strip,1_parts_for_a_real_build/T_belt_strip/T01.stl,1,168.0,191.7,48.8,99.6,21.8,yes,PETG or ASA,real build
+T02,belt_strip,1_parts_for_a_real_build/T_belt_strip/T02.stl,1,168.0,10.6,42.4,55.6,1.3,yes,PETG or ASA,real build
+T03,belt_strip,1_parts_for_a_real_build/T_belt_strip/T03.stl,1,168.0,8.5,42.3,55.3,0.5,yes,PETG or ASA,real build
+T04,belt_strip,1_parts_for_a_real_build/T_belt_strip/T04.stl,1,168.0,8.7,42.3,56.4,0.5,yes,PETG or ASA,real build
+T05,belt_strip,1_parts_for_a_real_build/T_belt_strip/T05.stl,1,168.0,10.8,42.4,53.8,5.7,yes,PETG or ASA,real build
+T06,belt_strip,1_parts_for_a_real_build/T_belt_strip/T06.stl,1,168.0,191.4,42.5,90.4,1.7,yes,PETG or ASA,real build
+T07,belt_strip,1_parts_for_a_real_build/T_belt_strip/T07.stl,1,17.5,48.8,191.7,64.4,0.2,yes,PETG or ASA,real build
+T08,belt_strip,1_parts_for_a_real_build/T_belt_strip/T08.stl,1,14.4,45.1,95.0,30.1,0.2,yes,PETG or ASA,real build
+T09,belt_strip,1_parts_for_a_real_build/T_belt_strip/T09.stl,1,21.7,48.8,191.7,64.3,0.2,yes,PETG or ASA,real build
+T10,belt_strip,1_parts_for_a_real_build/T_belt_strip/T10.stl,1,27.9,48.8,191.7,64.2,0.1,yes,PETG or ASA,real build
+T11,belt_strip,1_parts_for_a_real_build/T_belt_strip/T11.stl,1,29.0,48.8,191.7,64.3,0.1,yes,PETG or ASA,real build
+T12,belt_strip,1_parts_for_a_real_build/T_belt_strip/T12.stl,1,29.6,48.8,191.7,64.9,0.1,yes,PETG or ASA,real build
+T13,belt_strip,1_parts_for_a_real_build/T_belt_strip/T13.stl,1,86.9,48.1,175.1,69.0,19.6,yes,PETG or ASA,real build
+T14,belt_strip,1_parts_for_a_real_build/T_belt_strip/T14.stl,1,86.8,48.1,175.1,69.1,19.6,yes,PETG or ASA,real build
+T15,belt_strip,1_parts_for_a_real_build/T_belt_strip/T15.stl,1,14.5,44.0,56.5,19.0,0.1,yes,PETG or ASA,real build
+T16,belt_strip,1_parts_for_a_real_build/T_belt_strip/T16.stl,1,42.7,24.9,168.0,56.7,0.1,yes,PETG or ASA,real build
+T17,belt_strip,1_parts_for_a_real_build/T_belt_strip/T17.stl,1,42.4,13.2,168.0,56.2,0.7,yes,PETG or ASA,real build
+T18,belt_strip,1_parts_for_a_real_build/T_belt_strip/T18.stl,1,42.4,13.2,168.0,56.2,0.7,yes,PETG or ASA,real build
+T19,belt_strip,1_parts_for_a_real_build/T_belt_strip/T19.stl,1,42.7,24.9,168.0,56.8,0.1,yes,PETG or ASA,real build
+S01,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S01.stl,1,193.9,124.5,4.0,78.9,0.8,yes,PETG,real build
+S02,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S02.stl,1,194.2,124.8,4.0,96.3,1.1,yes,PETG,real build
+S03,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S03.stl,1,194.2,124.9,4.0,96.6,1.1,yes,PETG,real build
+S04,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S04.stl,1,194.2,124.8,4.0,96.4,1.1,yes,PETG,real build
+S05,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S05.stl,1,193.9,124.5,4.0,79.0,0.8,yes,PETG,real build
+S06,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S06.stl,1,194.2,124.9,58.0,137.2,1.0,yes,PETG,real build
+S07,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S07.stl,1,194.2,124.9,58.0,132.7,1.3,yes,PETG,real build
+S08,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S08.stl,1,194.2,124.9,30.0,116.8,1.3,yes,PETG,real build
+S09,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S09.stl,1,194.2,124.9,58.0,132.6,1.4,yes,PETG,real build
+S10,parcel_shelf,1_parts_for_a_real_build/S_parcel_shelf/S10.stl,1,194.2,124.9,58.0,137.2,1.0,yes,PETG,real build
+FL01,bumper_front_left,1_parts_for_a_real_build/F_bumpers_print_in_TPU/FL01.stl,1,183.6,34.0,145.8,183.6,32.3,yes,TPU 95A,real build
+FL02,bumper_front_left,1_parts_for_a_real_build/F_bumpers_print_in_TPU/FL02.stl,1,32.2,34.0,145.8,109.4,0.4,yes,TPU 95A,real build
+FR01,bumper_front_right,1_parts_for_a_real_build/F_bumpers_print_in_TPU/FR01.stl,1,183.6,34.0,145.8,183.6,32.3,yes,TPU 95A,real build
+FR02,bumper_front_right,1_parts_for_a_real_build/F_bumpers_print_in_TPU/FR02.stl,1,32.2,34.0,145.8,109.4,0.4,yes,TPU 95A,real build
+RL01,bumper_rear_left,1_parts_for_a_real_build/F_bumpers_print_in_TPU/RL01.stl,1,34.0,184.0,172.8,209.0,33.3,yes,TPU 95A,real build
+RL02,bumper_rear_left,1_parts_for_a_real_build/F_bumpers_print_in_TPU/RL02.stl,1,34.0,37.6,172.8,132.9,0.5,yes,TPU 95A,real build
+RR01,bumper_rear_right,1_parts_for_a_real_build/F_bumpers_print_in_TPU/RR01.stl,1,34.0,184.0,172.8,209.0,33.3,yes,TPU 95A,real build
+RR02,bumper_rear_right,1_parts_for_a_real_build/F_bumpers_print_in_TPU/RR02.stl,1,34.0,37.6,172.8,132.9,0.5,yes,TPU 95A,real build
+GW01,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW01.stl,1,156.7,102.7,139.8,31.4,10.8,no,TPU 95A,real build
+GW02,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW02.stl,1,157.8,20.6,9.2,17.0,23.1,no,TPU 95A,real build
+GW03,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW03.stl,1,157.6,19.4,9.3,17.0,23.1,no,TPU 95A,real build
+GW04,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW04.stl,1,156.7,103.2,141.0,31.3,10.8,no,TPU 95A,real build
+GW05,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW05.stl,1,34.1,101.9,141.0,18.9,0.0,no,TPU 95A,real build
+GW06,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW06.stl,1,136.1,85.6,141.0,26.8,7.9,no,TPU 95A,real build
+GW07,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW07.stl,1,135.7,85.3,140.7,26.8,7.7,no,TPU 95A,real build
+GW08,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW08.stl,1,34.0,102.1,141.0,18.9,0.0,no,TPU 95A,real build
+GW09,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW09.stl,1,19.7,18.2,156.7,17.1,0.0,no,TPU 95A,real build
+GW10,seal_windscreen,1_parts_for_a_real_build/G_seals_print_in_TPU/GW10.stl,1,19.7,17.8,156.7,17.2,0.0,no,TPU 95A,real build
+GS01,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS01.stl,1,31.8,150.4,181.6,32.3,11.1,no,TPU 95A,real build
+GS02,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS02.stl,1,14.5,25.5,181.6,19.9,0.0,no,TPU 95A,real build
+GS03,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS03.stl,1,18.1,26.3,181.6,20.2,0.0,no,TPU 95A,real build
+GS04,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS04.stl,1,29.0,131.5,167.0,26.6,8.6,no,TPU 95A,real build
+GS05,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS05.stl,1,30.4,102.9,150.4,19.5,0.0,no,TPU 95A,real build
+GS06,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS06.stl,1,28.1,30.3,150.4,16.5,0.0,no,TPU 95A,real build
+GS07,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS07.stl,1,21.9,82.5,108.4,14.0,1.6,yes,TPU 95A,real build
+GS08,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS08.stl,1,30.5,150.4,181.6,31.5,10.2,yes,TPU 95A,real build
+GS09,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS09.stl,1,17.0,46.6,181.6,21.2,0.0,no,TPU 95A,real build
+GS10,seal_side_window_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GS10.stl,1,20.8,30.6,181.6,20.6,0.0,no,TPU 95A,real build
+GR01,seal_rear_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GR01.stl,1,115.4,24.4,173.1,27.0,7.3,no,TPU 95A,real build
+GR02,seal_rear_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GR02.stl,1,115.3,24.4,173.1,26.9,7.8,no,TPU 95A,real build
+GR03,seal_rear_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GR03.stl,1,172.3,22.5,115.3,26.2,9.9,no,TPU 95A,real build
+GR04,seal_rear_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GR04.stl,1,172.4,22.5,115.4,26.3,11.0,no,TPU 95A,real build
+GD01,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD01.stl,1,28.4,135.3,167.3,23.9,10.4,yes,TPU 95A,real build
+GD02,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD02.stl,1,14.7,25.2,167.3,15.0,0.1,yes,TPU 95A,real build
+GD03,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD03.stl,1,16.4,25.4,167.3,14.9,0.1,yes,TPU 95A,real build
+GD04,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD04.stl,1,33.1,118.6,167.3,21.1,7.9,yes,TPU 95A,real build
+GD05,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD05.stl,1,25.6,99.5,135.3,14.0,0.1,yes,TPU 95A,real build
+GD06,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD06.stl,1,28.3,26.0,135.3,12.0,0.1,yes,TPU 95A,real build
+GD07,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD07.stl,1,19.0,66.3,96.5,8.8,0.2,yes,TPU 95A,real build
+GD08,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD08.stl,1,20.0,135.3,158.8,21.3,9.7,yes,TPU 95A,real build
+GD09,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD09.stl,1,13.0,53.1,167.3,15.4,0.1,yes,TPU 95A,real build
+GD10,seal_door_window,1_parts_for_a_real_build/G_seals_print_in_TPU/GD10.stl,1,15.0,25.6,167.3,14.5,0.1,yes,TPU 95A,real build
+GB1,steering_boot_left,1_parts_for_a_real_build/G_seals_print_in_TPU/GB1.stl,1,40.0,40.0,51.0,7.8,46.2,no,TPU 95A,real build
+GB2,steering_boot_right,1_parts_for_a_real_build/G_seals_print_in_TPU/GB2.stl,1,40.0,40.0,51.0,7.8,46.2,yes,TPU 95A,real build
+GH,handbrake_grip,1_parts_for_a_real_build/G_seals_print_in_TPU/GH.stl,1,26.0,26.0,86.0,28.7,0.0,no,PETG,real build
+H1,headlight_ring,1_parts_for_a_real_build/H_small_parts/H1.stl,1,154.0,154.0,23.0,71.7,0.3,yes,PETG,real build
+H2,headlight_bucket,1_parts_for_a_real_build/H_small_parts/H2.stl,1,138.0,138.0,87.0,82.7,39.5,yes,PETG,real build
+H3L,side_lamp_left_base,1_parts_for_a_real_build/H_small_parts/H3L.stl,1,62.0,62.0,42.0,55.6,10.2,yes,PETG,real build
+H3R,side_lamp_right_base,1_parts_for_a_real_build/H_small_parts/H3R.stl,1,62.0,62.0,42.0,55.6,10.2,yes,PETG,real build
+H4L,side_lamp_left_lens,1_parts_for_a_real_build/H_small_parts/H4L.stl,1,39.2,39.2,13.8,4.6,6.8,no,clear or amber PETG,real build
+H4R,side_lamp_right_lens,1_parts_for_a_real_build/H_small_parts/H4R.stl,1,39.2,39.2,13.8,4.6,6.8,no,clear or amber PETG,real build
+H5L,tail_lamp_left_base,1_parts_for_a_real_build/H_small_parts/H5L.stl,1,76.0,49.6,56.0,42.9,10.4,yes,PETG,real build
+H5R,tail_lamp_right_base,1_parts_for_a_real_build/H_small_parts/H5R.stl,1,76.0,49.5,56.0,42.6,10.4,yes,PETG,real build
+H6L,tail_lamp_left_lens,1_parts_for_a_real_build/H_small_parts/H6L.stl,1,53.0,73.0,11.0,16.5,8.5,yes,red PETG,real build
+H6R,tail_lamp_right_lens,1_parts_for_a_real_build/H_small_parts/H6R.stl,1,53.0,73.0,11.0,16.5,8.5,yes,red PETG,real build
+H7,door_handle,1_parts_for_a_real_build/H_small_parts/H7.stl,1,28.0,95.0,47.3,15.3,11.5,yes,PETG,real build
+H8,filler_cap,1_parts_for_a_real_build/H_small_parts/H8.stl,1,48.8,48.1,31.0,37.1,21.0,yes,PETG,real build
+H9F,badge_front,1_parts_for_a_real_build/H_small_parts/H9F.stl,1,47.1,47.0,5.5,4.5,14.6,yes,PETG,real build
+H9R,badge_rear,1_parts_for_a_real_build/H_small_parts/H9R.stl,1,47.0,47.0,5.5,5.0,14.3,yes,PETG,real build
+H10,mirror_arm,1_parts_for_a_real_build/H_small_parts/H10.stl,1,75.2,29.9,61.6,7.7,3.3,yes,PETG,real build
+H11,mirror_housing,1_parts_for_a_real_build/H_small_parts/H11.stl,1,115.2,82.4,20.3,133.4,23.0,yes,PETG,real build
+H12,wiper_arm,1_parts_for_a_real_build/H_small_parts/H12.stl,1,112.8,119.2,144.1,10.6,1.0,yes,PETG,real build
+H13,wiper_knob,1_parts_for_a_real_build/H_small_parts/H13.stl,1,24.9,24.6,22.0,4.2,2.4,yes,PETG,real build
+H14,steering_wheel_cap,1_parts_for_a_real_build/H_small_parts/H14.stl,1,38.0,24.7,32.3,6.1,0.0,yes,PETG,real build
+H15,switch_box,1_parts_for_a_real_build/H_small_parts/H15.stl,1,88.0,48.0,25.6,37.1,0.4,yes,PETG,real build
+H16,gear_knob,1_parts_for_a_real_build/H_small_parts/H16.stl,1,34.0,34.0,34.0,19.1,4.9,no,PETG,real build
+H17,wheel_front_left_hubcap,1_parts_for_a_real_build/H_small_parts/H17.stl,3,66.0,66.0,38.6,23.9,25.6,yes,PETG,real build
+M1_01,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_01.stl,1,158.4,146.2,171.5,97.7,91.3,yes,PETG,display only
+M1_02,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_02.stl,1,158.4,146.2,171.5,114.3,127.4,yes,PETG,display only
+M1_03,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_03.stl,1,134.8,33.8,70.4,42.5,26.6,yes,PETG,display only
+M1_04,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_04.stl,1,30.8,30.8,158.4,35.4,0.7,yes,PETG,display only
+M1_05,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_05.stl,1,30.8,30.8,158.4,35.4,0.3,yes,PETG,display only
+M1_06,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_06.stl,1,53.6,4.5,53.7,4.3,0.1,yes,PETG,display only
+M1_07,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_07.stl,1,106.8,44.9,171.5,66.1,20.3,yes,PETG,display only
+M1_08,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_08.stl,1,30.8,30.8,158.4,35.4,0.6,yes,PETG,display only
+M1_09,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_09.stl,1,44.9,180.1,194.8,91.8,61.6,yes,PETG,display only
+M1_10,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_10.stl,1,30.8,30.8,158.4,35.4,0.6,yes,PETG,display only
+M1_11,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_11.stl,1,158.4,44.9,171.5,74.2,49.3,yes,PETG,display only
+M1_12,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_12.stl,1,36.4,44.9,171.5,56.0,2.2,yes,PETG,display only
+M1_13,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_13.stl,1,30.8,30.8,158.4,35.4,0.2,yes,PETG,display only
+M1_14,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_14.stl,1,158.4,44.9,171.5,76.9,49.0,yes,PETG,display only
+M1_15,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_15.stl,1,30.8,30.8,158.4,35.4,0.5,yes,PETG,display only
+M1_16,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_16.stl,1,44.9,182.3,194.8,91.7,61.5,yes,PETG,display only
+M1_17,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_17.stl,1,44.9,171.5,106.8,72.6,60.5,yes,PETG,display only
+M1_18,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_18.stl,1,30.8,30.8,158.4,35.4,0.3,yes,PETG,display only
+M1_19,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_19.stl,1,44.9,171.5,194.8,92.3,60.5,yes,PETG,display only
+M1_20,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_20.stl,1,44.9,171.5,106.8,78.0,60.7,yes,PETG,display only
+M1_21,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_21.stl,1,44.9,171.5,194.8,97.7,60.6,yes,PETG,display only
+M1_22,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_22.stl,1,30.8,30.8,158.4,35.4,0.3,yes,PETG,display only
+M1_23,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_23.stl,1,125.0,171.5,172.0,114.8,131.2,yes,PETG,display only
+M1_24,chassis_frame,2_display_only_mock_ups/mechanical_and_seat/M1_24.stl,1,30.0,44.8,171.5,55.2,0.5,yes,PETG,display only
+M2_01,chassis_brackets,2_display_only_mock_ups/mechanical_and_seat/M2_01.stl,1,34.2,42.9,104.0,24.2,6.2,yes,PETG,display only
+M2_02,chassis_brackets,2_display_only_mock_ups/mechanical_and_seat/M2_02.stl,1,34.2,42.9,104.0,24.2,6.3,yes,PETG,display only
+M2_03,chassis_brackets,2_display_only_mock_ups/mechanical_and_seat/M2_03.stl,1,56.0,41.9,38.1,18.1,4.8,yes,PETG,display only
+M2_04,chassis_brackets,2_display_only_mock_ups/mechanical_and_seat/M2_04.stl,1,56.0,41.9,38.1,18.1,4.8,yes,PETG,display only
+M2_05,chassis_brackets,2_display_only_mock_ups/mechanical_and_seat/M2_05.stl,1,162.0,8.0,141.1,67.0,3.1,yes,PETG,display only
+M2_06,chassis_brackets,2_display_only_mock_ups/mechanical_and_seat/M2_06.stl,1,8.0,141.1,24.0,13.4,0.1,yes,PETG,display only
+M2_07,chassis_brackets,2_display_only_mock_ups/mechanical_and_seat/M2_07.stl,1,8.0,141.1,24.0,13.4,0.1,yes,PETG,display only
+M3_01,motor_plate,2_display_only_mock_ups/mechanical_and_seat/M3_01.stl,1,153.0,8.6,128.0,92.7,4.3,yes,PETG,display only
+M3_02,motor_plate,2_display_only_mock_ups/mechanical_and_seat/M3_02.stl,1,153.0,8.6,128.0,92.7,4.3,yes,PETG,display only
+M4_01,front_arm_left,2_display_only_mock_ups/mechanical_and_seat/M4_01.stl,1,59.7,34.3,177.0,34.3,10.1,yes,PETG,display only
+M4_02,front_arm_left,2_display_only_mock_ups/mechanical_and_seat/M4_02.stl,1,177.0,95.3,161.4,107.5,81.9,yes,PETG,display only
+M4_03,front_arm_left,2_display_only_mock_ups/mechanical_and_seat/M4_03.stl,1,113.4,47.4,162.2,28.6,0.0,no,PETG,display only
+M4_04,front_arm_left,2_display_only_mock_ups/mechanical_and_seat/M4_04.stl,1,181.0,59.2,162.2,45.4,22.6,no,PETG,display only
+M5_01,front_arm_right,2_display_only_mock_ups/mechanical_and_seat/M5_01.stl,1,177.0,95.3,161.4,107.5,82.1,yes,PETG,display only
+M5_02,front_arm_right,2_display_only_mock_ups/mechanical_and_seat/M5_02.stl,1,59.7,34.3,177.0,34.3,10.0,yes,PETG,display only
+M5_03,front_arm_right,2_display_only_mock_ups/mechanical_and_seat/M5_03.stl,1,113.4,47.4,162.2,28.6,0.0,no,PETG,display only
+M5_04,front_arm_right,2_display_only_mock_ups/mechanical_and_seat/M5_04.stl,1,181.0,59.2,162.2,45.4,22.6,no,PETG,display only
+M6_,front_knuckle_left,2_display_only_mock_ups/mechanical_and_seat/M6_.stl,1,139.0,140.0,128.9,245.6,55.5,yes,PETG,display only
+M7_,front_knuckle_right,2_display_only_mock_ups/mechanical_and_seat/M7_.stl,1,139.0,140.0,128.9,245.6,55.7,yes,PETG,display only
+M8_,front_damper_left,2_display_only_mock_ups/mechanical_and_seat/M8_.stl,1,46.0,38.7,194.5,56.4,23.5,yes,PETG,display only
+M9_,front_damper_right,2_display_only_mock_ups/mechanical_and_seat/M9_.stl,1,46.0,38.7,194.5,56.4,23.4,yes,PETG,display only
+M10_,front_spring_left,2_display_only_mock_ups/mechanical_and_seat/M10_.stl,2,40.1,140.3,33.8,5.7,6.7,no,PETG,display only
+M11_,rear_damper,2_display_only_mock_ups/mechanical_and_seat/M11_.stl,1,36.0,51.5,181.3,53.1,23.4,yes,PETG,display only
+M12_,rear_spring,2_display_only_mock_ups/mechanical_and_seat/M12_.stl,1,127.3,44.8,31.4,5.7,6.2,no,PETG,display only
+M13_01,rear_swing_arm,2_display_only_mock_ups/mechanical_and_seat/M13_01.stl,1,74.7,37.6,157.1,38.5,14.4,no,PETG,display only
+M13_02,rear_swing_arm,2_display_only_mock_ups/mechanical_and_seat/M13_02.stl,1,136.8,36.5,157.1,43.2,14.3,no,PETG,display only
+M13_03,rear_swing_arm,2_display_only_mock_ups/mechanical_and_seat/M13_03.stl,1,89.3,29.2,157.1,28.6,0.0,no,PETG,display only
+M13_04,rear_swing_arm,2_display_only_mock_ups/mechanical_and_seat/M13_04.stl,1,168.3,29.6,157.1,35.1,0.0,no,PETG,display only
+M13_05,rear_swing_arm,2_display_only_mock_ups/mechanical_and_seat/M13_05.stl,1,116.3,44.2,157.1,82.4,5.2,yes,PETG,display only
+M13_06,rear_swing_arm,2_display_only_mock_ups/mechanical_and_seat/M13_06.stl,1,65.0,140.1,126.7,163.9,4.8,yes,PETG,display only
+M13_07,rear_swing_arm,2_display_only_mock_ups/mechanical_and_seat/M13_07.stl,1,92.0,157.1,33.3,113.7,37.4,yes,PETG,display only
+M14_01,rear_axle,2_display_only_mock_ups/mechanical_and_seat/M14_01.stl,1,20.0,20.0,169.0,52.7,0.0,no,PETG,display only
+M14_02,rear_axle,2_display_only_mock_ups/mechanical_and_seat/M14_02.stl,1,20.0,20.0,169.0,52.7,0.0,no,PETG,display only
+M15_,rear_sprocket,2_display_only_mock_ups/mechanical_and_seat/M15_.stl,1,131.9,131.9,6.0,74.8,0.0,yes,PETG,display only
+M16_01,wheel_front_left_tyre,2_display_only_mock_ups/mechanical_and_seat/M16_01.stl,3,80.0,127.0,127.0,171.7,63.2,yes,TPU or any (display),display only
+M16_02,wheel_front_left_tyre,2_display_only_mock_ups/mechanical_and_seat/M16_02.stl,3,80.0,127.0,127.0,171.6,63.6,yes,TPU or any (display),display only
+M16_03,wheel_front_left_tyre,2_display_only_mock_ups/mechanical_and_seat/M16_03.stl,3,80.0,127.0,127.0,171.7,63.4,yes,TPU or any (display),display only
+M16_04,wheel_front_left_tyre,2_display_only_mock_ups/mechanical_and_seat/M16_04.stl,3,80.0,127.0,127.0,171.6,63.6,yes,TPU or any (display),display only
+M17_,wheel_front_left_rim_outer,2_display_only_mock_ups/mechanical_and_seat/M17_.stl,3,150.0,150.0,38.0,95.0,46.6,yes,PETG,display only
+M18_,wheel_front_left_rim_inner,2_display_only_mock_ups/mechanical_and_seat/M18_.stl,3,150.0,150.0,38.0,95.2,46.7,yes,PETG,display only
+M19_,wheel_front_left_hub,2_display_only_mock_ups/mechanical_and_seat/M19_.stl,3,112.0,112.0,70.0,165.6,74.4,yes,PETG,display only
+M20_,wheel_front_left_brake_drum,2_display_only_mock_ups/mechanical_and_seat/M20_.stl,3,112.0,112.0,25.8,63.6,0.2,yes,PETG,display only
+M21_01,wheel_front_left_brake_shoes_plate,2_display_only_mock_ups/mechanical_and_seat/M21_01.stl,3,10.0,116.0,124.0,27.0,3.5,yes,PETG,display only
+M21_02,wheel_front_left_brake_shoes_plate,2_display_only_mock_ups/mechanical_and_seat/M21_02.stl,3,100.3,45.4,13.0,13.1,0.0,yes,PETG,display only
+M21_03,wheel_front_left_brake_shoes_plate,2_display_only_mock_ups/mechanical_and_seat/M21_03.stl,3,100.3,45.4,13.0,13.1,0.0,yes,PETG,display only
+M22_01,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_01.stl,3,34.0,11.6,10.0,1.5,1.1,no,PETG,display only
+M22_02,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_02.stl,3,34.0,11.6,10.0,1.5,1.1,no,PETG,display only
+M22_03,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_03.stl,3,34.0,11.6,10.0,1.5,1.2,no,PETG,display only
+M22_04,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_04.stl,3,34.0,11.6,10.0,1.5,1.1,no,PETG,display only
+M22_05,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_05.stl,3,34.0,11.6,10.0,1.5,1.1,no,PETG,display only
+M22_06,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_06.stl,3,34.0,11.6,10.0,1.5,1.1,no,PETG,display only
+M22_07,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_07.stl,3,34.0,11.6,10.0,1.5,1.1,no,PETG,display only
+M22_08,wheel_front_left_bolts,2_display_only_mock_ups/mechanical_and_seat/M22_08.stl,3,34.0,11.6,10.0,1.5,1.2,no,PETG,display only
+M23_01,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_01.stl,1,157.7,134.5,163.4,84.1,44.2,yes,PETG,display only
+M23_02,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_02.stl,1,157.7,36.0,5.0,28.2,0.4,yes,PETG,display only
+M23_03,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_03.stl,1,14.0,14.0,157.7,24.2,0.0,no,PETG,display only
+M23_04,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_04.stl,1,157.7,134.5,163.4,102.0,57.1,yes,PETG,display only
+M23_05,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_05.stl,1,16.0,20.2,163.4,11.2,0.0,no,PETG,display only
+M23_06,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_06.stl,1,16.0,20.2,163.4,11.2,0.0,no,PETG,display only
+M23_07,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_07.stl,1,157.7,135.0,189.0,62.0,27.8,yes,PETG,display only
+M23_08,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_08.stl,1,157.7,135.0,189.0,62.0,27.8,yes,PETG,display only
+M23_09,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_09.stl,1,157.7,36.0,5.0,28.2,0.4,yes,PETG,display only
+M23_10,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_10.stl,1,14.0,14.0,157.7,24.2,0.0,no,PETG,display only
+M23_11,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_11.stl,1,16.0,47.8,163.4,11.4,0.0,no,PETG,display only
+M23_12,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_12.stl,1,16.0,47.8,163.4,11.4,0.0,no,PETG,display only
+M23_13,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_13.stl,1,16.0,63.5,149.6,10.7,0.0,no,PETG,display only
+M23_14,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_14.stl,1,16.0,63.5,149.6,10.7,0.0,no,PETG,display only
+M23_15,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_15.stl,1,16.0,63.5,149.6,10.7,0.0,no,PETG,display only
+M23_16,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_16.stl,1,16.0,63.5,149.6,10.7,0.0,no,PETG,display only
+M23_17,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_17.stl,1,96.7,61.2,149.6,23.8,6.9,no,PETG,display only
+M23_18,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_18.stl,1,154.7,61.2,149.6,32.7,10.7,no,PETG,display only
+M23_19,seat_frame,2_display_only_mock_ups/mechanical_and_seat/M23_19.stl,1,14.0,14.0,157.7,24.2,0.0,no,PETG,display only
+M24_01,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_01.stl,1,24.6,139.7,144.3,375.3,1.8,yes,"any, 5 percent infill",display only
+M24_02,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_02.stl,1,24.6,139.7,144.3,376.0,1.8,yes,"any, 5 percent infill",display only
+M24_03,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_03.stl,1,24.6,139.7,144.3,375.3,1.8,yes,"any, 5 percent infill",display only
+M24_04,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_04.stl,1,144.3,47.4,139.7,402.9,2.8,yes,"any, 5 percent infill",display only
+M24_05,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_05.stl,1,47.4,139.7,144.3,403.8,2.8,yes,"any, 5 percent infill",display only
+M24_06,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_06.stl,1,144.3,47.4,139.7,402.9,2.7,yes,"any, 5 percent infill",display only
+M24_07,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_07.stl,1,54.6,139.7,144.3,422.8,2.1,yes,"any, 5 percent infill",display only
+M24_08,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_08.stl,1,54.6,139.7,144.3,424.3,1.8,yes,"any, 5 percent infill",display only
+M24_09,seat_base_cushion,2_display_only_mock_ups/mechanical_and_seat/M24_09.stl,1,54.6,139.7,144.3,422.7,2.2,yes,"any, 5 percent infill",display only
+M25_01,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_01.stl,1,144.3,50.5,184.3,328.9,5.7,yes,"any, 5 percent infill",display only
+M25_02,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_02.stl,1,184.3,50.5,144.3,347.2,1.2,yes,"any, 5 percent infill",display only
+M25_03,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_03.stl,1,144.3,50.5,184.3,328.9,5.8,yes,"any, 5 percent infill",display only
+M25_04,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_04.stl,1,184.3,70.5,144.3,328.5,2.0,yes,"any, 5 percent infill",display only
+M25_05,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_05.stl,1,184.3,70.5,144.3,332.8,1.2,yes,"any, 5 percent infill",display only
+M25_06,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_06.stl,1,184.3,70.5,144.3,328.6,2.0,yes,"any, 5 percent infill",display only
+M25_07,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_07.stl,1,184.3,67.9,144.3,309.7,4.3,yes,"any, 5 percent infill",display only
+M25_08,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_08.stl,1,184.3,67.9,144.3,314.3,1.1,yes,"any, 5 percent infill",display only
+M25_09,seat_back_cushion,2_display_only_mock_ups/mechanical_and_seat/M25_09.stl,1,184.3,67.9,144.3,309.7,4.3,yes,"any, 5 percent infill",display only
+M26_01,steering_wheel,2_display_only_mock_ups/mechanical_and_seat/M26_01.stl,1,127.0,149.3,181.0,157.1,21.0,no,PETG,display only
+M26_02,steering_wheel,2_display_only_mock_ups/mechanical_and_seat/M26_02.stl,1,127.0,149.3,181.0,156.8,20.7,no,PETG,display only
+M26_03,steering_wheel,2_display_only_mock_ups/mechanical_and_seat/M26_03.stl,1,152.6,149.3,181.0,183.2,23.6,yes,PETG,display only
+M26_04,steering_wheel,2_display_only_mock_ups/mechanical_and_seat/M26_04.stl,1,152.6,149.3,181.0,183.1,23.6,yes,PETG,display only
+M27_01,steering_column,2_display_only_mock_ups/mechanical_and_seat/M27_01.stl,1,17.8,149.7,188.1,56.0,0.2,yes,PETG,display only
+M27_02,steering_column,2_display_only_mock_ups/mechanical_and_seat/M27_02.stl,1,17.8,157.1,188.1,57.5,0.0,no,PETG,display only
+M27_03,steering_column,2_display_only_mock_ups/mechanical_and_seat/M27_03.stl,1,17.8,149.7,188.1,56.0,0.0,no,PETG,display only
+M28_01,steering_column_brace,2_display_only_mock_ups/mechanical_and_seat/M28_01.stl,1,105.0,129.5,32.0,61.8,0.8,yes,PETG,display only
+M28_02,steering_column_brace,2_display_only_mock_ups/mechanical_and_seat/M28_02.stl,1,105.0,129.5,32.0,61.8,0.7,yes,PETG,display only
+M28_03,steering_column_brace,2_display_only_mock_ups/mechanical_and_seat/M28_03.stl,1,65.1,129.5,4.0,22.9,0.5,yes,PETG,display only
+M28_04,steering_column_brace,2_display_only_mock_ups/mechanical_and_seat/M28_04.stl,1,65.1,129.5,4.0,22.9,0.5,yes,PETG,display only
+M29_01,steering_rack,2_display_only_mock_ups/mechanical_and_seat/M29_01.stl,1,59.6,56.2,150.0,90.7,5.8,yes,PETG,display only
+M29_02,steering_rack,2_display_only_mock_ups/mechanical_and_seat/M29_02.stl,1,59.6,56.2,150.0,90.7,5.8,yes,PETG,display only
+M30_01,steering_rack_bar,2_display_only_mock_ups/mechanical_and_seat/M30_01.stl,1,15.8,15.8,196.0,38.4,0.0,no,PETG,display only
+M30_02,steering_rack_bar,2_display_only_mock_ups/mechanical_and_seat/M30_02.stl,1,15.8,15.8,196.0,38.4,0.0,no,PETG,display only
+M31_,tie_rod_left,2_display_only_mock_ups/mechanical_and_seat/M31_.stl,1,174.0,78.0,43.0,25.6,16.4,no,PETG,display only
+M32_,tie_rod_right,2_display_only_mock_ups/mechanical_and_seat/M32_.stl,1,174.0,78.0,43.0,25.6,16.5,no,PETG,display only
+M33_,pedal_brake,2_display_only_mock_ups/mechanical_and_seat/M33_.stl,3,116.7,61.3,44.0,24.9,9.9,no,PETG,display only
+M34_01,pedal_shaft_and_hangers,2_display_only_mock_ups/mechanical_and_seat/M34_01.stl,1,175.5,30.0,23.5,20.9,12.4,yes,PETG,display only
+M34_02,pedal_shaft_and_hangers,2_display_only_mock_ups/mechanical_and_seat/M34_02.stl,1,175.5,30.0,23.5,18.5,12.5,no,PETG,display only
+M35_01,gear_lever,2_display_only_mock_ups/mechanical_and_seat/M35_01.stl,1,120.3,46.4,128.7,30.9,11.2,yes,PETG,display only
+M35_02,gear_lever,2_display_only_mock_ups/mechanical_and_seat/M35_02.stl,1,146.5,33.0,9.2,9.6,6.8,no,PETG,display only
+M36_01,handbrake_lever,2_display_only_mock_ups/mechanical_and_seat/M36_01.stl,1,20.0,40.8,135.0,32.6,3.9,yes,PETG,display only
+M36_02,handbrake_lever,2_display_only_mock_ups/mechanical_and_seat/M36_02.stl,1,16.0,23.4,135.0,27.2,0.0,no,PETG,display only
+M37_,handbrake_quadrant,2_display_only_mock_ups/mechanical_and_seat/M37_.stl,1,58.0,83.0,30.0,26.4,0.5,yes,PETG,display only
+M38_01,door_hinge_upper,2_display_only_mock_ups/mechanical_and_seat/M38_01.stl,1,14.5,100.6,22.0,10.0,0.7,yes,PETG,display only
+M38_02,door_hinge_upper,2_display_only_mock_ups/mechanical_and_seat/M38_02.stl,1,25.0,100.6,32.0,14.6,5.2,yes,PETG,display only
+M39_01,door_hinge_lower,2_display_only_mock_ups/mechanical_and_seat/M39_01.stl,1,13.6,100.8,22.0,10.8,0.6,yes,PETG,display only
+M39_02,door_hinge_lower,2_display_only_mock_ups/mechanical_and_seat/M39_02.stl,1,19.7,100.8,32.0,10.0,3.6,yes,PETG,display only
+M40_,door_latch,2_display_only_mock_ups/mechanical_and_seat/M40_.stl,1,44.0,116.0,14.0,45.4,8.3,yes,PETG,display only
+M41_,rear_lifting_handle,2_display_only_mock_ups/mechanical_and_seat/M41_.stl,1,192.0,34.0,38.7,48.6,28.4,yes,PETG,display only
+M42_,headlight_lens,2_display_only_mock_ups/mechanical_and_seat/M42_.stl,1,137.0,29.0,137.0,60.7,19.2,yes,PETG,display only
+M43_,headlight_bulb,2_display_only_mock_ups/mechanical_and_seat/M43_.stl,1,22.0,22.0,50.0,13.1,0.4,yes,PETG,display only
+M44_,wiper_blade,2_display_only_mock_ups/mechanical_and_seat/M44_.stl,1,48.1,112.1,185.8,4.7,0.3,no,PETG,display only
+M45_01,toggle_switches,2_display_only_mock_ups/mechanical_and_seat/M45_01.stl,1,11.2,12.8,33.2,2.2,0.1,no,PETG,display only
+M45_02,toggle_switches,2_display_only_mock_ups/mechanical_and_seat/M45_02.stl,1,11.2,12.8,33.2,2.2,0.1,no,PETG,display only
+M45_03,toggle_switches,2_display_only_mock_ups/mechanical_and_seat/M45_03.stl,1,11.2,12.8,33.2,2.2,0.1,no,PETG,display only
+WW_01,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_01.stl,1,150.5,87.2,131.7,65.5,0.1,yes,clear PETG (pattern only),display only
+WW_02,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_02.stl,1,150.5,77.4,127.3,63.8,0.1,yes,clear PETG (pattern only),display only
+WW_03,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_03.stl,1,150.5,77.0,126.4,64.0,0.1,yes,clear PETG (pattern only),display only
+WW_04,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_04.stl,1,150.5,87.7,133.0,65.6,0.0,yes,clear PETG (pattern only),display only
+WW_05,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_05.stl,1,150.5,81.9,133.0,69.6,0.1,yes,clear PETG (pattern only),display only
+WW_06,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_06.stl,1,150.5,81.9,133.0,69.4,0.0,yes,clear PETG (pattern only),display only
+WW_07,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_07.stl,1,130.3,81.0,132.7,53.5,0.1,yes,clear PETG (pattern only),display only
+WW_08,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_08.stl,1,145.3,89.9,133.0,65.5,0.1,yes,clear PETG (pattern only),display only
+WW_09,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_09.stl,1,150.5,80.6,132.9,69.1,0.1,yes,clear PETG (pattern only),display only
+WW_10,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_10.stl,1,150.5,80.5,133.0,69.0,0.1,yes,clear PETG (pattern only),display only
+WW_11,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_11.stl,1,132.6,80.9,130.0,53.4,0.3,yes,clear PETG (pattern only),display only
+WW_12,glass_windscreen,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WW_12.stl,1,144.7,89.9,133.0,65.1,0.1,yes,clear PETG (pattern only),display only
+WS_01,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_01.stl,1,22.6,175.4,142.1,69.8,0.2,yes,clear PETG (pattern only),display only
+WS_02,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_02.stl,1,20.5,175.4,138.8,71.4,0.1,yes,clear PETG (pattern only),display only
+WS_03,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_03.stl,1,30.0,175.4,131.5,67.8,0.1,yes,clear PETG (pattern only),display only
+WS_04,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_04.stl,1,27.9,160.9,123.4,53.0,0.1,yes,clear PETG (pattern only),display only
+WS_05,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_05.stl,1,22.8,153.8,142.1,49.4,0.2,yes,clear PETG (pattern only),display only
+WS_06,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_06.stl,1,18.7,175.4,142.1,75.4,0.1,yes,clear PETG (pattern only),display only
+WS_07,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_07.stl,1,29.5,175.4,142.1,75.8,0.1,yes,clear PETG (pattern only),display only
+WS_08,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_08.stl,1,26.8,172.3,142.1,73.7,0.1,yes,clear PETG (pattern only),display only
+WS_09,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_09.stl,1,19.1,175.4,125.1,63.0,0.1,yes,clear PETG (pattern only),display only
+WS_10,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_10.stl,1,16.8,101.7,75.6,14.0,0.1,yes,clear PETG (pattern only),display only
+WS_11,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_11.stl,1,24.8,175.4,137.1,69.5,0.1,yes,clear PETG (pattern only),display only
+WS_12,glass_side_window_right,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WS_12.stl,1,21.2,175.4,142.1,70.6,0.2,yes,clear PETG (pattern only),display only
+WR_01,glass_rear_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WR_01.stl,1,160.6,16.3,102.9,47.3,0.0,yes,clear PETG (pattern only),display only
+WR_02,glass_rear_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WR_02.stl,1,160.6,16.4,102.7,47.5,0.1,yes,clear PETG (pattern only),display only
+WR_03,glass_rear_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WR_03.stl,1,159.8,15.2,102.9,46.1,0.2,yes,clear PETG (pattern only),display only
+WR_04,glass_rear_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WR_04.stl,1,159.9,15.2,102.8,46.1,0.1,yes,clear PETG (pattern only),display only
+WD_01,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_01.stl,1,27.5,190.4,161.1,79.5,0.2,yes,clear PETG (pattern only),display only
+WD_02,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_02.stl,1,25.8,187.8,161.1,89.6,0.3,yes,clear PETG (pattern only),display only
+WD_03,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_03.stl,1,32.1,181.1,161.1,86.4,0.3,yes,clear PETG (pattern only),display only
+WD_04,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_04.stl,1,36.0,174.1,161.1,80.2,0.3,yes,clear PETG (pattern only),display only
+WD_05,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_05.stl,1,21.3,153.1,96.6,24.0,0.3,yes,clear PETG (pattern only),display only
+WD_06,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_06.stl,1,22.9,179.9,161.1,83.9,0.3,yes,clear PETG (pattern only),display only
+WD_07,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_07.stl,1,27.0,187.1,161.1,89.2,0.2,yes,clear PETG (pattern only),display only
+WD_08,glass_door_window,2_display_only_mock_ups/glass_patterns_or_clear_PETG/WD_08.stl,1,25.7,190.4,156.5,82.9,0.3,yes,clear PETG (pattern only),display only
+M50_01,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_01.stl,1,174.3,8.3,188.3,49.1,0.3,yes,PETG,display only
+M50_02,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_02.stl,1,8.2,188.3,174.3,52.3,0.9,yes,PETG,display only
+M50_03,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_03.stl,1,7.9,188.3,175.2,63.1,0.2,yes,PETG,display only
+M50_04,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_04.stl,1,174.8,6.4,136.5,58.6,0.1,yes,PETG,display only
+M50_05,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_05.stl,1,7.9,188.3,182.2,65.6,0.2,yes,PETG,display only
+M50_06,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_06.stl,1,12.0,188.3,174.8,78.8,0.8,yes,PETG,display only
+M50_07,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_07.stl,1,11.3,193.5,174.8,84.5,0.3,yes,PETG,display only
+M50_08,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_08.stl,1,12.5,188.3,174.8,80.0,0.8,yes,PETG,display only
+M50_09,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_09.stl,1,12.3,188.2,174.8,61.5,0.9,yes,PETG,display only
+M50_10,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_10.stl,1,174.8,8.8,135.0,58.9,0.1,yes,PETG,display only
+M50_11,floor_mat,2_display_only_mock_ups/mechanical_and_seat/M50_11.stl,1,12.1,188.3,174.8,60.8,1.8,yes,PETG,display only
+M51_,steering_column_bush,2_display_only_mock_ups/mechanical_and_seat/M51_.stl,1,64.7,55.1,21.8,7.4,16.9,no,PETG,display only
+M52_,mirror_glass,2_display_only_mock_ups/mechanical_and_seat/M52_.stl,1,106.8,15.8,73.2,22.6,0.8,yes,PETG,display only
+M53_,wiper_rubber,2_display_only_mock_ups/mechanical_and_seat/M53_.stl,1,46.3,110.5,184.8,2.0,0.1,no,TPU 95A,display only
+M54_01,pedal_hoop,2_display_only_mock_ups/mechanical_and_seat/M54_01.stl,1,40.0,104.9,123.0,100.0,21.9,yes,PETG,display only
+M54_02,pedal_hoop,2_display_only_mock_ups/mechanical_and_seat/M54_02.stl,1,40.0,104.9,123.0,99.9,22.0,yes,PETG,display only
+M54_03,pedal_hoop,2_display_only_mock_ups/mechanical_and_seat/M54_03.stl,1,40.0,55.5,123.0,33.9,0.6,yes,PETG,display only
+M54_04,pedal_hoop,2_display_only_mock_ups/mechanical_and_seat/M54_04.stl,1,40.0,55.5,123.0,34.0,0.6,yes,PETG,display only
+M54_05,pedal_hoop,2_display_only_mock_ups/mechanical_and_seat/M54_05.stl,1,104.9,25.0,149.2,77.2,0.5,yes,PETG,display only
+M54_06,pedal_hoop,2_display_only_mock_ups/mechanical_and_seat/M54_06.stl,1,104.9,25.0,149.2,77.2,0.9,yes,PETG,display only
+M54_07,pedal_hoop,2_display_only_mock_ups/mechanical_and_seat/M54_07.stl,1,25.0,25.0,156.7,28.7,0.7,yes,PETG,display only

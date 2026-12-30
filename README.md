@@ -12,9 +12,9 @@ car, ready to download.
 
 **Starting on a new car, or an agent picking this up?** Go to [`AGENTS.md`](AGENTS.md), then the [`full-car-rebuild`](skills/full-car-rebuild/SKILL.md) skill: the whole job in stages, with a check after each.
 
-| Miura P400, the full car: outer body cut from one smooth skin, interior, lights and trim (experiment 07) | GT3 hood as a clean 164-patch grid (experiment 05) |
+| Peel P50 at 1:1, 115 CAD parts with a chassis, print set and plywood buck (experiment 08) | Miura P400, the full car (experiment 07) |
 |---|---|
-| ![](experiments/07-lamborghini-miura-p400-full-car/images/2_character_lines/paint_01_front_three_quarter.jpg) | ![](experiments/05-porsche-911-gt3-hood-clean-grid/images/01_cage_and_nurbs.png) |
+| ![](experiments/08-peel-p50-full-car/images/front_left.jpg) | ![](experiments/07-lamborghini-miura-p400-full-car/images/2_character_lines/paint_01_front_three_quarter.jpg) |
 
 ## Experiments
 
@@ -27,6 +27,7 @@ car, ready to download.
 | 05 | [Porsche 911 GT3 hood: clean grid, flip-flop step](experiments/05-porsche-911-gt3-hood-clean-grid/) | A plain quad grid with no poles; vents cut out of the grid; the step that reverses direction along the hood modelled as one line pair; every crease target checked by height | 🟢 **Cleanest so far.** 164 patches, 0 poles, smooth vent corners, p99 0.81 mm; 3 mm CAD solid with 0 self-intersections. The README lists what went wrong in 04 |
 | 06 | [Lamborghini Miura P400: the whole body with the 05 method](experiments/06-lamborghini-miura-p400-full-body/) | All 8 outer panels: rolled edges peeled, each grid laid out on a flat (LSCM) map of the panel, fitted as SubD, then NURBS, 3 mm CAD solids and 3 mm print solids; checked against the blueprint and published dimensions | 🟢 **Whole car, working.** 1,418 patches; every sheet valid; small panels p99 ~1 mm, rear clam 1.7, front clam 3.0 (facet sag); length within 2 mm. 🟡 CAD solids flag 9–254 self-intersecting faces each; print STLs are watertight and nearly free of them |
 | 07 | [Lamborghini Miura P400: one continuous skin, and the full car](experiments/07-lamborghini-miura-p400-full-car/) | One SubD cage for the whole outer skin, fitted to the mesh's vertices for smooth curvature, written as large exact B-spline faces and *then* cut into panels; plus 177 interior parts and 188 lights, vents, windows and trim parts | 🟢 **Smoothest so far.** Body lines and zebra run across the gaps: 0.06–0.24° between panels (was 1.3–2.1°), curvature variation −37 %, 307 faces instead of 1,418. 🟡 Fits the mesh less closely (p99 2.1–5.7 mm); some bonnet lines got bumpier; the bonnet crease is half as sharp as in the mesh; no 3 mm CAD solids, print STLs only |
+| 08 | [Peel P50: the whole car as parts you can build](experiments/08-peel-p50-full-car/) | One closed skin, solved again for each depth so that walls are CAD solids; interior, wheels, suspension and steering as solids; our own welded chassis with plans; all parts clash-tested; body cut to a 200 mm printer bed, and a plywood buck | 🟢 **First car meant to be built.** 115 parts, all valid solids, 1:1; 265 print pieces; 32-part buck; [33-page illustrated build guide](experiments/08-peel-p50-full-car/output/guide/BUILD_GUIDE.pdf). 🟡 Checked in CAD only so far, no engineer has reviewed the chassis; underside only roughly like the mesh; motor is the builder's choice |
 
 ## What we know so far
 
@@ -64,6 +65,8 @@ car, ready to download.
   the outline does not even show up as an extra loop: also look for open edges that run side by side (07).
 - **A character line is only as sharp as its rows.** A line without rows of its own in the cage goes soft, and neither deviation nor zebra says so clearly. Measure the fold angle along each line against the mesh (07).
 - **Making a print solid is the strictest test of a sheet.** Slits and folds that two CAD programs accepted showed up as an open or far too deep solid (07).
+- **Don't thicken a skin, solve it again deeper.** The same closed cage, fitted to lie t mm further in, gives a second closed solid, and the wall is one minus the other (08).
+- **Intersect every pair of parts, and draw the plans early.** The clash test found 75 overlaps. Drawing the plans then found a bolt in the wrong direction and a bearing that did not fit, which no geometry check sees (08).
 - **Always check with the target tool's own reader or checker**, and look at the result close up, before calling anything done. Our own
   numbers have fooled us before (01).
 
@@ -88,7 +91,8 @@ mesh2cad/
 │   ├── 04-porsche-911-gt3-hood-designer-cage/
 │   ├── 05-porsche-911-gt3-hood-clean-grid/
 │   ├── 06-lamborghini-miura-p400-full-body/
-│   └── 07-lamborghini-miura-p400-full-car/
+│   ├── 07-lamborghini-miura-p400-full-car/
+│   └── 08-peel-p50-full-car/
 ├── skills/              agent skills (for Claude) distilled from the experiments
 │   ├── full-car-rebuild/         a whole car from model file to release: stages, checks, script map
 │   ├── mesh-to-subd-nurbs/       mesh → quad cage → SubD → NURBS / STEP solid, SolidCraft-ready

@@ -10,7 +10,7 @@ GNU General Public License v3.0 or later. See [LICENSE](LICENSE).
 - The design of the vehicles themselves, and the derived CAD/mesh outputs to the extent they reproduce that design, may be protected by the
   manufacturer's design rights.
 - "Porsche", "911" and "GT3" are trademarks of Dr. Ing. h.c. F. Porsche AG. "Lamborghini" and "Miura" are trademarks of Automobili
-  Lamborghini S.p.A. This project is not affiliated with, endorsed by or sponsored by these companies or by any game publisher. Names are used only to identify the part being studied.
+  Lamborghini S.p.A. "Peel" and "P50" belong to their respective owners. This project is not affiliated with, endorsed by or sponsored by these companies or by any game publisher. Names are used only to identify the part being studied.
 
 If you are a rights holder and want an asset removed, please open an issue.
 

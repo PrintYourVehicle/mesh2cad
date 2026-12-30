@@ -78,7 +78,10 @@ They depend on the frozen skin and on nothing else, so they can run at the same 
 ### 9. The whole car
 Everything in one `.blend`, one STEP assembly of the panels, pictures. See [references/pictures.md](references/pictures.md). Look at each panel gap, each lamp and each window up close, from outside and at a low angle.
 
-### 10. Write-up and release
+### 10. If somebody is going to build it
+Real walls, clash test, chassis, plans, print pieces and a buck: see [references/buildable.md](references/buildable.md). Decide this **before stage 4**, because the skin then has to be one closed solid.
+
+### 11. Write-up and release
 Follow the checklist in [references/handoff.md](references/handoff.md).
 
 ## Working in parallel

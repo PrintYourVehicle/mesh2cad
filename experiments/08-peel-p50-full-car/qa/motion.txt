@@ -1,0 +1,27 @@
+front left, wheel moves +0 mm, steer -30 clear
+front left, wheel moves +0 mm, steer -22 clear
+front left, wheel moves +0 mm, steer +0 clear
+front left, wheel moves +0 mm, steer +22 clear
+front left, wheel moves +0 mm, steer +30 clear
+front left, wheel moves -25 mm, steer -30 clear
+front left, wheel moves -25 mm, steer -22 clear
+front left, wheel moves -25 mm, steer +0 clear
+front left, wheel moves -25 mm, steer +22 clear
+front left, wheel moves -25 mm, steer +30 clear
+front left, wheel moves +25 mm, steer -30 clear
+front left, wheel moves +25 mm, steer -22 clear
+front left, wheel moves +25 mm, steer +0 clear
+front left, wheel moves +25 mm, steer +22 clear
+front left, wheel moves +25 mm, steer +30 clear
+rear +25 clear
+rear -25 clear
+
+control: 80 mm up, must fail
+front left, wheel moves +81 mm, steer -30 clear
+front left, wheel moves +81 mm, steer -22 clear
+front left, wheel moves +81 mm, steer +0 
+    (1458, 'front_arm_left', 'chassis_frame', 1.4, [200.0, -509.0, 188.0, 311.0, -180.0, 202.0])
+front left, wheel moves +81 mm, steer +22 clear
+front left, wheel moves +81 mm, steer +30 clear
+rear +25 clear
+rear -25 clear

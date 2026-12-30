@@ -1,0 +1,5 @@
+473 files Counter({'touch': 2})
+
+duplicate names 
+1_parts 265 pieces 25.29 litres largest 195.1 supports>20cm2: 44
+2_disp 208 pieces 17.21 litres largest 196.0 supports>20cm2: 41

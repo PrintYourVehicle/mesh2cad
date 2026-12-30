@@ -1,0 +1,1 @@
+The painted body of the game model, scaled to millimetres and moved to this experiment's axes. It belongs to its rights holders, see [NOTICE.md](../../../NOTICE.md). The full model with interior and running gear is not included.

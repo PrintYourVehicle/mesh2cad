@@ -79,3 +79,8 @@ Earlier experiments:
 ## Adding a part
 
 Put it under `assets/<make-model>/<part>/` with lowercase names. Say the units and axes, and link to the experiment that produced it.
+
+## Peel P50: the whole car
+
+Units mm, 1:1, 1,370 mm over the bumpers. Same axes as the Miura. Everything is in [experiment 08](../experiments/08-peel-p50-full-car/): STEP files, chassis plans and the build guide in its `output/` folder, print pieces and plywood buck as release downloads.
+**Never built or load tested.** Read the first lines of its README before you use a part in a car that moves.

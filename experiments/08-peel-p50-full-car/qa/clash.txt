@@ -1,0 +1,4 @@
+      218 mm3  badge_front  x  body_upper_moulding  t0.18 [-22, -564, 660]..[21, -519, 669]
+       49 mm3  body_lower_moulding  x  seat_frame  t0.21 [212, 257, 259]..[240, 268, 260]
+       46 mm3  chassis_frame  x  steering_boot_left  t0.43 [156, -465, 188]..[202, -447, 197]
+       37 mm3  wiper_arm  x  wiper_blade  t1.12 [95, -202, 1031]..[101, -198, 1035]
